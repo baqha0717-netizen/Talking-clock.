@@ -1,21 +1,41 @@
 {
-  "version": "5.4.3",
-  "versionCode": 45,
+  "version": "5.4.5",
+  "versionCode": 47,
   "compileSdk": 37,
-  "targetSdk": 37,
+  "targetSdk": 36,
   "minSdk": 29,
-  "bytes": 15611218,
-  "sha256": "1292f4c0dc0b1f513b60a4571746aad9b5f8688093d3bace07fac4c37606c7aa",
+  "ui_languages": [
+    "en",
+    "ru",
+    "tg",
+    "fa"
+  ],
+  "default_language_mode": "system",
+  "fallback_language": "en",
+  "rtl_languages": [
+    "fa"
+  ],
+  "experimental_audio_unchanged": true,
+  "bytes": 15713618,
+  "sha256": "19e38f77b11d1c3342543876ca0624863f5922f0bd6ea53952213fea38bff9d2",
   "certificate_sha256": "bb7a2a71991e298561b66a23275dd3e1944483d8a9fb27816427f0eff40b162e",
+  "signature_verified_api_range": [
+    29,
+    37
+  ],
+  "alignment_16k_checked": true,
   "audio_unchanged_uncompressed": 903,
-  "localized_string_keys": 571,
+  "localized_string_keys": 585,
+  "localized_arrays": 10,
   "new_permissions": 0,
   "tests": {
-    "junit": 290,
-    "service": 335,
-    "adapters": 46,
+    "junit": 302,
+    "service": 339,
+    "adapters": 58,
+    "language_adapters": 31,
     "composer": 26,
     "main_refresh": 13
   },
-  "physical_device_test": false
+  "physical_device_test": false,
+  "native_translation_review": false
 }

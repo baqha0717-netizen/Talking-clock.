@@ -1,0 +1,17 @@
+{
+  "languages": [
+    "en",
+    "ru",
+    "tg",
+    "fa"
+  ],
+  "matching_string_keys": 585,
+  "matching_arrays": 10,
+  "default_language_mode": "system",
+  "fallback": "en",
+  "rtl": [
+    "fa"
+  ],
+  "translation_format_arguments_checked": true,
+  "native_translation_review": false
+}
