@@ -1,13 +1,21 @@
 {
-  "version": "5.4.2",
-  "versionCode": 44,
-  "package": "com.example.talkingclock",
+  "version": "5.4.3",
+  "versionCode": 45,
+  "compileSdk": 37,
+  "targetSdk": 37,
   "minSdk": 29,
-  "apk_sha256": "9305ba1b373e0adfa4cb9ee2a9e13217f270c9e4a72cbcd568304fb570496ba2",
+  "bytes": 15611218,
+  "sha256": "1292f4c0dc0b1f513b60a4571746aad9b5f8688093d3bace07fac4c37606c7aa",
   "certificate_sha256": "bb7a2a71991e298561b66a23275dd3e1944483d8a9fb27816427f0eff40b162e",
-  "apksigner_api_range": [
-    29,
-    36
-  ],
-  "physical_device_tested": false
+  "audio_unchanged_uncompressed": 903,
+  "localized_string_keys": 571,
+  "new_permissions": 0,
+  "tests": {
+    "junit": 290,
+    "service": 335,
+    "adapters": 46,
+    "composer": 26,
+    "main_refresh": 13
+  },
+  "physical_device_test": false
 }

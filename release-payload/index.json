@@ -1,311 +1,311 @@
 {
   "schema": 1,
-  "version": "5.4.2",
+  "version": "5.4.3",
   "files": [
     {
-      "name": "SoatiGuyo-5.4.2-Android10plus.apk",
-      "bytes": 15607122,
-      "sha256": "9305ba1b373e0adfa4cb9ee2a9e13217f270c9e4a72cbcd568304fb570496ba2",
+      "name": "SoatiGuyo-5.4.3-Android17.apk",
+      "bytes": 15611218,
+      "sha256": "1292f4c0dc0b1f513b60a4571746aad9b5f8688093d3bace07fac4c37606c7aa",
       "parts": [
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/000.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/000.bin",
           "bytes": 262144,
-          "sha256": "03db4b5d694f29b2fd401946b1fce981a567fcd50b14633f7b9e236669f34c34"
+          "sha256": "1b90c49b7dd46acb427f56f5397715fdbf1b434eda75ac0e70a878101a7f19bf"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/001.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/001.bin",
           "bytes": 262144,
-          "sha256": "f959c691530d9c9f78a864b2f7d38b311f8464130228cd946bccd2b3648284df"
+          "sha256": "32941e450be23159e6af4efa4625f3a4e85e64b6a1837927620584f54c5f091f"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/002.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/002.bin",
           "bytes": 262144,
-          "sha256": "c98d804955cb073bb1ea130e0bc67563c16e6ef8bdab7339066283ce48426834"
+          "sha256": "d4aae5bfde4335569eb62fa1201acc76e90f8286dd13a933668edbca032484d6"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/003.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/003.bin",
           "bytes": 262144,
-          "sha256": "5c758fc4ab84c7fd886e75cbde0fe84d4ee03e4e0591f5f10d3f77d9d0dbc622"
+          "sha256": "b4e30aa02886bcff6a456a39a26b4bfd03c1e5e937164bb6db3ef0ba2038e72c"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/004.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/004.bin",
           "bytes": 262144,
-          "sha256": "3928f712871b9e800db75a4e3773cee003655dc70d426ad1b567c31da4e549e0"
+          "sha256": "611013b7fc897131d85cc1ebad105aa56f0e8341dafd96e5ea016527a81bbadc"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/005.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/005.bin",
           "bytes": 262144,
-          "sha256": "fe22f2ccc4179225496f519609491e952de9fce08641202c12db5b6af6397884"
+          "sha256": "db2e59080a531fd6c27ba9e51e2bcd432184a20536e6335986cbfd95ce0dd653"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/006.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/006.bin",
           "bytes": 262144,
-          "sha256": "00ac224ab729fb0ffee1eebeaa409d28801381d28e6223a995f2446ef3734448"
+          "sha256": "2adca1e64fffb9d009a281d8127b86031cd8908d2c3796e349e26780d2c36064"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/007.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/007.bin",
           "bytes": 262144,
-          "sha256": "4bc650889258b55bff03be2a9f28aec1c7dc623019f8a95e4fdb6b7066bdaa70"
+          "sha256": "20f050962ab7ebe7acd5281da9689bfcab19d15ff8b0e17a0aa76e6882c7a0df"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/008.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/008.bin",
           "bytes": 262144,
-          "sha256": "0fd02ce8d4548345af42e85e36916d0de0764be0b392c659df71f1f57925cb79"
+          "sha256": "a329e913337da4fdf235bc536fefaeed65bee80ecea8e8bcc139972ec6c4e169"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/009.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/009.bin",
           "bytes": 262144,
-          "sha256": "a50370f1a78c1fbc00f8140a8e6298bc55eb609689dedb625780ec580568d1fb"
+          "sha256": "aa05d54ad5c3a782244397ea30054ac87daf6a9c2fd2d39a1d370c9f354e0f8d"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/010.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/010.bin",
           "bytes": 262144,
-          "sha256": "19288f155d327e98f892df64bc32ddf6b028a7defdebd7d8e58bb14ebec600df"
+          "sha256": "8e4f6e955fccbca7ab6f86d80a0eab924aeadf7e3a9fe9c6864d652642a85929"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/011.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/011.bin",
           "bytes": 262144,
-          "sha256": "1ecb7c1e9567079c9a365635400fb929a25f848292bcb486a8f92cc2f8860dda"
+          "sha256": "9f6228396e61fc93218a8a4e51b8df508372f6f9225ddfab6c3ab5462377f960"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/012.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/012.bin",
           "bytes": 262144,
-          "sha256": "0f20e27238f5212428150b433cb163f5791185ba15f33b453d6717890c436954"
+          "sha256": "13eebf9e17c3c8484f1a94e4e0bc4bf3e58fb97b3ebaf2c266f54082d53ac13d"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/013.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/013.bin",
           "bytes": 262144,
-          "sha256": "5fb3c67043201c3f7a0094086929f48146136d655a6c9e63811f41d781704382"
+          "sha256": "834d88a5f935695a3f51731e6a93b69b5265b7b9271f93ea84fe2992d0de0037"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/014.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/014.bin",
           "bytes": 262144,
-          "sha256": "13672b6b781f7991d7df57957cf3d23a1d3bac16c6a62280bb8f419085ec3488"
+          "sha256": "a5621e2d4f0b58b6755b4b94ad04d60931c3df10c2d35987ea939ae578cf4366"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/015.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/015.bin",
           "bytes": 262144,
-          "sha256": "9cae31992504f35f376af9752e75bd8c546f8365d6ba77ca3e861c48aea2191e"
+          "sha256": "4d641e365e62ad3bb24168510c1340842e68511375d25e597a370ad15748a35c"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/016.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/016.bin",
           "bytes": 262144,
-          "sha256": "e7fc16ecca878062131b63dd1e53a5e47328aedbf2926c640e942be604fb4eda"
+          "sha256": "95aa52d485ffe382565a84edf985dc84113d8f07b82c1c129da2fbad2c843e5b"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/017.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/017.bin",
           "bytes": 262144,
-          "sha256": "0aa51a602e1ec699cc93633d9f8741fd529c2a516c30a06044f1bc4b48884c8a"
+          "sha256": "054d838eadc533df9c6c33463b67f7de1e1f54b47b97e7fca340592f6a44fee7"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/018.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/018.bin",
           "bytes": 262144,
-          "sha256": "60519702bccfffa13af71255919f76bffec710edb5eb9c73084c8edb247c386d"
+          "sha256": "e2b3e478b2e4e225b1fb84465813ce331e6f27961b2adc40ec4eb073c587e947"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/019.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/019.bin",
           "bytes": 262144,
-          "sha256": "2d98eccb21e7a7cc461f4eaa974317a86cff53f25ae4a4d1547fec83233d9fd5"
+          "sha256": "6c19d98a6bc947a13033784e2512b55fe0afa1b4269334ee9ba695a725d11e52"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/020.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/020.bin",
           "bytes": 262144,
-          "sha256": "1c9887a0734922e34e881e3146f6efc892b0929c08306345162f0865376ff359"
+          "sha256": "ff0a8db3aded0064a95f31eb6787ccc6dace66e657f4136d0ef7c48af7e05a12"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/021.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/021.bin",
           "bytes": 262144,
-          "sha256": "148e92e01099be35b98ab9969569740b66a85738caee4917bbba86033881f2f5"
+          "sha256": "b7fe52e93305e4096f2ea28000cb727f974d09bd6565c9ab3842d2eb16130cf6"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/022.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/022.bin",
           "bytes": 262144,
-          "sha256": "cdcfc4a06aa7702fb248593ab8db7d9ee4201583902fe1713d9600c84cbbf6c5"
+          "sha256": "4ff0bf04c3222e900a5cfb462e0eb6fd5f38f72c59b09653ff52a9da88af827f"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/023.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/023.bin",
           "bytes": 262144,
-          "sha256": "ca6ae65c6e3fb0d289f56e8ebb96a57eb2b48fcfb72fb6463589c8f5959b6b7f"
+          "sha256": "88117db84504bff6ebd31ebf4c061f33a17267d93abac59c4448eddd2f319ef2"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/024.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/024.bin",
           "bytes": 262144,
-          "sha256": "d1a0d63f6bbc8dc34acd0e8b635c7da464edb4b13c2490de7d93e00867d0d6ff"
+          "sha256": "760fb7d7bf78fed0888edb5bb1ad448460468e85cf6bf2faa1130483da085719"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/025.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/025.bin",
           "bytes": 262144,
-          "sha256": "848486fdf97e3647fe28f2aaf6231b8032dc483788cb91b6c3ad8246d4c3770f"
+          "sha256": "1f2c2d9123eff4323041b2a25b07e2fa13a76d578fdf3a8d06aa50d7b9c2f593"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/026.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/026.bin",
           "bytes": 262144,
-          "sha256": "9bdbc5ef87a82d4af8007d5d60340e379d6080102d2954e45c53bef121e2df0a"
+          "sha256": "bda5eb6647e75ba7858aff36f4cb4d9d970798384b02d848337d4781b17cbd66"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/027.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/027.bin",
           "bytes": 262144,
-          "sha256": "1c356f4a246998960961829c48b76f821d2004faa9c64f7d2e36ba7e1b5d9235"
+          "sha256": "b2d377d884e46bb285c2c4846b0b54dde2934270f6294061f76925815922e199"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/028.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/028.bin",
           "bytes": 262144,
-          "sha256": "5a9bc5c4283da4771c5a8dc5439f9a8b709af1470863be0f19188f2e332eeb2c"
+          "sha256": "0b0ee531894170a8907966ea9db7e0befab3529392fd0e46b48702a3471d6787"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/029.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/029.bin",
           "bytes": 262144,
-          "sha256": "3e886801cb0642785709f21da4d46abf111bf3dbc91002b4a647fc8e542be431"
+          "sha256": "870d08096ad157b54a0d3009a42dac15b1a29f3dcc3f7c54290ed6354c95ecb9"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/030.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/030.bin",
           "bytes": 262144,
-          "sha256": "e22e579f9bc6c61a69a33f092a314184f15a066cc1a241704c8d5402f2d64fc5"
+          "sha256": "bf69d4c05e6eae5ac952c3d58d1b63ddd51ba5fe8619918abe06fb4039a03f0f"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/031.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/031.bin",
           "bytes": 262144,
-          "sha256": "d96d12f2641424398844bb39e78877de436f1092147f976900773f4a475642d2"
+          "sha256": "855c6936b807d0660e1203b0d927b2717cb5ed3915477e4bb90e1603e1ce8d88"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/032.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/032.bin",
           "bytes": 262144,
-          "sha256": "e84c68fb31b6b23575ab77da7765e83c07f3ab70c1605dab983e67477ca0a7aa"
+          "sha256": "8446f2ab365177bd8b476f28c8e6352835363d0875015b846c63e7d5eb255a12"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/033.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/033.bin",
           "bytes": 262144,
-          "sha256": "723ba9fd873e3c05d66c184d37f2b2332ddcbe3877d5f0316b4f6951a6f03216"
+          "sha256": "efaaa53703f8921c112ab25eb5e614c7de43f57fe92a16ffe7cecffcf628ae4d"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/034.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/034.bin",
           "bytes": 262144,
-          "sha256": "e77eb8cc1abff22455f1f54765475409b7a2c4456f78449e32a5d1d2682e4bdf"
+          "sha256": "b22a58d1c6d98c2d3f7bbf64a7fc64aa3ffc1a502f1e3cbd10f2649e7f48b557"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/035.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/035.bin",
           "bytes": 262144,
-          "sha256": "618fcf36ae613b5d0e8ecad585adbab12e4ba7852bb9504460b87bdcbbfd73b4"
+          "sha256": "595a7a82da1261f073918f854f7f08bc205491c57573cdd06c0be967e05efcf9"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/036.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/036.bin",
           "bytes": 262144,
-          "sha256": "c28366da56af4088ab3d8111bcc4a995e8d4eef9444380ad0063f241ee0f1de9"
+          "sha256": "078e80c00fefda25430939d4f485387c8d69744e6d2a21ed3cceb8913455a2dd"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/037.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/037.bin",
           "bytes": 262144,
-          "sha256": "016ae7e6cf6d6203492e0d02a726d1240fbf14764412fc4aa0533dbb767bf847"
+          "sha256": "54158af20ada851b556a64cefe2fb79a93cad80d0c6bc992537fda5d182da736"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/038.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/038.bin",
           "bytes": 262144,
-          "sha256": "930a9ecca2c327a62f0e0fdb05075ac3cc850beb56f5196f4350b9ee1fdd0501"
+          "sha256": "accca647c206fb6e80b77a2c5b145be92845609c0e1583663605490b0bce9f54"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/039.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/039.bin",
           "bytes": 262144,
-          "sha256": "a6416ba4ed10f8ae3f4efc6646b41c551f90595e79b380a1e727881a1bbb2613"
+          "sha256": "2ed7c48663d822c7e0a553739eebeb803fae97c826412be22ab32c8a5c84993a"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/040.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/040.bin",
           "bytes": 262144,
-          "sha256": "f60f7fd76ea4f157129eac74a1d13ea941d71194738430fdeff81c9686bc0e4c"
+          "sha256": "6bd3b1db8343f8174be9fd2475da115aca5a76e6496ca97d818defa0159e64d9"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/041.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/041.bin",
           "bytes": 262144,
-          "sha256": "9fbc8446e7b87f402707efb3792be8e2b1d4f9a046eb1c017ffbc9616eb420ab"
+          "sha256": "f0da5935248d940e1ed0ade295ed6b9a7979d1c57909e16b8d797fe751f22666"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/042.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/042.bin",
           "bytes": 262144,
-          "sha256": "2249752d00ae264896fcd2f0020327f6dbf589549dac18146b0b35b56b326814"
+          "sha256": "ec09364a793810f7ea7d6ca21426f342759bcb5f71c64b05d397215d81412ee0"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/043.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/043.bin",
           "bytes": 262144,
-          "sha256": "8b18bf79a8e00f70d618e46737363c50d30007d8ad6f8d5c0df8a6a2f98414a9"
+          "sha256": "8fb18718a87b125d38e46aeb1536e9ac395c0c13f6b34be9fc42f187234908e5"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/044.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/044.bin",
           "bytes": 262144,
-          "sha256": "69b75e8550712a02f441195772636e1801418d6dbacd35b173854750e0473ca5"
+          "sha256": "5725658e0c798aa4c08348e22ecc9474e1798d71740aa702b58b84c02c95c55d"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/045.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/045.bin",
           "bytes": 262144,
-          "sha256": "c17013d071f46e2def11c8a9194d032dba5ab94dac5e0f8a000f4c035252528b"
+          "sha256": "b5ddb7b6d59e8fe477717e8fca24875bef54c5efdd1e8bae6e2300204787f878"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/046.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/046.bin",
           "bytes": 262144,
-          "sha256": "d7dec842238697bc84e1a3746399802c090aa603a2f39fabb887bb3f1eaae835"
+          "sha256": "11735642a2902823ca269888e208a7d3120c94d0a414dc52e274dd4fc0e46f26"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/047.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/047.bin",
           "bytes": 262144,
-          "sha256": "8a360ba2e40b7aa8630e4dd9e3231df600c67cc658a2c00e8948bdc39548814d"
+          "sha256": "d2340b5cc1a054544f2c66f2b2a237fa185c292c7acc35c5ccdc2e8269a40a87"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/048.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/048.bin",
           "bytes": 262144,
-          "sha256": "c0e87c834b12eca27bdbb5cf1b27dee1098cc79b1fde3ae6f8be5fba7abef3e6"
+          "sha256": "effdb47c9931865d08f5da04030924578a88d6ef49e49d6d6129d347c1d575dd"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/049.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/049.bin",
           "bytes": 262144,
-          "sha256": "d4d030788abf62cb05374a4634a56f89cf9690b788de8030389f81524e56a983"
+          "sha256": "69dc3097aa9de553972d808dc71a88a70adb4c2510d3a4b1990c7349c3517d5b"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/050.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/050.bin",
           "bytes": 262144,
-          "sha256": "59fe2bbc75049a2bc7daac595a87bdf76a2ae27ec5cd188edcd86fc261dc92d1"
+          "sha256": "d2848736e9515834012e2810ccb7cdba6a70952b54981586dfb83c462c509741"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/051.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/051.bin",
           "bytes": 262144,
-          "sha256": "3ef013821f3637dd9eb78c0adc478e15378b5087cc09ec46f0cb69c87a02c60c"
+          "sha256": "db468349c64993bf458235bff23453caf09cfaf2fc021c08437d0b3ee9f79698"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/052.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/052.bin",
           "bytes": 262144,
-          "sha256": "cbc60ec016f89fba2e149542996d7bf67417a0912d1df0579f11ac9d78289144"
+          "sha256": "a4596b1e9632c0c1073b5f479e72730f05388c16e13478f26e145833688aa2b9"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/053.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/053.bin",
           "bytes": 262144,
-          "sha256": "fc98467ca6f8524201a6c4bef34a1b6e831749be8361f03ab28062cc4e9668fc"
+          "sha256": "bc8ebc8f852867001750855d2109216c6795c4aa8ddf014a9a3a4111c42d45bd"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/054.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/054.bin",
           "bytes": 262144,
-          "sha256": "bcf9613414a9e25904b5a1c6dfe48275ffceef3171dbbfac99108e465aa6c218"
+          "sha256": "17a5241f42bc2c025fe80bef8a53b67cd7bf71106af67ba344831d85e8ccb114"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/055.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/055.bin",
           "bytes": 262144,
-          "sha256": "2c72026b8b6f618f5a6b9bd5d7917dce8f596c6bc2e6f88e942d4f43d20a9d02"
+          "sha256": "6bbc4ec536d99a9cc542df04d12e160ce98d391d44c6885709c2076840419019"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/056.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/056.bin",
           "bytes": 262144,
-          "sha256": "fc569558f9855b4beb46712640c3a8f3a86b46f00c1487d960f3a1a327aba377"
+          "sha256": "2b0cb7ff1e1c2c4ea1ce22ec265d5049c5f214424690dd8dbfc09b678d3ba7c1"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/057.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/057.bin",
           "bytes": 262144,
-          "sha256": "642c6ac33f7fc80688ce758b2f77b570ad029efc20e16f59a0830348e1827616"
+          "sha256": "44d4f773fc62365ef059bb82fd5d467d38d572ee445a82d098ca3ab6982907f7"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/058.bin",
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/058.bin",
           "bytes": 262144,
-          "sha256": "1b94fcd08cf17cb5ece1d9690b9be5939c7a55f929286c7da93c3e871f992611"
+          "sha256": "e96538190cd2bf27342d9e2a3c36644fe8531f69d9f00f114afb2503e6f821cd"
         },
         {
-          "path": "SoatiGuyo-5.4.2-Android10plus.apk.parts/059.bin",
-          "bytes": 140626,
-          "sha256": "47923b88dd53b897965075bcb8bf0c6762413e6c262d9bdff28b474bc8558002"
+          "path": "SoatiGuyo-5.4.3-Android17.apk.parts/059.bin",
+          "bytes": 144722,
+          "sha256": "59e53560676ea65ddf3296c1c8e450d593c646ddd6b9282c4124fb270d837dc7"
         }
       ]
     }
@@ -313,38 +313,38 @@
   "docs": [
     {
       "name": "Readme-RU.txt",
-      "bytes": 416,
-      "sha256": "3af04356d57c18cec7ad8b6141e94bb4915297f675503adb0f11d0c1280ed153"
+      "bytes": 441,
+      "sha256": "8effa3c41278511c72ac41a24d9fa13b47398e1b114c9e5c206f1dc5b7dea4ee"
     },
     {
       "name": "Updates-RU.txt",
-      "bytes": 1640,
-      "sha256": "48fe94234f68ccb24e860e0e68f2a281cf3b935713210977f70296a28f517f0e"
+      "bytes": 1349,
+      "sha256": "2bc52de2e7e0b0a45f83f5cdbc77dc272af0baa536ef19d2b52198c9fe781115"
     },
     {
-      "name": "Testing-5.4.2.txt",
-      "bytes": 874,
-      "sha256": "fac47c1daa714669b189f3ae803cc3a9275670acbfb91fc15847f79cfafc9bbe"
+      "name": "Testing-5.4.3.txt",
+      "bytes": 5110,
+      "sha256": "558a9b2c86f226eec0f30f98b8dd51b16c3d9dab17d47948af9859f2413a170c"
     },
     {
       "name": "PublicationStatus-RU.txt",
-      "bytes": 236,
-      "sha256": "3f701c380381563fca87d6f674446973898c413e27a1c1a664559cbdd372b868"
+      "bytes": 231,
+      "sha256": "f1bbf045081659fa7330e52d5b6d431bfd2480219d00dca1828a4c428d95831a"
     },
     {
       "name": "verification.json",
-      "bytes": 361,
-      "sha256": "dbcb5804a6742d4665c41d91e45569e4c0a34c1d7a938cdaa145faacdfede101"
+      "bytes": 541,
+      "sha256": "0173215a50f8aeef23278243315be12d57a4b011d75cda584008290e95395e0f"
     },
     {
-      "name": "Strings-5.4.2.json",
-      "bytes": 1163,
-      "sha256": "ac0c697ec28b612e63eac4d8a8cbe2953f9777b446ffa5b3fa5b85efa76bab0b"
+      "name": "Strings-5.4.3.json",
+      "bytes": 290,
+      "sha256": "15e10044bb6adac9e4dc9ec9b5410b9a63d2151b480d8ff81003df5b59bc341f"
     }
   ],
   "install": {
-    "name": "SoatiGuyo-5.4.2-Install.zip",
-    "bytes": 14130175,
-    "sha256": "3c2355123450afea28dd48af24ca015fc3338040903e811f9a6f857c90a9cd0a"
+    "name": "SoatiGuyo-5.4.3-Install.zip",
+    "bytes": 14135210,
+    "sha256": "275cf6edcaf7a5e488992bf968d1ebf7854225ef4ce37947805a358c27b1dffb"
   }
 }

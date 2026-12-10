@@ -5,8 +5,8 @@ from pathlib import Path
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = '5.4.2'
-APK = 'SoatiGuyo-' + VERSION + '-Android10plus.apk'
+VERSION = '5.4.3'
+APK = 'SoatiGuyo-' + VERSION + '-Android17.apk'
 INSTALL = 'SoatiGuyo-' + VERSION + '-Install.zip'
 DOCS = ['Readme-RU.txt', 'Updates-RU.txt', 'Testing-' + VERSION + '.txt',
         'PublicationStatus-RU.txt', 'verification.json', 'Strings-' + VERSION + '.json']
@@ -52,7 +52,7 @@ def assemble():
     destination = ROOT / 'public' / INSTALL
     with zipfile.ZipFile(destination, 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as archive:
         for name, data in entries:
-            info = zipfile.ZipInfo(name, (2026, 11, 9, 0, 0, 0))
+            info = zipfile.ZipInfo(name, (2026, 12, 10, 0, 0, 0))
             info.compress_type = zipfile.ZIP_DEFLATED
             info.external_attr = 0o100644 << 16
             archive.writestr(info, data, compress_type=zipfile.ZIP_DEFLATED, compresslevel=9)
