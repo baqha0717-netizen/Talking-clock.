@@ -5,8 +5,8 @@ from pathlib import Path
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = '5.4.7'
-APK = 'SoatiGuyo-' + VERSION + '-Update-Notices.apk'
+VERSION = '5.4.10'
+APK = 'SoatiGuyo-' + VERSION + '-Anna.apk'
 INSTALL = 'SoatiGuyo-' + VERSION + '-Install.zip'
 DOCS = ['Readme-RU.txt', 'Updates-RU.txt', 'Testing-' + VERSION + '.txt',
         'PublicationStatus-RU.txt', 'verification.json', 'Strings-' + VERSION + '.json']

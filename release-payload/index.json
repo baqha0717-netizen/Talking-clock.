@@ -1,336 +1,371 @@
 {
   "schema": 1,
-  "version": "5.4.7",
+  "version": "5.4.10",
   "files": [
     {
-      "name": "SoatiGuyo-5.4.7-Update-Notices.apk",
-      "bytes": 16778614,
-      "sha256": "96b499f887c720b7562a150253e1124acd008ac59eacd1c28d8621b4220f60a9",
+      "name": "SoatiGuyo-5.4.10-Anna.apk",
+      "bytes": 18695688,
+      "sha256": "56d5d3db64e774b1c735e98e625a97db5304cad934051211d7e8c070fa8077ac",
       "parts": [
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/000.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/000.bin",
           "bytes": 262144,
-          "sha256": "ac5e59a1823b05fca659658180edbacbdc2e957d37437a9575ee4cedf63e1f22"
+          "sha256": "057685178512a5d3ccc3cea7d0a6b025cf46c31e6f5f8397e210461b7d485550"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/001.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/001.bin",
           "bytes": 262144,
           "sha256": "32941e450be23159e6af4efa4625f3a4e85e64b6a1837927620584f54c5f091f"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/002.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/002.bin",
           "bytes": 262144,
           "sha256": "d4aae5bfde4335569eb62fa1201acc76e90f8286dd13a933668edbca032484d6"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/003.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/003.bin",
           "bytes": 262144,
           "sha256": "b4e30aa02886bcff6a456a39a26b4bfd03c1e5e937164bb6db3ef0ba2038e72c"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/004.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/004.bin",
           "bytes": 262144,
           "sha256": "611013b7fc897131d85cc1ebad105aa56f0e8341dafd96e5ea016527a81bbadc"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/005.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/005.bin",
           "bytes": 262144,
           "sha256": "db2e59080a531fd6c27ba9e51e2bcd432184a20536e6335986cbfd95ce0dd653"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/006.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/006.bin",
           "bytes": 262144,
-          "sha256": "23261fde255f0b5a7642bffea588ea6995165af80ecb55c7f241d3e7860b0ad0"
+          "sha256": "21d63684404bc3efa227329cd9a0d73fadaa002a82755dfec51a0521c6776ff6"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/007.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/007.bin",
           "bytes": 262144,
-          "sha256": "b3554945f3ca938326977fd7aa5ff4aa59c152a8b64081042e2356ce4676a44c"
+          "sha256": "64bd82ba3bf236381d86dd8bc21e68b550e069848e80480394b7cd89322b548d"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/008.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/008.bin",
           "bytes": 262144,
-          "sha256": "27eefdbf10a24ad00cb921e07b76c92bd25c5b184b89a01b8db095434a761275"
+          "sha256": "a329e913337da4fdf235bc536fefaeed65bee80ecea8e8bcc139972ec6c4e169"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/009.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/009.bin",
           "bytes": 262144,
-          "sha256": "8d28ae7f87be1bad796b11a1895f35a4d7b83996cf362a7cfcb6611106d5000f"
+          "sha256": "aa05d54ad5c3a782244397ea30054ac87daf6a9c2fd2d39a1d370c9f354e0f8d"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/010.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/010.bin",
           "bytes": 262144,
-          "sha256": "215adb5b4ce00dd3b20a6e27b71c20a9297ad0835e9000390240ec63f6f6710e"
+          "sha256": "8e4f6e955fccbca7ab6f86d80a0eab924aeadf7e3a9fe9c6864d652642a85929"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/011.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/011.bin",
           "bytes": 262144,
-          "sha256": "8a214552e2c9fc23ef2ab029b31d4e8015d241003f42366085d217a60bbf8dc9"
+          "sha256": "9f6228396e61fc93218a8a4e51b8df508372f6f9225ddfab6c3ab5462377f960"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/012.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/012.bin",
           "bytes": 262144,
-          "sha256": "3e31e6f7f271466ee68f07b4464834c2b51e98d9476d2c081e945ffc759a7fe3"
+          "sha256": "13eebf9e17c3c8484f1a94e4e0bc4bf3e58fb97b3ebaf2c266f54082d53ac13d"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/013.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/013.bin",
           "bytes": 262144,
-          "sha256": "94c5c586ea4d1248a3bf185944c43ee6e069fe059b49acd0e68e6b62c16c4643"
+          "sha256": "834d88a5f935695a3f51731e6a93b69b5265b7b9271f93ea84fe2992d0de0037"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/014.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/014.bin",
           "bytes": 262144,
-          "sha256": "7072056b3ab14b34603833e091dadc7cece7fd7f8bcc8b560230d406c5cd81a3"
+          "sha256": "a5621e2d4f0b58b6755b4b94ad04d60931c3df10c2d35987ea939ae578cf4366"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/015.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/015.bin",
           "bytes": 262144,
-          "sha256": "ce1f8288a0baf2f6b59234a84fe80e18ff48074e6fc96fcb11a7381d9a2e8120"
+          "sha256": "4d641e365e62ad3bb24168510c1340842e68511375d25e597a370ad15748a35c"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/016.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/016.bin",
           "bytes": 262144,
-          "sha256": "813284e7f01b8cd0dde0c5fb380eb67eb2cca77734b7980bd7bfad22ba318ad6"
+          "sha256": "95aa52d485ffe382565a84edf985dc84113d8f07b82c1c129da2fbad2c843e5b"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/017.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/017.bin",
           "bytes": 262144,
-          "sha256": "bf6beac4dd63a9f114bb20f7b3ff5df0b96195ca870a53f870ceabc7ce7449cf"
+          "sha256": "054d838eadc533df9c6c33463b67f7de1e1f54b47b97e7fca340592f6a44fee7"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/018.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/018.bin",
           "bytes": 262144,
-          "sha256": "d031461b6410cc02f6e6f3159c4d08a6d9f9cc92db9bb3eb6f85fa5f2ffaf4b9"
+          "sha256": "e2b3e478b2e4e225b1fb84465813ce331e6f27961b2adc40ec4eb073c587e947"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/019.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/019.bin",
           "bytes": 262144,
-          "sha256": "eb67fa32c4902b50716a8bf34813035f6828dbd0f0302ddd53ef8633295d2176"
+          "sha256": "6c19d98a6bc947a13033784e2512b55fe0afa1b4269334ee9ba695a725d11e52"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/020.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/020.bin",
           "bytes": 262144,
-          "sha256": "a3deabd9e10c2b5e25ca561fdc645ede0d134a3969aa2f1abbb8fd10bfb306d2"
+          "sha256": "ff0a8db3aded0064a95f31eb6787ccc6dace66e657f4136d0ef7c48af7e05a12"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/021.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/021.bin",
           "bytes": 262144,
-          "sha256": "386cce01405903409b7d66125734893de2795af2fceec57dcb7897ed81b23cea"
+          "sha256": "b7fe52e93305e4096f2ea28000cb727f974d09bd6565c9ab3842d2eb16130cf6"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/022.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/022.bin",
           "bytes": 262144,
-          "sha256": "d38c4baf3df2482c5ae79e104cd0b273e762a78dac521a832882f5efb5c0eb66"
+          "sha256": "4ff0bf04c3222e900a5cfb462e0eb6fd5f38f72c59b09653ff52a9da88af827f"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/023.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/023.bin",
           "bytes": 262144,
-          "sha256": "e22f5e1866cd4ba305ef9169ec3bbf06a631debca720ead9e96ffc762a04c772"
+          "sha256": "88117db84504bff6ebd31ebf4c061f33a17267d93abac59c4448eddd2f319ef2"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/024.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/024.bin",
           "bytes": 262144,
-          "sha256": "9f4eb72d876a0f330533ed9dfa08c4eaeb1b9e98455cdab0fb21818c5e3efa24"
+          "sha256": "760fb7d7bf78fed0888edb5bb1ad448460468e85cf6bf2faa1130483da085719"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/025.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/025.bin",
           "bytes": 262144,
-          "sha256": "d48c2dabd31cd63254aa2330bc2def75a0eaa8ca3805d9b255422a987d547459"
+          "sha256": "a9a1f9e31d4eabf73749805427a0814c37a74cf661e6902ec2525426116d59f8"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/026.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/026.bin",
           "bytes": 262144,
-          "sha256": "d08cb371cc65811f1417a2582d825ae102daa6444ce0ffe7b2c65825fa09ff63"
+          "sha256": "6a7d8525713430ffcd4474f1fa4f6c27463787ae8b7f13de6d8eae8b48679f7c"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/027.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/027.bin",
           "bytes": 262144,
-          "sha256": "e953a5781ef5b4ae7a05a04ed4485b14b789d9265fa8536a765d519849f35a3a"
+          "sha256": "28524290acc889efb9ac9c07f69dde271c9adaaf12b6bf70e3b1cdf64fed1812"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/028.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/028.bin",
           "bytes": 262144,
-          "sha256": "38aa23131cc2bb3f618f7971520d81df62c389ef9597371d5323357fe140ebc7"
+          "sha256": "6150123316bab5e4a5f12dbdd23e51d42f1d2645977092c4b28deffbd6f31751"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/029.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/029.bin",
           "bytes": 262144,
-          "sha256": "01e8176b02404b35de3d7bbf943b67292a4ef80546ef0cd0973809ced422a5af"
+          "sha256": "c468ad6a4bd3a6ce2f31fb466acb0d5cf04ed61ac3a8596b828f667e522f77cd"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/030.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/030.bin",
           "bytes": 262144,
-          "sha256": "c766861c004c66204ac1dcdccc42a138efc69673613d484386ac160e72ae39b1"
+          "sha256": "f4e9ec53308608614662cefa3a2d0ee23c04f2c96b6cb4dacdfde1e6febc397c"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/031.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/031.bin",
           "bytes": 262144,
-          "sha256": "df0b3ae77e9c34936f2cf9e128a284e6ea8ee7316b02a3f7ec672e10194d1b23"
+          "sha256": "fe26be986c0e0769c00273c240899e6d8d4201e91566f51d876289a270d18a75"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/032.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/032.bin",
           "bytes": 262144,
-          "sha256": "0985a72ff8dbd5b80ac09ff5272d2feb3ba38291e7109169f1d507d072a6fec0"
+          "sha256": "4d9d1ac87962b280b7d1dc2cc6afb8f7e815556072880d96ec7d45cf71282905"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/033.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/033.bin",
           "bytes": 262144,
-          "sha256": "2dbabace5b84f2013d7b0efdb3206b3588e847d2a14a0f3e1bcced9312a59475"
+          "sha256": "8416b2e5f7256cccf21a725958f00455e5cee0c4c9db775ae78e68451f4636a2"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/034.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/034.bin",
           "bytes": 262144,
-          "sha256": "88092524cfdeb61844f4535bc568151afc7a62ac35f775b8f2038775f04f015f"
+          "sha256": "c0d007cb70b3e02485ac1f77383753503e2eb7e02d1c57f47ff689fc60622ced"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/035.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/035.bin",
           "bytes": 262144,
-          "sha256": "4f552b5b7ceded5d1bf6a289495710806be43bf78f33d3cfaf3d866c6d53c32c"
+          "sha256": "fe7c4d6f90b0c31d1c1c5b55bd993c5b50755ebf77f603c8a46a08a86cb1d902"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/036.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/036.bin",
           "bytes": 262144,
-          "sha256": "7daee5fbf4b282712fb74a5909fbc10efea9436221c6fcba5f968f53b812c767"
+          "sha256": "3c237dd7749a3bb5d4fabc65929c99635903b948cf98273ce450a64ec529440c"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/037.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/037.bin",
           "bytes": 262144,
-          "sha256": "ae99677a178171ee732e5120b3abeaa9955df25025446bf5e566f7e52f83c2f7"
+          "sha256": "f3c4f4077794c39e170e96c428d0d94d98d143aadd50d0b0605f1b8d5c940fea"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/038.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/038.bin",
           "bytes": 262144,
-          "sha256": "96e0d4bb1ce54c5063aa514ae8e4ace55ce12bf40c19142e4a740c15d46d3f8e"
+          "sha256": "a7421b63d4c867e410fedf7cc8953bd007eeda2bce899a80f4ea13e6f14cab3a"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/039.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/039.bin",
           "bytes": 262144,
-          "sha256": "b6b20346b330deb6eafac8dfe66190b7f3386204c4ad7f50c55f075cafa6361b"
+          "sha256": "3a114e1d37d77a5a247592c027745bba61f0ed302a9ef1a9a31825870a483551"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/040.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/040.bin",
           "bytes": 262144,
-          "sha256": "592a1c79773598a7d5b2b4efc90a9d81e0a2324819fecc5413d10e61a15b3584"
+          "sha256": "694a78f3a98df283e4313e0ed89a7599fd6b5fac5130a6c36a6ba8975ba03990"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/041.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/041.bin",
           "bytes": 262144,
-          "sha256": "34ae3641949d50e7df99f35b183c11101a0ef189c9f55b5e5e3b2bc1f6db8b82"
+          "sha256": "bc335ea16ed59d88855721844225aa422b3a528a798c4b399b0ea668296b96ee"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/042.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/042.bin",
           "bytes": 262144,
-          "sha256": "2db716b61483d7de32862fdeefd96a440a3e9811c31f07d3580856d12077f223"
+          "sha256": "01f0a75f6a5a0ab8d59a6c1b98355469c0236f29bc2882255f45926b208c1a5c"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/043.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/043.bin",
           "bytes": 262144,
-          "sha256": "cbf3bce9a021e80d8d5c77ad60546692e3bc774bbc30466e6d297390a8eeb313"
+          "sha256": "2b4ac774aef67d131e70c614e5adee105294f22ff9f9fac50698de4e33e53b23"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/044.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/044.bin",
           "bytes": 262144,
-          "sha256": "648b8289df7b3c2ab2df0d68c6473253616afa7fa45888e4d09ef4e56bec41f8"
+          "sha256": "6761f6067b5301c00629fd919d6956805d4b70d4cffc4c0c1eff5ba61156abb7"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/045.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/045.bin",
           "bytes": 262144,
-          "sha256": "ea94ccb12fc8ac35d4f2eb8397d040c0f8d4bfc0b5b6ec3f117ba27519320d93"
+          "sha256": "d0a651410fd7dc14b15fe7eb5a9c8477ccb85fbafdc60248f76404fd8c90f0e3"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/046.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/046.bin",
           "bytes": 262144,
-          "sha256": "7f0dd1055ab76320bbff0725ad023cfff4695e85856eeed27429de4249dbf617"
+          "sha256": "778e52f484a5ed7e85a1fdd756bb23b1811fc5c67a3dbda89aad27653723017a"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/047.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/047.bin",
           "bytes": 262144,
-          "sha256": "0f7542f2eec0e535982dbe0a40c52cf15c8a0f7f598e570950555e3c38bfdeef"
+          "sha256": "aeaa93a7a150ed0a5f51649883380e9c8fd773c1f434dfdb4e407b3ef11c6b6e"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/048.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/048.bin",
           "bytes": 262144,
-          "sha256": "3be1b47e24e63b368126e1776edc2050f69ae51ebe995f8d281649af67d4d219"
+          "sha256": "666f5bb2dce6127435a6a38c5de656c52b5a3f1206a78d4074662c6cc72718b8"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/049.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/049.bin",
           "bytes": 262144,
-          "sha256": "3c00f5629d642b34d589ad1a821869f8bcd68c15f24bf97efbf7738665b91cf1"
+          "sha256": "88a9f736612789d6f8c66af789d02a0a5b911cef9552e10fc775986f35b14a47"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/050.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/050.bin",
           "bytes": 262144,
-          "sha256": "db490fcc2defb956cfa9ff6208fdb2e6329d7f0bbd0fca10ebcabb8b2dd95bcb"
+          "sha256": "50080ad02e0f1da273744a20ceea3389e9342e431aa1ff4f987f41ab3d40f6b8"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/051.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/051.bin",
           "bytes": 262144,
-          "sha256": "50f1523c2ab52e2d882a686516cfe36bcf2233d528b66a746f93cb3b796138e9"
+          "sha256": "1244c1e509114be6cb18c8dc05976df88d728b3885be76ff45a51a944a450ca0"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/052.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/052.bin",
           "bytes": 262144,
-          "sha256": "70541915470a389ddfc3c67e6cc72d15d2a3bb6589c4d7fd6998229057895c98"
+          "sha256": "417e94265ba56cf3118a3fb414e4c17d7f01933fd6a31cababd0841a81b0667b"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/053.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/053.bin",
           "bytes": 262144,
-          "sha256": "d4f36ff943b8352bea1cdee0b4dba064d1b3e053a6e36cc865eaa299197d7496"
+          "sha256": "29046a1f5bdaf60aaf4d77dfef5e07df56340a41152b78d23ec19b931b35a303"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/054.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/054.bin",
           "bytes": 262144,
-          "sha256": "19d798ae5c27431c65971df5dc1798353352c854444350324e83b8a228509f44"
+          "sha256": "2fcc27c27c6d8b4b8bfdd7f88ebf807ee7fd7cb7f83a4fe66652c3394401536a"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/055.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/055.bin",
           "bytes": 262144,
-          "sha256": "ced4ecf80a96ac8822c732d074397c40b3c9cfc1f8d3c2ce6613ef62dffc0de6"
+          "sha256": "94ab6b03e329ec1d22378361fb22b45082b8bed82395634c087fcb2e5b7808fb"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/056.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/056.bin",
           "bytes": 262144,
-          "sha256": "3818930a5bdd3de27c2cfa5be0bfd36469da39c0e27881de468c20cae0824dea"
+          "sha256": "b306d8635617d0d227e62ed68564eea0dcc0d9d36a09b70c7c9bc953d8d10e56"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/057.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/057.bin",
           "bytes": 262144,
-          "sha256": "02598d6f9be3a8fd54dc2d4f7990a7da5e810a5987065ccbd5bcbbe815141622"
+          "sha256": "3a376cca88ca42112fac7f0faa29fcedb45c826b02f0806c3a6312f1b0a19970"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/058.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/058.bin",
           "bytes": 262144,
-          "sha256": "3bc9199e40f92296fa4a891c42c741deb208af71edee45d4dc718f4d54f45290"
+          "sha256": "9f9729bc3b90adc67c04814673522274410b122cc8ec29e151f83b0d55ae596e"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/059.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/059.bin",
           "bytes": 262144,
-          "sha256": "89e14dbc6a041b959dee123e5c32cc74ded07e845c806a5531e173644f7af074"
+          "sha256": "8c1f3aa850c07f81b60b5849bce159c8d212c598f4f75c576ccc4ce23223320c"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/060.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/060.bin",
           "bytes": 262144,
-          "sha256": "c39d645a0a557ff24b82deb4be37c2066980fb5336bc61e45bcfbc663e2488b5"
+          "sha256": "9551ef5489de9862828637f40dbf9a6fb5dc8a45e87625f0ed18ece8780a738c"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/061.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/061.bin",
           "bytes": 262144,
-          "sha256": "0962a3983ac3baec5cba935436f62f2782d35de4b92059340b560d03c8136398"
+          "sha256": "7bad19c6b5aaa77b69b8cfe24202d6803ce408ff3fd18e290321abd315588774"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/062.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/062.bin",
           "bytes": 262144,
-          "sha256": "22287c9190f4516e72847c0fb252f108e9f7521b5d30774101eca306196c343e"
+          "sha256": "488c3643665a615949a7ae26ee2f77f2df3c228b4b68194c5c0746da9a1a27e5"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/063.bin",
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/063.bin",
           "bytes": 262144,
-          "sha256": "9ae338e55b0da8d0b9e749eda92df953c6b07c72d0c2650a0d5f7f68d56e2242"
+          "sha256": "3759e60664e85609a26533072b404096d7229cff6e6dc9364d0e20f3f3dbaf26"
         },
         {
-          "path": "SoatiGuyo-5.4.7-Update-Notices.apk.parts/064.bin",
-          "bytes": 1398,
-          "sha256": "43905fb04f990f20ba5155063861feddf2b0acb5dac983d94ed19ae633840a80"
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/064.bin",
+          "bytes": 262144,
+          "sha256": "0c06af9505944be91c7f30ab0037048d4f946a55fdd5872c20f0592441901aa6"
+        },
+        {
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/065.bin",
+          "bytes": 262144,
+          "sha256": "d9ce9ec2b7d2d26ffc11ada37e50a3959f04c6b31dc4825bcabca46c17e1dc0a"
+        },
+        {
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/066.bin",
+          "bytes": 262144,
+          "sha256": "af7cb61ea8bd48796fc279f935f657d0bc91b0ab81ecc275200099d1f867c7b5"
+        },
+        {
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/067.bin",
+          "bytes": 262144,
+          "sha256": "e2706f427412a1e5fc53ece90edfa2a2f197ecdd5b715e88395869d685553f2b"
+        },
+        {
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/068.bin",
+          "bytes": 262144,
+          "sha256": "4d8dfb7fc55875502b5af6065cbdf02e0142f0273c4d0d5abfad2a12d4f40a06"
+        },
+        {
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/069.bin",
+          "bytes": 262144,
+          "sha256": "e8483fc9fa93e4d43302daa8ccedc6e5e5d0ce048335c703f158f5654c193e68"
+        },
+        {
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/070.bin",
+          "bytes": 262144,
+          "sha256": "6f33dd2f7cdabc8b0eb1a7c0ed4da18925a3a3aef595a2da1b2f7de9c263822b"
+        },
+        {
+          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/071.bin",
+          "bytes": 83464,
+          "sha256": "9914956d1ed26f24f7825b8a5a254aea16e3974fb1ea3645230ae1f7f9eb29f1"
         }
       ]
     }
@@ -338,18 +373,18 @@
   "docs": [
     {
       "name": "Readme-RU.txt",
-      "bytes": 2145,
-      "sha256": "1dbb7bea95379a8a1872393dec4bc417f2cd826ac04714582bf71ed621b535c2"
+      "bytes": 1233,
+      "sha256": "91bde942150ba29ac8253e733d8a88733a1e625b0805651f88019593011200ef"
     },
     {
       "name": "Updates-RU.txt",
-      "bytes": 936,
-      "sha256": "7250706774c69ca87ea5e96f6fecc6d1d63636eaed6188cb8670a84886ab17e4"
+      "bytes": 733,
+      "sha256": "a15eede556c8af6d4fa2c50b4dd8e9c962f494ba95baa42814f93da452ced2a7"
     },
     {
-      "name": "Testing-5.4.7.txt",
-      "bytes": 292,
-      "sha256": "8c300503c5867fc4022cff48450ad742e6aff12263e9a12db79418a6471620a9"
+      "name": "Testing-5.4.10.txt",
+      "bytes": 228,
+      "sha256": "f50ee50da26ac53953d5ec1f1c6eb0bb201d1a52b47ba9fc97c87e8063c7298f"
     },
     {
       "name": "PublicationStatus-RU.txt",
@@ -358,18 +393,18 @@
     },
     {
       "name": "verification.json",
-      "bytes": 322,
-      "sha256": "d7abcc60c9f96ef19c5cc06f24113f3eceb578889cf8580f65196b999d89368b"
+      "bytes": 360,
+      "sha256": "eff4b4d7498d670545f3afb3c6679fc0f37a9fdd88e78fdde7cbaceb99642009"
     },
     {
-      "name": "Strings-5.4.7.json",
+      "name": "Strings-5.4.10.json",
       "bytes": 159,
-      "sha256": "5d1d1b8faa10aa8ab26281561429542434dc55b562d2d97756e6be0c1bfa7517"
+      "sha256": "134954be0ef1d313c9fe0211c785bd40f34f30290ceb73b8fb495735ef14ad7f"
     }
   ],
   "install": {
-    "name": "SoatiGuyo-5.4.7-Install.zip",
-    "bytes": 15146803,
-    "sha256": "4f8524135fe5061506d8518b51ef1ad1fd2cc5cf10c1c2edc1b8adb2a96ac368"
+    "name": "SoatiGuyo-5.4.10-Install.zip",
+    "bytes": 17056681,
+    "sha256": "2d970a45608dbf498af51522e8bf074a66567ac1aadb00e6f71648518ca7d4fc"
   }
 }
