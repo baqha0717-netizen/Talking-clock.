@@ -1,311 +1,351 @@
 {
   "schema": 1,
-  "version": "5.4.5",
+  "version": "5.4.6",
   "files": [
     {
-      "name": "SoatiGuyo-5.4.5-System-Language.apk",
-      "bytes": 15713618,
-      "sha256": "19e38f77b11d1c3342543876ca0624863f5922f0bd6ea53952213fea38bff9d2",
+      "name": "SoatiGuyo-5.4.6-Offline-Voices.apk",
+      "bytes": 17798982,
+      "sha256": "e8b82ea195174601a3ffb0a1f9b7328d748a6942c6984fcd0d98324f1ed1ad0c",
       "parts": [
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/000.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/000.bin",
           "bytes": 262144,
-          "sha256": "9c1dd8ba89fc7f215bf051588acbc4afe4583d237f354366772bb62ecea81e3e"
+          "sha256": "8d4a237ed35b7cde7df82d2d0c6ed8784be1c9e160de7b9c2408eca721f76fa8"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/001.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/001.bin",
           "bytes": 262144,
           "sha256": "32941e450be23159e6af4efa4625f3a4e85e64b6a1837927620584f54c5f091f"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/002.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/002.bin",
           "bytes": 262144,
           "sha256": "d4aae5bfde4335569eb62fa1201acc76e90f8286dd13a933668edbca032484d6"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/003.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/003.bin",
           "bytes": 262144,
           "sha256": "b4e30aa02886bcff6a456a39a26b4bfd03c1e5e937164bb6db3ef0ba2038e72c"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/004.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/004.bin",
           "bytes": 262144,
           "sha256": "611013b7fc897131d85cc1ebad105aa56f0e8341dafd96e5ea016527a81bbadc"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/005.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/005.bin",
           "bytes": 262144,
           "sha256": "db2e59080a531fd6c27ba9e51e2bcd432184a20536e6335986cbfd95ce0dd653"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/006.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/006.bin",
           "bytes": 262144,
-          "sha256": "2896a08fe93065434f3d298fd509736e666e75587ed307a58c583ef25a22eff5"
+          "sha256": "23261fde255f0b5a7642bffea588ea6995165af80ecb55c7f241d3e7860b0ad0"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/007.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/007.bin",
           "bytes": 262144,
-          "sha256": "c0ab8780be31111ab39f93f5bad9d952f2838606ee96e7581f2d121bc7a6afba"
+          "sha256": "b3554945f3ca938326977fd7aa5ff4aa59c152a8b64081042e2356ce4676a44c"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/008.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/008.bin",
           "bytes": 262144,
-          "sha256": "8f1178f688b56e187acf748ff0eb0e15cb57b19323b7207a8425d85474dc13e2"
+          "sha256": "27eefdbf10a24ad00cb921e07b76c92bd25c5b184b89a01b8db095434a761275"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/009.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/009.bin",
           "bytes": 262144,
-          "sha256": "7150e0f7acc5cd3bf6a2490cb34c9a1ddb969b7632d4968ce0318f3b9d8ba75c"
+          "sha256": "8d28ae7f87be1bad796b11a1895f35a4d7b83996cf362a7cfcb6611106d5000f"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/010.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/010.bin",
           "bytes": 262144,
-          "sha256": "77c03a17cd2cc6d571e5f1a643cf69bcaa67945f8287d979649277a6c2dafef2"
+          "sha256": "215adb5b4ce00dd3b20a6e27b71c20a9297ad0835e9000390240ec63f6f6710e"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/011.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/011.bin",
           "bytes": 262144,
-          "sha256": "cb49ae08b9a160845ae670a9baab06eae25f13d420a68f94834c025b1348dc42"
+          "sha256": "8a214552e2c9fc23ef2ab029b31d4e8015d241003f42366085d217a60bbf8dc9"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/012.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/012.bin",
           "bytes": 262144,
-          "sha256": "589e83fc1cc00240c84368c77af1679a02d4ace90528a0bb2156638ad12f6731"
+          "sha256": "3e31e6f7f271466ee68f07b4464834c2b51e98d9476d2c081e945ffc759a7fe3"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/013.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/013.bin",
           "bytes": 262144,
-          "sha256": "610aa472c46e333e507bbac742a86ec8087e0a2d042e0a57a2354f6e778c7e5a"
+          "sha256": "94c5c586ea4d1248a3bf185944c43ee6e069fe059b49acd0e68e6b62c16c4643"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/014.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/014.bin",
           "bytes": 262144,
-          "sha256": "3c86bf7804fea1eda5ca0fbe859a0d1c8f342b6e06cfa61b09151a9cfb499e1e"
+          "sha256": "7072056b3ab14b34603833e091dadc7cece7fd7f8bcc8b560230d406c5cd81a3"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/015.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/015.bin",
           "bytes": 262144,
-          "sha256": "91e4d34893ed2251d906348b6b2c128a9371a69a866610eacb4e5c4e71114bfb"
+          "sha256": "ce1f8288a0baf2f6b59234a84fe80e18ff48074e6fc96fcb11a7381d9a2e8120"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/016.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/016.bin",
           "bytes": 262144,
-          "sha256": "7e1d6435108a14ad45162688c2788f2d8aa90f7d728e6753d922bc075463192a"
+          "sha256": "813284e7f01b8cd0dde0c5fb380eb67eb2cca77734b7980bd7bfad22ba318ad6"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/017.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/017.bin",
           "bytes": 262144,
-          "sha256": "f35daf303bf9be651e4c183b330448f61d5cefb9dbae3fb85a19645c9b24371f"
+          "sha256": "bf6beac4dd63a9f114bb20f7b3ff5df0b96195ca870a53f870ceabc7ce7449cf"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/018.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/018.bin",
           "bytes": 262144,
-          "sha256": "7e8ab04b51806b445fdba1fe983d11280333f46f57de321df19d40c6653dafa6"
+          "sha256": "d031461b6410cc02f6e6f3159c4d08a6d9f9cc92db9bb3eb6f85fa5f2ffaf4b9"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/019.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/019.bin",
           "bytes": 262144,
-          "sha256": "132275356184833ca88741f0eac3e6fc6d1d0a2d52a877e0466553a3c814eda4"
+          "sha256": "eb67fa32c4902b50716a8bf34813035f6828dbd0f0302ddd53ef8633295d2176"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/020.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/020.bin",
           "bytes": 262144,
-          "sha256": "8277b6effb1bd9a76947b283f4a52d16f8023b90cfb3c2b0ae41a3a21598a7cb"
+          "sha256": "a3deabd9e10c2b5e25ca561fdc645ede0d134a3969aa2f1abbb8fd10bfb306d2"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/021.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/021.bin",
           "bytes": 262144,
-          "sha256": "a5794b8d01cfa030a226a647af0d55f257aa27287e17f445333e0adcab4b2f9d"
+          "sha256": "386cce01405903409b7d66125734893de2795af2fceec57dcb7897ed81b23cea"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/022.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/022.bin",
           "bytes": 262144,
-          "sha256": "47950ba2d12faa52f83130969a5c9d01724816a736c5704629405516f7aa2289"
+          "sha256": "d38c4baf3df2482c5ae79e104cd0b273e762a78dac521a832882f5efb5c0eb66"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/023.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/023.bin",
           "bytes": 262144,
-          "sha256": "8723fc780aa04494372c953bbd8bc6d22887aa8acd4bdf2c5becf5aadeccfea8"
+          "sha256": "e22f5e1866cd4ba305ef9169ec3bbf06a631debca720ead9e96ffc762a04c772"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/024.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/024.bin",
           "bytes": 262144,
-          "sha256": "b20486bf86173a7a9aaffc147a342f63603416431fa256d0ced1fc8ec74884d1"
+          "sha256": "9f4eb72d876a0f330533ed9dfa08c4eaeb1b9e98455cdab0fb21818c5e3efa24"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/025.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/025.bin",
           "bytes": 262144,
-          "sha256": "1dce4a23f7d1f7da39252a0e7c4edc05bac535c75a4961193ea023219551abd6"
+          "sha256": "d48c2dabd31cd63254aa2330bc2def75a0eaa8ca3805d9b255422a987d547459"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/026.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/026.bin",
           "bytes": 262144,
-          "sha256": "2b02cda9f3552af5d89e749bf03d449e918458e8f6961805bf394a499e5da607"
+          "sha256": "d08cb371cc65811f1417a2582d825ae102daa6444ce0ffe7b2c65825fa09ff63"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/027.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/027.bin",
           "bytes": 262144,
-          "sha256": "0f45c8ea0190b8c442f8cd12890341daf41f92494c237223b7901984edc72d38"
+          "sha256": "e953a5781ef5b4ae7a05a04ed4485b14b789d9265fa8536a765d519849f35a3a"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/028.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/028.bin",
           "bytes": 262144,
-          "sha256": "cd5670826a5e9e86cbb0e46809bf98bf044cf694639d554c669f11e03a44fed8"
+          "sha256": "38aa23131cc2bb3f618f7971520d81df62c389ef9597371d5323357fe140ebc7"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/029.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/029.bin",
           "bytes": 262144,
-          "sha256": "a7078146829b972d8179411ea19f644694ef77d17a5d8ebef2ccb82735c67b29"
+          "sha256": "01e8176b02404b35de3d7bbf943b67292a4ef80546ef0cd0973809ced422a5af"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/030.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/030.bin",
           "bytes": 262144,
-          "sha256": "5188f6ffe45bb2516b87ac6b031ccb21791cc8f467656d311d96d8af18d183fb"
+          "sha256": "c766861c004c66204ac1dcdccc42a138efc69673613d484386ac160e72ae39b1"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/031.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/031.bin",
           "bytes": 262144,
-          "sha256": "8b30551306ebc3492c186307ff2d167b8080a7699ad700b13f2b2bee8bff0eb0"
+          "sha256": "df0b3ae77e9c34936f2cf9e128a284e6ea8ee7316b02a3f7ec672e10194d1b23"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/032.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/032.bin",
           "bytes": 262144,
-          "sha256": "cb78b91a1be7964cc87ea714529baf58a89f2f1463b6b539150d77092293b399"
+          "sha256": "0985a72ff8dbd5b80ac09ff5272d2feb3ba38291e7109169f1d507d072a6fec0"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/033.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/033.bin",
           "bytes": 262144,
-          "sha256": "b20301cc052c780a237b19c2aa204d535941194ade4674a5eb616bbf49508fe1"
+          "sha256": "2dbabace5b84f2013d7b0efdb3206b3588e847d2a14a0f3e1bcced9312a59475"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/034.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/034.bin",
           "bytes": 262144,
-          "sha256": "0a142e56039f82815643e2a1d36f411acdd678124bd69924c98fd49b476abf20"
+          "sha256": "88092524cfdeb61844f4535bc568151afc7a62ac35f775b8f2038775f04f015f"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/035.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/035.bin",
           "bytes": 262144,
-          "sha256": "7de0a54d01051e9f0ff4f807f9b684ba703790cc3a83d494a8fb229c8e4850c6"
+          "sha256": "4f552b5b7ceded5d1bf6a289495710806be43bf78f33d3cfaf3d866c6d53c32c"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/036.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/036.bin",
           "bytes": 262144,
-          "sha256": "7d3d0fd632acda7691e0fb09dfbdf504d2698896da8592a37f1bdc21b79e8040"
+          "sha256": "3f400eea775d475287fe984a0db3ee5a146d4b1336ad104a197078794eb1f996"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/037.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/037.bin",
           "bytes": 262144,
-          "sha256": "6a81a3628033dc95c462fffcdc0c9cfd8329050e37cfdd65c187c23eb447f6e2"
+          "sha256": "4fdabbbfb2f49411f4af8c5c9db71df63655cba3d7e54e488e510c29d90262dc"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/038.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/038.bin",
           "bytes": 262144,
-          "sha256": "a77e31016083168257ca8a2258ea55233ec9bf78f1c34d0a6246510c39d52fb6"
+          "sha256": "6b1554204ba5a3c495d3a52c0809729a81064cac13aac5782164d65a9b09a14b"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/039.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/039.bin",
           "bytes": 262144,
-          "sha256": "339e3add7a1c9395e98be8ff87292551bad296c0b9a267e9f9c7d51df32a40e0"
+          "sha256": "7a83813c537657a67aa562d5387eb78023fd608d07baca59f84d62286b746e45"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/040.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/040.bin",
           "bytes": 262144,
-          "sha256": "348c66a15767d5ebbcf0ddefebc244604521d3e7b3f007d2addcf03ffe0c5df1"
+          "sha256": "ba21af8044b1fd5011d719f55f8e3cbe5d9935317c43d1272ac0d9f4de018217"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/041.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/041.bin",
           "bytes": 262144,
-          "sha256": "f99a402a3eb8d26c9d9490cbdaff670141ac5cc064bd06c5e1f60086b60eb4cf"
+          "sha256": "38cd9bdee6b9f96f5b563c19312f49c1ea797945a758f8b4dd5233c7314904f7"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/042.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/042.bin",
           "bytes": 262144,
-          "sha256": "fd106371c69f5015fa2da472292c5d8134d334140a14bc8bcdaa6c35a4dc3094"
+          "sha256": "c046537ad60b72c74ecc40d385f32062644d5bdd73376148d9029dfe62c85f03"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/043.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/043.bin",
           "bytes": 262144,
-          "sha256": "57481da32abc65679a7c3a8133c65764400e2fa3237fbb0e439cdad3eb8981a4"
+          "sha256": "f68a8212ca9b1f983e9920f353e819ba8325d33689f9020d67b09e06e143ec40"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/044.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/044.bin",
           "bytes": 262144,
-          "sha256": "47607300120396c60e899f604bc6dae177177dcde067fdce9f646038f859a710"
+          "sha256": "0a0bcfe9f6c410aa5c2946fe182926f84f148711e74abcd7cd7cc5f53efb71f0"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/045.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/045.bin",
           "bytes": 262144,
-          "sha256": "9ef08fa6c927135f80a0a0c871281f2e480014e30d4c3eef3459ff7d8d89fd35"
+          "sha256": "655078db5c5c41303d144a7063a0f0e075a5cf0eba8946659bb67269ab5dbf5c"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/046.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/046.bin",
           "bytes": 262144,
-          "sha256": "5a04e0de263daa2f9e3c51e47af58bc18de34ddf1e9fd6892f2e31f51feb0a7b"
+          "sha256": "34023b75b072798cc18f0ea346c46bb17588e5c69d64d9a93b4ddec04791d283"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/047.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/047.bin",
           "bytes": 262144,
-          "sha256": "398a1b2c1edacedd9dedd7f93e77a51253f50366e7ded54505b208deb7175b52"
+          "sha256": "b785eab0bbcb5663f8eb6bbb73a198e52ab68585564c2b2e151cb0b09391e1b4"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/048.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/048.bin",
           "bytes": 262144,
-          "sha256": "2c3c931ced64800f2c9ec76a77211fde4cae3c9c94758046999acbbd20dad615"
+          "sha256": "10785c0691a35c42422a0687dec0c097eeaf3eb8c6d02095b27d63174e46866f"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/049.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/049.bin",
           "bytes": 262144,
-          "sha256": "81338675df982b93963788f53536c9f7a501789eaa7da0f12251ffa7721b3ed6"
+          "sha256": "5c39c30f06af13f06229e50104fdfecc63f790510980cb540decffe7f5acade3"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/050.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/050.bin",
           "bytes": 262144,
-          "sha256": "0e31252483003a1a713b9b12b99212c9882886955466eb6a63a9c6501ef41cd7"
+          "sha256": "1904eec99ca1cfdbce65df180e90033e572626f6bef5b3594e00306d36e921bb"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/051.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/051.bin",
           "bytes": 262144,
-          "sha256": "40503520c59bc334fd2420511d37c78bccd7de6d7d66aedbcbb96de89225beaa"
+          "sha256": "c246116088218bb05dd28744e3c2a850526b8703983a46ac7800ec71da0ffc68"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/052.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/052.bin",
           "bytes": 262144,
-          "sha256": "fa7b830899132f86c522d626fb9cf0ea4c949e96fc0391e1f2e230f69a2f8f85"
+          "sha256": "3675c85c4b3b94e88a085a051ed8badf392e7ec1cf3fe0dcf8038bef4efd125e"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/053.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/053.bin",
           "bytes": 262144,
-          "sha256": "8ce18818026d55f905bea0850fd846ad5e9f690f1702e38616ecd1bbbbbfdc34"
+          "sha256": "5b5ee7432a8ff0c9f99be643c0e85beed626ed02f7060a9d4061b9d512dd9742"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/054.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/054.bin",
           "bytes": 262144,
-          "sha256": "55e75fe860e423e220cd97ea694f5779d4009c613a2f9e8c8f5febf1b79da959"
+          "sha256": "deaeee13cda1af16b1ccf661f97f84509eb3e05efb75d0af4c006241a412a5ea"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/055.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/055.bin",
           "bytes": 262144,
-          "sha256": "20511936366e0aa831071432ed172fcfd9a7cbf08edb3e023314144c61cbfbc8"
+          "sha256": "81aa16689651edff1949ee98833e8bfe08ac2877e7588dc9dbcaa6b7c986ac4c"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/056.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/056.bin",
           "bytes": 262144,
-          "sha256": "0d79c28d00b59aae117db90f143628bd32ec18dbe12693f6a040ae5861783372"
+          "sha256": "51d0a575fc002396956b74fd6346981af243183b567819223993c90a574162b6"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/057.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/057.bin",
           "bytes": 262144,
-          "sha256": "23992e0d30b7fccec5959ff462e4bcebf5f1058d838f67caa3ce4bbd35769150"
+          "sha256": "237d1a3f5372d85f15f3e18f7162862dc519e7054a7cf5d52af293ac91a56156"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/058.bin",
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/058.bin",
           "bytes": 262144,
-          "sha256": "55a1e56170616ab61b5f44ea4519238c3a525a7e3a49edd9afc61b826ead73f9"
+          "sha256": "512498ecde6fdbd8e508a63bd341f961458907ae647cb42cf2c667f037d7eb1d"
         },
         {
-          "path": "SoatiGuyo-5.4.5-System-Language.apk.parts/059.bin",
-          "bytes": 247122,
-          "sha256": "f3ebc875ac2ad677583cabce7d0d536a775971ed700b80758742483920e35b93"
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/059.bin",
+          "bytes": 262144,
+          "sha256": "f2d051cd4d506697ffc459262da9d8f13860b6ce9ffc8d173990283a320591a1"
+        },
+        {
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/060.bin",
+          "bytes": 262144,
+          "sha256": "9cfe943607de80f70d859e3b55cb13aedeb50735aa5deced758b1ac661d189dc"
+        },
+        {
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/061.bin",
+          "bytes": 262144,
+          "sha256": "ede3b166aec0ba6091d8219f3ade87c749022f46daf5af5a8a395af7427449e6"
+        },
+        {
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/062.bin",
+          "bytes": 262144,
+          "sha256": "fedac2d9184bf4282122711fdfcc53c544b06b3829bd59389d191766c3972b30"
+        },
+        {
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/063.bin",
+          "bytes": 262144,
+          "sha256": "3267e46c18e23cd3952490155a26c643736a59c27116d5a3b44df5c6fc2cb6e0"
+        },
+        {
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/064.bin",
+          "bytes": 262144,
+          "sha256": "6efb9891ed882fa4657d316e3eea36e635075d023a7e9c2376eaf8de820d03be"
+        },
+        {
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/065.bin",
+          "bytes": 262144,
+          "sha256": "8006f160fb0d62a6f7f9bf0c18eb0725378359a2f98db5e065dac096b7f7b002"
+        },
+        {
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/066.bin",
+          "bytes": 262144,
+          "sha256": "9fd1d0c0d89f170e9c12fdd642e62bf4c34a0cdb6cf4005cf88587d85a2eeefa"
+        },
+        {
+          "path": "SoatiGuyo-5.4.6-Offline-Voices.apk.parts/067.bin",
+          "bytes": 235334,
+          "sha256": "1b5c1b121e8bb78541cac60a3d1723f502fe449d0c448913525de4e3cb0f8d7e"
         }
       ]
     }
@@ -313,38 +353,38 @@
   "docs": [
     {
       "name": "Readme-RU.txt",
-      "bytes": 5426,
-      "sha256": "0199f85e71890df60c74adee69ad50add963c1aa9f80d6a88968169ba8c98c53"
+      "bytes": 2237,
+      "sha256": "55d6160f1f35e7ef59349b8c9019caf89e61a14a9854e3569131de504e1a99bd"
     },
     {
       "name": "Updates-RU.txt",
-      "bytes": 2171,
-      "sha256": "690e5289c28cf908281134456509c5609c8d37f2fa98bd949db1b4a500e15cc0"
+      "bytes": 774,
+      "sha256": "72b3a2ed0ca21e1cfb19a41a947723038b691ee602e090d92100841b08bc46a6"
     },
     {
-      "name": "Testing-5.4.5.txt",
-      "bytes": 720,
-      "sha256": "b3c2fb95a79b93fa9f580b26523f27955f78d21c0fe20b68f30bc7b30dfdd16c"
+      "name": "Testing-5.4.6.txt",
+      "bytes": 286,
+      "sha256": "b3391d0346a159afc868d52c812cdd24d207c6254de3c23ef77fd2e7bb84979a"
     },
     {
       "name": "PublicationStatus-RU.txt",
-      "bytes": 218,
-      "sha256": "6d06dc7e18f8092a6c35d77f088628d554b0489d927d8d63af2fb12a7ead9b27"
+      "bytes": 177,
+      "sha256": "5407e3914e9118ff032c48a2a3432faa8d4a142309cf8de013328b91c24a98b5"
     },
     {
       "name": "verification.json",
-      "bytes": 928,
-      "sha256": "2a23a69d9353c3aff613b80c295d555bd9033d8946f4b1963d66a196c7bce9ec"
+      "bytes": 319,
+      "sha256": "8de4a20ffda5a1d32b0924e62dd05c26b11cb7bf122409731487150993a05521"
     },
     {
-      "name": "Strings-5.4.5.json",
-      "bytes": 288,
-      "sha256": "c69022266f12445b911bb07e3f5bdf35d74991bc789df4c4c4b69fee15b6c601"
+      "name": "Strings-5.4.6.json",
+      "bytes": 159,
+      "sha256": "5d1d1b8faa10aa8ab26281561429542434dc55b562d2d97756e6be0c1bfa7517"
     }
   ],
   "install": {
-    "name": "SoatiGuyo-5.4.5-Install.zip",
-    "bytes": 14171149,
-    "sha256": "741eca87dd465ca196537bf9e2d9c5969de94b9a8ff10af71211414eb7addcd0"
+    "name": "SoatiGuyo-5.4.6-Install.zip",
+    "bytes": 16070359,
+    "sha256": "a8b07b4a2f995de35f786d888c7f043f203b1e1896984c6e9f6346a4e2c2f19c"
   }
 }
