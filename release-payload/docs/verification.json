@@ -1,9 +1,9 @@
 {
-  "version": "5.4.6",
+  "version": "5.4.7",
   "signature_certificate_sha256": "bb7a2a71991e298561b66a23275dd3e1944483d8a9fb27816427f0eff40b162e",
-  "apk_sha256": "e8b82ea195174601a3ffb0a1f9b7328d748a6942c6984fcd0d98324f1ed1ad0c",
-  "junit": 303,
-  "offline_clips_unchanged": 903,
-  "offline_clips_added": 336,
+  "apk_sha256": "96b499f887c720b7562a150253e1124acd008ac59eacd1c28d8621b4220f60a9",
+  "junit": 304,
+  "offline_clips_unchanged": 1071,
+  "offline_clips_removed": 168,
   "physical_device": false
 }
