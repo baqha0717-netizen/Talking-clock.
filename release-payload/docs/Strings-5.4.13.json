@@ -1,0 +1,11 @@
+{
+  "complete_interface_languages": [
+    "en",
+    "ru",
+    "tg",
+    "fa"
+  ],
+  "string_keys": 606,
+  "arrays": 10,
+  "all_format_arguments_match": true
+}

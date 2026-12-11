@@ -1,371 +1,371 @@
 {
   "schema": 1,
-  "version": "5.4.11",
+  "version": "5.4.13",
   "files": [
     {
-      "name": "SoatiGuyo-5.4.11-Anna-Fix.apk",
-      "bytes": 18695688,
-      "sha256": "7e9570c3b7dcce0924c29bdc9da572518e9a4f5429c63dd29c426f67fec9a02b",
+      "name": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk",
+      "bytes": 18703963,
+      "sha256": "3476b9d14e23b2c97b95d70229041bda81a73689b3da658f001f128b88a4675a",
       "parts": [
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/000.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/000.bin",
           "bytes": 262144,
-          "sha256": "bc72189be7cca463a2d49e2868961e9ba32056b2bf6e8194afff0ba5f1b79659"
+          "sha256": "52c2700d28d99f0c3069e4979a761cc4f28a880bdb9a6a2f99c4520b70b023af"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/001.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/001.bin",
           "bytes": 262144,
-          "sha256": "3a415c98f7218ce953e34edbefbce7a540d79e12059d8303e7de74ee085e12e5"
+          "sha256": "4c11281b32fff9973f98559861357ee0202af33aafeb6214697074fcfec69f76"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/002.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/002.bin",
           "bytes": 262144,
-          "sha256": "dd06ff462a6a849335db79f34acb4036ca6c176959eaaaed7b9f652d4375187d"
+          "sha256": "79b7e61187f041ddebfddfaebd060c0644c2eed18e612c3911833a316b9c71b2"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/003.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/003.bin",
           "bytes": 262144,
-          "sha256": "98eb1d4b1128fc53bc9923efcfa9aacf4b2c2ba911e9fa893fd52d2590aa40ea"
+          "sha256": "74c9db84714b5ee92a8e2c324d38232e74c16bc2b32a374099de050b52f0293a"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/004.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/004.bin",
           "bytes": 262144,
-          "sha256": "bef21388fbc521be129606f366c95cd23c140ecc51dde34c5accfe89543e6ef4"
+          "sha256": "ece3ee5c25027b014c2fbcbc4c3f3afdb0cb7266e7c1bef24f7b3f735ddf3910"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/005.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/005.bin",
           "bytes": 262144,
-          "sha256": "e75039432fa7faab5b70b1f1b3d4e228cd7d6f854fb723bf8952dc20a973179b"
+          "sha256": "01ee2862a74eb4a5f4041472f9cc16df0e82523a9dd33ae44499e3925e3a20c6"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/006.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/006.bin",
           "bytes": 262144,
-          "sha256": "ad3e64378ab661e35e4a49b1b5bff203c69497ca2bd47f0cdd68c09d3a1ed4ea"
+          "sha256": "31284f444198360d5be9a5f14643a4f4d877842d0ed60f864a1443b50f337687"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/007.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/007.bin",
           "bytes": 262144,
-          "sha256": "24dc82397e61e0808509c543d90595b041ff55e79ce01fe247ee005cff21df9f"
+          "sha256": "5b8c9d75f8408f92a82dd6dd948240129ba33d678859ab08c4d52819e7e431f0"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/008.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/008.bin",
           "bytes": 262144,
-          "sha256": "463a72fc27c9a9f2213986d52c6f307ab54fe0c52542d0f6257f27bf167f540f"
+          "sha256": "bdf7722c35206a4602c40b29b9466a968def0138ae812a6e4fa1ccf5a2fdc193"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/009.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/009.bin",
           "bytes": 262144,
-          "sha256": "9e9caa30a4e193af0ce9ab881cb342d80590f6e0c6d3fc28cfdeaebdeb5dcc42"
+          "sha256": "b6de76c437fcc0c5e2b4bbcc9de9ef3d26121b94aa82e529706aa71f88269f6c"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/010.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/010.bin",
           "bytes": 262144,
-          "sha256": "c061bd0aaba9fa0ef13b5c1b2a2ef8e788bc3229cb8fb10344c54d2c965f2c81"
+          "sha256": "0e261b8f3e6150b1e9117a9619a549edaf7c5fa24aa760a6d42b8394a1816d44"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/011.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/011.bin",
           "bytes": 262144,
-          "sha256": "e1a105f78ecca2c6c3617b72f5b5cda93f0c396c7e3744eed3276fa3072085e5"
+          "sha256": "a792725466ebf6b7f092b323dcf4016498e4937480df66d5ea07a38246221e86"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/012.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/012.bin",
           "bytes": 262144,
-          "sha256": "7a03afd59da03da088be3df3c921b76f6a6444ebe926ca450985d1238eb3dc90"
+          "sha256": "4ad2cf7a5985d439872d923aef24945f8ce95f8aaec83de98fdadf7e8eb198f1"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/013.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/013.bin",
           "bytes": 262144,
-          "sha256": "31bc23537213a905b026735ae12fb29058e19f6a231415ee338d0938c6b8430e"
+          "sha256": "4bc0e4d0440ef71dadc951400e4ddb6f4adddeb6f5dd84a787527f82ad51df1f"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/014.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/014.bin",
           "bytes": 262144,
-          "sha256": "a3d5cccae1947193ff033192c3b01f5b222b36b008332797ff0d33cc3badc985"
+          "sha256": "996a783b619823818f2354303084045b6991593a91a96e1f75e8cf927c559d5d"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/015.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/015.bin",
           "bytes": 262144,
-          "sha256": "7c1076414199b4b7b31e8bee39448638e2a1569dcab74d579e17af59cd3fb893"
+          "sha256": "311b3d66d37bdc07fda7e8ce82fa4790c90f478c7f48daa9939fdea4463f459c"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/016.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/016.bin",
           "bytes": 262144,
-          "sha256": "1e92a2188c3089b379bde16e7bf1a1da52a194855c402ebbb3cfebcf8eccf72c"
+          "sha256": "e6434c57851d622d57d471cc59e1b77659b371e639bdc4207129d016522f958a"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/017.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/017.bin",
           "bytes": 262144,
-          "sha256": "0ce2a976c8c495e156c4f1e019044f58a2755bef8a6f077a85f82a09e1652113"
+          "sha256": "188e8c42c62ce98f21fa06bb2d443bb2c7ca50fa977b85811a3a4c3a15e5c589"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/018.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/018.bin",
           "bytes": 262144,
-          "sha256": "97e9e24425ed8c564e5e501048d7ee3a11fd17c45dc4bb6b1458ca752cf79f6c"
+          "sha256": "397bc5bca1dd656dd2cbbc5a5cac774c73fd47c2a464c9c3b2708610842cc706"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/019.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/019.bin",
           "bytes": 262144,
-          "sha256": "f59fcdf92f75131468caedf5fafc6091e61a3228b426fc17df21f097e3de3651"
+          "sha256": "403f23cdbc01f23883e7d4bcfe2ac5498352a5267585d15a49bd0d4d1dc1881f"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/020.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/020.bin",
           "bytes": 262144,
-          "sha256": "2dc9ffb77c5831b78470580e60573973ccd4c6da3a6ea190b10526df6c39d16b"
+          "sha256": "2495fa3134a10fdfd68f796606646fcd25bc88d3c0c0a1d5eb52a1b364c890e4"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/021.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/021.bin",
           "bytes": 262144,
-          "sha256": "d58087c852be7849fa53fe9d35370a0a704db96fcbfe29a5f6270856935fb704"
+          "sha256": "51ad918debc9406af0389e369d086b10def11c911cadec4b1f6173a63c42b711"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/022.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/022.bin",
           "bytes": 262144,
-          "sha256": "52971d25ddc5c93a228513e86e4cbb297f4bb66332dabd9bbbcdf8ad0fc185e4"
+          "sha256": "86f60a64cbf90bf7725ea088828d12b49bbb1de97e7327abe82a55cad0b6ff4c"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/023.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/023.bin",
           "bytes": 262144,
-          "sha256": "0246ad240c405f10309774d31825f197c3eac7058644eb586bbebcb2d7a2c6ce"
+          "sha256": "7f8150f7fb505a52b68f3c9ea904e4799564bc71d9c309bad431a2d6b08cf185"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/024.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/024.bin",
           "bytes": 262144,
-          "sha256": "71713dd28511c8e7c3b011b7601a46a4cd3c264232887a6fef3007f4c37a8413"
+          "sha256": "862eac6838e438617bf46e4d74c02af3798a6783b261414935f20f40a17a4808"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/025.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/025.bin",
           "bytes": 262144,
-          "sha256": "acc60794d3b37bc1e856f00940b691af32d4a0e026eb33a8552a5621b0be493a"
+          "sha256": "fd0ebc9e0bc22e5d730de8a12d2e7e3f725350b0f9bbd6ce125922acbb061c04"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/026.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/026.bin",
           "bytes": 262144,
-          "sha256": "a5899079e58927e0fb3393e97021a3d33d3cd8d4a7be71528fc3349450f9a01f"
+          "sha256": "cec73a748401bc1b691294665936c94ba2bf84dc09221e7bfc41b55f5e8a7887"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/027.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/027.bin",
           "bytes": 262144,
-          "sha256": "6fb1cf0adceddad550c3fc5cbabe12fa1d20b5c3a2d3e92043e13a20d1ca94e0"
+          "sha256": "0504dc34639f653f417e319d8d00a5b0a09868e6f4c94dea33b68d5317cfee94"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/028.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/028.bin",
           "bytes": 262144,
-          "sha256": "6e1756dc587497a49e48eec97b60c7418395e745fc949f6a5d7ff29cf61fe04b"
+          "sha256": "1618fee9f305d697e773a1e3dad6146e9ac9b2c8c66d3653433fac8891d1f2de"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/029.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/029.bin",
           "bytes": 262144,
-          "sha256": "631d62d1b8b01bad84a109f1db7dad0c355469a2e5106a4e52a4ee6ff1a7b593"
+          "sha256": "6043674e0c176e8e47f027e97515ed5b5e7e05d43dd87a21e6697e1f5859c423"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/030.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/030.bin",
           "bytes": 262144,
-          "sha256": "ae80592a81016da10bae0f4499ae8a22f86c9f004de10c694af2e6bb5fa72f3f"
+          "sha256": "50bb985bf723cc8ca2af7df8d67c2201931c5b96d0f73e8edce35f4fee0d9665"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/031.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/031.bin",
           "bytes": 262144,
-          "sha256": "500c1298357fb7bea96275faf9ebc0c840272c3cdb252ca16dad30cb8e026f99"
+          "sha256": "1c31ed84c2f4aa3da318db632df5d41b872b8bb3be57bbacd41c4244b35a9944"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/032.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/032.bin",
           "bytes": 262144,
-          "sha256": "1e996ce160e4719a9ced653b583acbba43c39ea452dbd4d69d15d7b0814c6eea"
+          "sha256": "0ef967e7a2e9d473fd17210ec7ef74ef27929ed6054d9105f6c1563b40e915d5"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/033.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/033.bin",
           "bytes": 262144,
-          "sha256": "14d23b8a688408300f4b492793ea39fc44c16a10c091ba2f01b39896ec8ce165"
+          "sha256": "d74cdde0c27d11c3a58f9c89df90d91a5ea2e51156a6b4bb0a85f1e94fe2e6cb"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/034.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/034.bin",
           "bytes": 262144,
-          "sha256": "c4c65fadf70f24245866df8da45479834bb60a89a179fb380f07e25209e4c4d0"
+          "sha256": "7128b697a71c5c5bfbd88911dbf37c73712f7e120a47e8319225ca3a0dbc2d66"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/035.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/035.bin",
           "bytes": 262144,
-          "sha256": "31929acd687f48335e44f075596e7dc0f1cd98e3afe2dc86f0f74b277e53a824"
+          "sha256": "129083c933faae083289ec545734d0e69f23208d8a16a13f65740f5359e0dfb9"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/036.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/036.bin",
           "bytes": 262144,
-          "sha256": "5e2e1a80884198113e6552e07edb74d31bad0ae311a9ca070c23c0065127f5e7"
+          "sha256": "4f6579556cbe90bbc8237fd28f0c4eee1b67f997497318c2d335803673d4763d"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/037.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/037.bin",
           "bytes": 262144,
-          "sha256": "7da73e88231b32ef50f132cddb1870c52fe2bab189d2275a091800e0377ba9a8"
+          "sha256": "604d7b5d1f192eb3f505a2fd7e0fa7ad60591c13aee442a1fb1aa23fd5037708"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/038.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/038.bin",
           "bytes": 262144,
-          "sha256": "b6dc419a73c201ce734a51a5e36bae3e0b4dcad6bf81ad4f91ad5731461958d0"
+          "sha256": "9a1561966f84a0cd9da134fd17eb6d0625e127cee16b37e32cdcab29a75aef86"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/039.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/039.bin",
           "bytes": 262144,
-          "sha256": "5f4dff16127355226e8f978ac988a2fd04070b280d3e1009aa8d74c0e197b41f"
+          "sha256": "3e86a2cfc9bfa058d9a9285bbfa96dff5d4f9d58db4ca332bb62c48fef933a3e"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/040.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/040.bin",
           "bytes": 262144,
-          "sha256": "8c299ffe7511ce99c4710b09f4fe0cd3e93a202a9894f0bde177fbeffad4f850"
+          "sha256": "987e48ff101a62c1ea5f9c0ba1f43b586ff56581b11dc4f5506b537673b7e46d"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/041.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/041.bin",
           "bytes": 262144,
-          "sha256": "8424ac560cb4336b359024863a21891c2486f26ac44b1a8899480ab4d5239046"
+          "sha256": "f0fb1f39e85d0d47c41980aa3e3b5b92f5f9dc151f79c9e76fd4e57fcf052639"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/042.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/042.bin",
           "bytes": 262144,
-          "sha256": "b43a7f601619bc77517128a7e23f80881761466f49b657a8018cb0077a538147"
+          "sha256": "e5a25632ad5f35ecc36039e5d41f61d78e5caebefaea65f2e3e57e07715ef54a"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/043.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/043.bin",
           "bytes": 262144,
-          "sha256": "3273a695a9c91f7609a6c5bac61877f2163f3fe669c83bd5186cbcc5c41cef3c"
+          "sha256": "1d2e241e7880165e1cf1ce9b26f771626c4ef7720e1aee3ef6a8ae4bb2426b04"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/044.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/044.bin",
           "bytes": 262144,
-          "sha256": "57abf4c41dab929e9bd6b80413b2aa26c9b006ef41d4804903778d703ebacd48"
+          "sha256": "b3fa61767a85d4d3b53c43842001c20f89be189b93a9f524447a1340747d7b0d"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/045.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/045.bin",
           "bytes": 262144,
-          "sha256": "40745886f6fa85deb4b30cd5c2d2fd45f1676465d71e90902fc7d98928af767f"
+          "sha256": "2b651e7e619ef7def51cf863b3ccf33c4da7fbf716e3136d2e261dea7fabbdec"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/046.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/046.bin",
           "bytes": 262144,
-          "sha256": "6108543161706089fcd0b38708649470e6da6815c78f9b99ce28a6b495dab39e"
+          "sha256": "1bb9ee5d9025f2b09e1adf2892e2f10582cae9afd3652455a68d7acfebfbde87"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/047.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/047.bin",
           "bytes": 262144,
-          "sha256": "20db2513fd9ffaf23fd3ca72acfd15a01de74cc18644b28244e96a714d04c72a"
+          "sha256": "6ec237028776ea23089662d731454dc065c9e64b70727b0bcd1e4197b5b05d2d"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/048.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/048.bin",
           "bytes": 262144,
-          "sha256": "1d77ca60b08fe3a6e7180f53b06a1897539042f4e973db32ce8e2feda0e6115d"
+          "sha256": "d79c995d32e5712b07acd4e509de0b43f667ee79562afb91ab740003124c5f9c"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/049.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/049.bin",
           "bytes": 262144,
-          "sha256": "db3083e96619a88554bc584481943ddb5c32fcc8f8b1e20d67b93e13b884d0d8"
+          "sha256": "838634c349922aba5a6e3dc896e5eb83eaad2357e86dadb4a6377b3f2b4a9cd3"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/050.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/050.bin",
           "bytes": 262144,
-          "sha256": "1ceffff8f3f71b10dee75eb10878f4312ee691639d84908090ab272bf3a137cc"
+          "sha256": "5058c327caaa2a55ca56052941d3ad5f39b3e57fc8e865f4145ac0c13a50918f"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/051.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/051.bin",
           "bytes": 262144,
-          "sha256": "e9006c3f0f5f2ba41f3920d0cc55da5b8408e79596fb0f9d91b22883885522a3"
+          "sha256": "f20680f59e5604e103ba3445915bc34ea6f812e1ab32fc388ee981dd9f94f846"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/052.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/052.bin",
           "bytes": 262144,
-          "sha256": "faa26a4dfa7ecdbcecf19c19a6713a0b5595996bddafd200f96588b82b693bdf"
+          "sha256": "1bd8ca1e64d7a0f3cc60724fc9514178e1da50fc8afcdb629cc00e7c562cc406"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/053.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/053.bin",
           "bytes": 262144,
-          "sha256": "a7ef3e6e96d28f67d541eb3134efa7efb4442641e2a6ba41929ccccf04c2ff20"
+          "sha256": "4cceb4c80577116141486f4565f82bf0d13fd1b55846d81cb975d841d837c15f"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/054.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/054.bin",
           "bytes": 262144,
-          "sha256": "1a229a0cd044eabf3c0b16a2f96998152e5493439113aa2b9a2fbf84d9209ccb"
+          "sha256": "e43670a3f5d616b5884864593964db63ddd4f804f4126635fe29ca91aef6e694"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/055.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/055.bin",
           "bytes": 262144,
-          "sha256": "143e3fe2fbaa937727da1b61a3e70d56103471dbbfa7fdf1605c63fbf4f1073c"
+          "sha256": "b69917ae67aa3f6e92c5a2b7ba44221cb830ce38008bdd20a449a8e2e0b6084e"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/056.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/056.bin",
           "bytes": 262144,
-          "sha256": "c9c8eb80ccb5d0c1728293ed099bcbc12f1b68115ecd93dce9ccd3426921cae4"
+          "sha256": "e816b93fbf8053b4c3876328b5d29efb4fe4faaffac6007154102a5f51f9e6a0"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/057.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/057.bin",
           "bytes": 262144,
-          "sha256": "50a467d398b9bd00e8a27b3c96e26586b78ef2f72c6a5095706a73b1caad510b"
+          "sha256": "59468034411139da5ffacde37b1cfb876bf75e6272ede6a38a743c9077613c6e"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/058.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/058.bin",
           "bytes": 262144,
-          "sha256": "84b081f5aa795b7f36528328b4ce5296b412f14cf233233d139e1ec7a9a87dd9"
+          "sha256": "40aec405196a80d52c4f71992f845d364057b0e99827dc33590bcf61e17582b7"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/059.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/059.bin",
           "bytes": 262144,
-          "sha256": "01d5710965d7826b0c16baa96d85371a1f938c1e8859fbd099ef29ee69df604f"
+          "sha256": "baf8827cebf1f5786f89902edf2b6c27b7691eda3e1e042437c154b2e1fe4caf"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/060.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/060.bin",
           "bytes": 262144,
-          "sha256": "c84489fd5954eed79315534f0555a0583c437c18e819f4492935a0455f07adba"
+          "sha256": "de37dc1ff3247405ba4df9bcc4afd513ed3eeb5f3a6e79678543bc4ed5085f84"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/061.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/061.bin",
           "bytes": 262144,
-          "sha256": "05a05017f13bbfe2045256f5822b8358080a3e4f94c33daece4b02a46086bf6c"
+          "sha256": "472ae667e0c63bd5b09ccf1a5bb4cf39a03804ec62194f0044bcd8d8c326781c"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/062.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/062.bin",
           "bytes": 262144,
-          "sha256": "d1b686ea43dcb5f15d176f6de93bae6f83a3690e26b6c88ef8c60c09f4a9532d"
+          "sha256": "1cb8dce23d1916100f3455b427ff791872327fc4060bdf83b3c6389dda34b3d3"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/063.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/063.bin",
           "bytes": 262144,
-          "sha256": "c34d5b60ba2114f4f68348f4f9a9c5275f0e3277ffc9ce115e115ad1344cb759"
+          "sha256": "f1c2a9450114881f434bd8e524f6f50fe3fb3308d078c791d574f550fd847adf"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/064.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/064.bin",
           "bytes": 262144,
-          "sha256": "c4f674267791d1a85b9f68a5537401e55de8a3921bd54ad784393f751b0f5ec2"
+          "sha256": "334ef4b483ee5bbc58881bb7788c36546f8a43bbaad37b6feca4dfc153f2a801"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/065.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/065.bin",
           "bytes": 262144,
-          "sha256": "86b7011dc0bbd4a2fe64df250372fda7b52b5b5f8da2bbcf7ac4c45e27828637"
+          "sha256": "5c99e2feaa8bd4c3eba99c62f6c7b1fee18e5c93004a71714fc1a19b957e4ffd"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/066.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/066.bin",
           "bytes": 262144,
-          "sha256": "31244748d49d7a95972fbaf8dea68bbfce6833066df0a824acb2c174e016c953"
+          "sha256": "24ce0cdf09f308edc7dfe6ccd7d4b50c2ed67397c4d81d24378f05360a204e9b"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/067.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/067.bin",
           "bytes": 262144,
-          "sha256": "7fcb7631bab530dce046a2dab1981a530eef3b7f5de9a32aa87150e6a8408741"
+          "sha256": "dc453965dd93637feeeb57a025c5b4ac56aa88bb971c2de40b3980b375a609ea"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/068.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/068.bin",
           "bytes": 262144,
-          "sha256": "6144466ab295991f59cc9c51a1f022e25b3d7669ad358f7f07f5118f3631e47d"
+          "sha256": "313eeb6e1d2464c6835b02bb309ccab86288e02fdacaa4f20d7e8ba8851227b4"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/069.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/069.bin",
           "bytes": 262144,
-          "sha256": "22c33919decdbd4eb5d6ece00815cd57df1526fdf42e4535ad5db83081849cb8"
+          "sha256": "0306ebee067c79e2131baf5381948452bc4f4102c0e2595a1831450e2b247774"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/070.bin",
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/070.bin",
           "bytes": 262144,
-          "sha256": "748b59d7408b777064391ca5241fe9743a93301da575f4348ab4264ac10280ef"
+          "sha256": "ae531a8eda2a91b0944cd82336f60772798945fd2ef8d2e6432ce4ddefeb304b"
         },
         {
-          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/071.bin",
-          "bytes": 83464,
-          "sha256": "cb48baf07e3074e3f48ec3604c51ea52b7d9360b7dbc4035cb1f1534fd2a22fd"
+          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/071.bin",
+          "bytes": 91739,
+          "sha256": "649f560a588fd34f1f363978e6d457eeb334e8c1702b406437d51150be5a201b"
         }
       ]
     }
@@ -373,18 +373,18 @@
   "docs": [
     {
       "name": "Readme-RU.txt",
-      "bytes": 1121,
-      "sha256": "023053f91bcf35af757a222d3fb63869469b2259ede6e0975913d3ba543725c9"
+      "bytes": 2464,
+      "sha256": "25ab26646fff46d018cdb8e3186e36f55decdb1acbea42d1dfb82219f26e95e5"
     },
     {
       "name": "Updates-RU.txt",
-      "bytes": 759,
-      "sha256": "a246b8104434e77f3e5121bf7e3cfe58462ba50e46bdb1a0d7be8eca8faef5e2"
+      "bytes": 942,
+      "sha256": "e4d9f7d8d52bd16e8dfbafce9671d27be3aef5ec4171b50856b7590f0b367132"
     },
     {
-      "name": "Testing-5.4.11.txt",
-      "bytes": 387,
-      "sha256": "d063f2d986d71ff3760f2cb039d162eb6ad208492d1e16e19fd0ca6ef7b74fda"
+      "name": "Testing-5.4.13.txt",
+      "bytes": 313,
+      "sha256": "524df7633d482d8d6f4873307bbd7be52633e064a18fbfa488dc3e1731d13fa5"
     },
     {
       "name": "PublicationStatus-RU.txt",
@@ -393,18 +393,18 @@
     },
     {
       "name": "verification.json",
-      "bytes": 360,
-      "sha256": "d3ea680dcbdf44d69ed7550a8759c1c40016c06d9f1745b1d6e2edc155812191"
+      "bytes": 392,
+      "sha256": "b16a3ba9c4b4e8d56fa8231b68d793e7626321a67f0c0a901a497eb351de408c"
     },
     {
-      "name": "Strings-5.4.11.json",
+      "name": "Strings-5.4.13.json",
       "bytes": 159,
-      "sha256": "134954be0ef1d313c9fe0211c785bd40f34f30290ceb73b8fb495735ef14ad7f"
+      "sha256": "9dce8ab4d7362e341d658d35b3b68342e3f41c822ca3b6278f857c4e25509d08"
     }
   ],
   "install": {
-    "name": "SoatiGuyo-5.4.11-Install.zip",
-    "bytes": 17056808,
-    "sha256": "9c92be6465cfa1aea7f2bc37adb98fe8c59a209f6df2489836b952ae6f8dc2c9"
+    "name": "SoatiGuyo-5.4.13-Install.zip",
+    "bytes": 17061575,
+    "sha256": "682a506dcd405ad3eb007f209bd431440361a363a937de16e58baee2c662794c"
   }
 }
