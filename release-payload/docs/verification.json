@@ -1,8 +1,8 @@
 {
-  "version": "5.4.10",
+  "version": "5.4.11",
   "signature_certificate_sha256": "bb7a2a71991e298561b66a23275dd3e1944483d8a9fb27816427f0eff40b162e",
-  "apk_sha256": "56d5d3db64e774b1c735e98e625a97db5304cad934051211d7e8c070fa8077ac",
-  "junit": 309,
+  "apk_sha256": "7e9570c3b7dcce0924c29bdc9da572518e9a4f5429c63dd29c426f67fec9a02b",
+  "junit": 310,
   "offline_clips_unchanged": 1071,
   "anna_clips_added": 84,
   "anna_recordings_credit": "© GraySoft",

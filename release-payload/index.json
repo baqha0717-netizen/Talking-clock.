@@ -1,371 +1,371 @@
 {
   "schema": 1,
-  "version": "5.4.10",
+  "version": "5.4.11",
   "files": [
     {
-      "name": "SoatiGuyo-5.4.10-Anna.apk",
+      "name": "SoatiGuyo-5.4.11-Anna-Fix.apk",
       "bytes": 18695688,
-      "sha256": "56d5d3db64e774b1c735e98e625a97db5304cad934051211d7e8c070fa8077ac",
+      "sha256": "7e9570c3b7dcce0924c29bdc9da572518e9a4f5429c63dd29c426f67fec9a02b",
       "parts": [
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/000.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/000.bin",
           "bytes": 262144,
-          "sha256": "057685178512a5d3ccc3cea7d0a6b025cf46c31e6f5f8397e210461b7d485550"
+          "sha256": "bc72189be7cca463a2d49e2868961e9ba32056b2bf6e8194afff0ba5f1b79659"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/001.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/001.bin",
           "bytes": 262144,
-          "sha256": "32941e450be23159e6af4efa4625f3a4e85e64b6a1837927620584f54c5f091f"
+          "sha256": "3a415c98f7218ce953e34edbefbce7a540d79e12059d8303e7de74ee085e12e5"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/002.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/002.bin",
           "bytes": 262144,
-          "sha256": "d4aae5bfde4335569eb62fa1201acc76e90f8286dd13a933668edbca032484d6"
+          "sha256": "dd06ff462a6a849335db79f34acb4036ca6c176959eaaaed7b9f652d4375187d"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/003.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/003.bin",
           "bytes": 262144,
-          "sha256": "b4e30aa02886bcff6a456a39a26b4bfd03c1e5e937164bb6db3ef0ba2038e72c"
+          "sha256": "98eb1d4b1128fc53bc9923efcfa9aacf4b2c2ba911e9fa893fd52d2590aa40ea"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/004.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/004.bin",
           "bytes": 262144,
-          "sha256": "611013b7fc897131d85cc1ebad105aa56f0e8341dafd96e5ea016527a81bbadc"
+          "sha256": "bef21388fbc521be129606f366c95cd23c140ecc51dde34c5accfe89543e6ef4"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/005.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/005.bin",
           "bytes": 262144,
-          "sha256": "db2e59080a531fd6c27ba9e51e2bcd432184a20536e6335986cbfd95ce0dd653"
+          "sha256": "e75039432fa7faab5b70b1f1b3d4e228cd7d6f854fb723bf8952dc20a973179b"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/006.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/006.bin",
           "bytes": 262144,
-          "sha256": "21d63684404bc3efa227329cd9a0d73fadaa002a82755dfec51a0521c6776ff6"
+          "sha256": "ad3e64378ab661e35e4a49b1b5bff203c69497ca2bd47f0cdd68c09d3a1ed4ea"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/007.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/007.bin",
           "bytes": 262144,
-          "sha256": "64bd82ba3bf236381d86dd8bc21e68b550e069848e80480394b7cd89322b548d"
+          "sha256": "24dc82397e61e0808509c543d90595b041ff55e79ce01fe247ee005cff21df9f"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/008.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/008.bin",
           "bytes": 262144,
-          "sha256": "a329e913337da4fdf235bc536fefaeed65bee80ecea8e8bcc139972ec6c4e169"
+          "sha256": "463a72fc27c9a9f2213986d52c6f307ab54fe0c52542d0f6257f27bf167f540f"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/009.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/009.bin",
           "bytes": 262144,
-          "sha256": "aa05d54ad5c3a782244397ea30054ac87daf6a9c2fd2d39a1d370c9f354e0f8d"
+          "sha256": "9e9caa30a4e193af0ce9ab881cb342d80590f6e0c6d3fc28cfdeaebdeb5dcc42"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/010.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/010.bin",
           "bytes": 262144,
-          "sha256": "8e4f6e955fccbca7ab6f86d80a0eab924aeadf7e3a9fe9c6864d652642a85929"
+          "sha256": "c061bd0aaba9fa0ef13b5c1b2a2ef8e788bc3229cb8fb10344c54d2c965f2c81"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/011.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/011.bin",
           "bytes": 262144,
-          "sha256": "9f6228396e61fc93218a8a4e51b8df508372f6f9225ddfab6c3ab5462377f960"
+          "sha256": "e1a105f78ecca2c6c3617b72f5b5cda93f0c396c7e3744eed3276fa3072085e5"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/012.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/012.bin",
           "bytes": 262144,
-          "sha256": "13eebf9e17c3c8484f1a94e4e0bc4bf3e58fb97b3ebaf2c266f54082d53ac13d"
+          "sha256": "7a03afd59da03da088be3df3c921b76f6a6444ebe926ca450985d1238eb3dc90"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/013.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/013.bin",
           "bytes": 262144,
-          "sha256": "834d88a5f935695a3f51731e6a93b69b5265b7b9271f93ea84fe2992d0de0037"
+          "sha256": "31bc23537213a905b026735ae12fb29058e19f6a231415ee338d0938c6b8430e"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/014.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/014.bin",
           "bytes": 262144,
-          "sha256": "a5621e2d4f0b58b6755b4b94ad04d60931c3df10c2d35987ea939ae578cf4366"
+          "sha256": "a3d5cccae1947193ff033192c3b01f5b222b36b008332797ff0d33cc3badc985"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/015.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/015.bin",
           "bytes": 262144,
-          "sha256": "4d641e365e62ad3bb24168510c1340842e68511375d25e597a370ad15748a35c"
+          "sha256": "7c1076414199b4b7b31e8bee39448638e2a1569dcab74d579e17af59cd3fb893"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/016.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/016.bin",
           "bytes": 262144,
-          "sha256": "95aa52d485ffe382565a84edf985dc84113d8f07b82c1c129da2fbad2c843e5b"
+          "sha256": "1e92a2188c3089b379bde16e7bf1a1da52a194855c402ebbb3cfebcf8eccf72c"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/017.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/017.bin",
           "bytes": 262144,
-          "sha256": "054d838eadc533df9c6c33463b67f7de1e1f54b47b97e7fca340592f6a44fee7"
+          "sha256": "0ce2a976c8c495e156c4f1e019044f58a2755bef8a6f077a85f82a09e1652113"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/018.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/018.bin",
           "bytes": 262144,
-          "sha256": "e2b3e478b2e4e225b1fb84465813ce331e6f27961b2adc40ec4eb073c587e947"
+          "sha256": "97e9e24425ed8c564e5e501048d7ee3a11fd17c45dc4bb6b1458ca752cf79f6c"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/019.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/019.bin",
           "bytes": 262144,
-          "sha256": "6c19d98a6bc947a13033784e2512b55fe0afa1b4269334ee9ba695a725d11e52"
+          "sha256": "f59fcdf92f75131468caedf5fafc6091e61a3228b426fc17df21f097e3de3651"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/020.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/020.bin",
           "bytes": 262144,
-          "sha256": "ff0a8db3aded0064a95f31eb6787ccc6dace66e657f4136d0ef7c48af7e05a12"
+          "sha256": "2dc9ffb77c5831b78470580e60573973ccd4c6da3a6ea190b10526df6c39d16b"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/021.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/021.bin",
           "bytes": 262144,
-          "sha256": "b7fe52e93305e4096f2ea28000cb727f974d09bd6565c9ab3842d2eb16130cf6"
+          "sha256": "d58087c852be7849fa53fe9d35370a0a704db96fcbfe29a5f6270856935fb704"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/022.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/022.bin",
           "bytes": 262144,
-          "sha256": "4ff0bf04c3222e900a5cfb462e0eb6fd5f38f72c59b09653ff52a9da88af827f"
+          "sha256": "52971d25ddc5c93a228513e86e4cbb297f4bb66332dabd9bbbcdf8ad0fc185e4"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/023.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/023.bin",
           "bytes": 262144,
-          "sha256": "88117db84504bff6ebd31ebf4c061f33a17267d93abac59c4448eddd2f319ef2"
+          "sha256": "0246ad240c405f10309774d31825f197c3eac7058644eb586bbebcb2d7a2c6ce"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/024.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/024.bin",
           "bytes": 262144,
-          "sha256": "760fb7d7bf78fed0888edb5bb1ad448460468e85cf6bf2faa1130483da085719"
+          "sha256": "71713dd28511c8e7c3b011b7601a46a4cd3c264232887a6fef3007f4c37a8413"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/025.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/025.bin",
           "bytes": 262144,
-          "sha256": "a9a1f9e31d4eabf73749805427a0814c37a74cf661e6902ec2525426116d59f8"
+          "sha256": "acc60794d3b37bc1e856f00940b691af32d4a0e026eb33a8552a5621b0be493a"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/026.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/026.bin",
           "bytes": 262144,
-          "sha256": "6a7d8525713430ffcd4474f1fa4f6c27463787ae8b7f13de6d8eae8b48679f7c"
+          "sha256": "a5899079e58927e0fb3393e97021a3d33d3cd8d4a7be71528fc3349450f9a01f"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/027.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/027.bin",
           "bytes": 262144,
-          "sha256": "28524290acc889efb9ac9c07f69dde271c9adaaf12b6bf70e3b1cdf64fed1812"
+          "sha256": "6fb1cf0adceddad550c3fc5cbabe12fa1d20b5c3a2d3e92043e13a20d1ca94e0"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/028.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/028.bin",
           "bytes": 262144,
-          "sha256": "6150123316bab5e4a5f12dbdd23e51d42f1d2645977092c4b28deffbd6f31751"
+          "sha256": "6e1756dc587497a49e48eec97b60c7418395e745fc949f6a5d7ff29cf61fe04b"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/029.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/029.bin",
           "bytes": 262144,
-          "sha256": "c468ad6a4bd3a6ce2f31fb466acb0d5cf04ed61ac3a8596b828f667e522f77cd"
+          "sha256": "631d62d1b8b01bad84a109f1db7dad0c355469a2e5106a4e52a4ee6ff1a7b593"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/030.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/030.bin",
           "bytes": 262144,
-          "sha256": "f4e9ec53308608614662cefa3a2d0ee23c04f2c96b6cb4dacdfde1e6febc397c"
+          "sha256": "ae80592a81016da10bae0f4499ae8a22f86c9f004de10c694af2e6bb5fa72f3f"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/031.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/031.bin",
           "bytes": 262144,
-          "sha256": "fe26be986c0e0769c00273c240899e6d8d4201e91566f51d876289a270d18a75"
+          "sha256": "500c1298357fb7bea96275faf9ebc0c840272c3cdb252ca16dad30cb8e026f99"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/032.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/032.bin",
           "bytes": 262144,
-          "sha256": "4d9d1ac87962b280b7d1dc2cc6afb8f7e815556072880d96ec7d45cf71282905"
+          "sha256": "1e996ce160e4719a9ced653b583acbba43c39ea452dbd4d69d15d7b0814c6eea"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/033.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/033.bin",
           "bytes": 262144,
-          "sha256": "8416b2e5f7256cccf21a725958f00455e5cee0c4c9db775ae78e68451f4636a2"
+          "sha256": "14d23b8a688408300f4b492793ea39fc44c16a10c091ba2f01b39896ec8ce165"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/034.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/034.bin",
           "bytes": 262144,
-          "sha256": "c0d007cb70b3e02485ac1f77383753503e2eb7e02d1c57f47ff689fc60622ced"
+          "sha256": "c4c65fadf70f24245866df8da45479834bb60a89a179fb380f07e25209e4c4d0"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/035.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/035.bin",
           "bytes": 262144,
-          "sha256": "fe7c4d6f90b0c31d1c1c5b55bd993c5b50755ebf77f603c8a46a08a86cb1d902"
+          "sha256": "31929acd687f48335e44f075596e7dc0f1cd98e3afe2dc86f0f74b277e53a824"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/036.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/036.bin",
           "bytes": 262144,
-          "sha256": "3c237dd7749a3bb5d4fabc65929c99635903b948cf98273ce450a64ec529440c"
+          "sha256": "5e2e1a80884198113e6552e07edb74d31bad0ae311a9ca070c23c0065127f5e7"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/037.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/037.bin",
           "bytes": 262144,
-          "sha256": "f3c4f4077794c39e170e96c428d0d94d98d143aadd50d0b0605f1b8d5c940fea"
+          "sha256": "7da73e88231b32ef50f132cddb1870c52fe2bab189d2275a091800e0377ba9a8"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/038.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/038.bin",
           "bytes": 262144,
-          "sha256": "a7421b63d4c867e410fedf7cc8953bd007eeda2bce899a80f4ea13e6f14cab3a"
+          "sha256": "b6dc419a73c201ce734a51a5e36bae3e0b4dcad6bf81ad4f91ad5731461958d0"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/039.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/039.bin",
           "bytes": 262144,
-          "sha256": "3a114e1d37d77a5a247592c027745bba61f0ed302a9ef1a9a31825870a483551"
+          "sha256": "5f4dff16127355226e8f978ac988a2fd04070b280d3e1009aa8d74c0e197b41f"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/040.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/040.bin",
           "bytes": 262144,
-          "sha256": "694a78f3a98df283e4313e0ed89a7599fd6b5fac5130a6c36a6ba8975ba03990"
+          "sha256": "8c299ffe7511ce99c4710b09f4fe0cd3e93a202a9894f0bde177fbeffad4f850"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/041.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/041.bin",
           "bytes": 262144,
-          "sha256": "bc335ea16ed59d88855721844225aa422b3a528a798c4b399b0ea668296b96ee"
+          "sha256": "8424ac560cb4336b359024863a21891c2486f26ac44b1a8899480ab4d5239046"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/042.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/042.bin",
           "bytes": 262144,
-          "sha256": "01f0a75f6a5a0ab8d59a6c1b98355469c0236f29bc2882255f45926b208c1a5c"
+          "sha256": "b43a7f601619bc77517128a7e23f80881761466f49b657a8018cb0077a538147"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/043.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/043.bin",
           "bytes": 262144,
-          "sha256": "2b4ac774aef67d131e70c614e5adee105294f22ff9f9fac50698de4e33e53b23"
+          "sha256": "3273a695a9c91f7609a6c5bac61877f2163f3fe669c83bd5186cbcc5c41cef3c"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/044.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/044.bin",
           "bytes": 262144,
-          "sha256": "6761f6067b5301c00629fd919d6956805d4b70d4cffc4c0c1eff5ba61156abb7"
+          "sha256": "57abf4c41dab929e9bd6b80413b2aa26c9b006ef41d4804903778d703ebacd48"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/045.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/045.bin",
           "bytes": 262144,
-          "sha256": "d0a651410fd7dc14b15fe7eb5a9c8477ccb85fbafdc60248f76404fd8c90f0e3"
+          "sha256": "40745886f6fa85deb4b30cd5c2d2fd45f1676465d71e90902fc7d98928af767f"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/046.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/046.bin",
           "bytes": 262144,
-          "sha256": "778e52f484a5ed7e85a1fdd756bb23b1811fc5c67a3dbda89aad27653723017a"
+          "sha256": "6108543161706089fcd0b38708649470e6da6815c78f9b99ce28a6b495dab39e"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/047.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/047.bin",
           "bytes": 262144,
-          "sha256": "aeaa93a7a150ed0a5f51649883380e9c8fd773c1f434dfdb4e407b3ef11c6b6e"
+          "sha256": "20db2513fd9ffaf23fd3ca72acfd15a01de74cc18644b28244e96a714d04c72a"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/048.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/048.bin",
           "bytes": 262144,
-          "sha256": "666f5bb2dce6127435a6a38c5de656c52b5a3f1206a78d4074662c6cc72718b8"
+          "sha256": "1d77ca60b08fe3a6e7180f53b06a1897539042f4e973db32ce8e2feda0e6115d"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/049.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/049.bin",
           "bytes": 262144,
-          "sha256": "88a9f736612789d6f8c66af789d02a0a5b911cef9552e10fc775986f35b14a47"
+          "sha256": "db3083e96619a88554bc584481943ddb5c32fcc8f8b1e20d67b93e13b884d0d8"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/050.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/050.bin",
           "bytes": 262144,
-          "sha256": "50080ad02e0f1da273744a20ceea3389e9342e431aa1ff4f987f41ab3d40f6b8"
+          "sha256": "1ceffff8f3f71b10dee75eb10878f4312ee691639d84908090ab272bf3a137cc"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/051.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/051.bin",
           "bytes": 262144,
-          "sha256": "1244c1e509114be6cb18c8dc05976df88d728b3885be76ff45a51a944a450ca0"
+          "sha256": "e9006c3f0f5f2ba41f3920d0cc55da5b8408e79596fb0f9d91b22883885522a3"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/052.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/052.bin",
           "bytes": 262144,
-          "sha256": "417e94265ba56cf3118a3fb414e4c17d7f01933fd6a31cababd0841a81b0667b"
+          "sha256": "faa26a4dfa7ecdbcecf19c19a6713a0b5595996bddafd200f96588b82b693bdf"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/053.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/053.bin",
           "bytes": 262144,
-          "sha256": "29046a1f5bdaf60aaf4d77dfef5e07df56340a41152b78d23ec19b931b35a303"
+          "sha256": "a7ef3e6e96d28f67d541eb3134efa7efb4442641e2a6ba41929ccccf04c2ff20"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/054.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/054.bin",
           "bytes": 262144,
-          "sha256": "2fcc27c27c6d8b4b8bfdd7f88ebf807ee7fd7cb7f83a4fe66652c3394401536a"
+          "sha256": "1a229a0cd044eabf3c0b16a2f96998152e5493439113aa2b9a2fbf84d9209ccb"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/055.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/055.bin",
           "bytes": 262144,
-          "sha256": "94ab6b03e329ec1d22378361fb22b45082b8bed82395634c087fcb2e5b7808fb"
+          "sha256": "143e3fe2fbaa937727da1b61a3e70d56103471dbbfa7fdf1605c63fbf4f1073c"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/056.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/056.bin",
           "bytes": 262144,
-          "sha256": "b306d8635617d0d227e62ed68564eea0dcc0d9d36a09b70c7c9bc953d8d10e56"
+          "sha256": "c9c8eb80ccb5d0c1728293ed099bcbc12f1b68115ecd93dce9ccd3426921cae4"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/057.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/057.bin",
           "bytes": 262144,
-          "sha256": "3a376cca88ca42112fac7f0faa29fcedb45c826b02f0806c3a6312f1b0a19970"
+          "sha256": "50a467d398b9bd00e8a27b3c96e26586b78ef2f72c6a5095706a73b1caad510b"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/058.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/058.bin",
           "bytes": 262144,
-          "sha256": "9f9729bc3b90adc67c04814673522274410b122cc8ec29e151f83b0d55ae596e"
+          "sha256": "84b081f5aa795b7f36528328b4ce5296b412f14cf233233d139e1ec7a9a87dd9"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/059.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/059.bin",
           "bytes": 262144,
-          "sha256": "8c1f3aa850c07f81b60b5849bce159c8d212c598f4f75c576ccc4ce23223320c"
+          "sha256": "01d5710965d7826b0c16baa96d85371a1f938c1e8859fbd099ef29ee69df604f"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/060.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/060.bin",
           "bytes": 262144,
-          "sha256": "9551ef5489de9862828637f40dbf9a6fb5dc8a45e87625f0ed18ece8780a738c"
+          "sha256": "c84489fd5954eed79315534f0555a0583c437c18e819f4492935a0455f07adba"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/061.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/061.bin",
           "bytes": 262144,
-          "sha256": "7bad19c6b5aaa77b69b8cfe24202d6803ce408ff3fd18e290321abd315588774"
+          "sha256": "05a05017f13bbfe2045256f5822b8358080a3e4f94c33daece4b02a46086bf6c"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/062.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/062.bin",
           "bytes": 262144,
-          "sha256": "488c3643665a615949a7ae26ee2f77f2df3c228b4b68194c5c0746da9a1a27e5"
+          "sha256": "d1b686ea43dcb5f15d176f6de93bae6f83a3690e26b6c88ef8c60c09f4a9532d"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/063.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/063.bin",
           "bytes": 262144,
-          "sha256": "3759e60664e85609a26533072b404096d7229cff6e6dc9364d0e20f3f3dbaf26"
+          "sha256": "c34d5b60ba2114f4f68348f4f9a9c5275f0e3277ffc9ce115e115ad1344cb759"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/064.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/064.bin",
           "bytes": 262144,
-          "sha256": "0c06af9505944be91c7f30ab0037048d4f946a55fdd5872c20f0592441901aa6"
+          "sha256": "c4f674267791d1a85b9f68a5537401e55de8a3921bd54ad784393f751b0f5ec2"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/065.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/065.bin",
           "bytes": 262144,
-          "sha256": "d9ce9ec2b7d2d26ffc11ada37e50a3959f04c6b31dc4825bcabca46c17e1dc0a"
+          "sha256": "86b7011dc0bbd4a2fe64df250372fda7b52b5b5f8da2bbcf7ac4c45e27828637"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/066.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/066.bin",
           "bytes": 262144,
-          "sha256": "af7cb61ea8bd48796fc279f935f657d0bc91b0ab81ecc275200099d1f867c7b5"
+          "sha256": "31244748d49d7a95972fbaf8dea68bbfce6833066df0a824acb2c174e016c953"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/067.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/067.bin",
           "bytes": 262144,
-          "sha256": "e2706f427412a1e5fc53ece90edfa2a2f197ecdd5b715e88395869d685553f2b"
+          "sha256": "7fcb7631bab530dce046a2dab1981a530eef3b7f5de9a32aa87150e6a8408741"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/068.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/068.bin",
           "bytes": 262144,
-          "sha256": "4d8dfb7fc55875502b5af6065cbdf02e0142f0273c4d0d5abfad2a12d4f40a06"
+          "sha256": "6144466ab295991f59cc9c51a1f022e25b3d7669ad358f7f07f5118f3631e47d"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/069.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/069.bin",
           "bytes": 262144,
-          "sha256": "e8483fc9fa93e4d43302daa8ccedc6e5e5d0ce048335c703f158f5654c193e68"
+          "sha256": "22c33919decdbd4eb5d6ece00815cd57df1526fdf42e4535ad5db83081849cb8"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/070.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/070.bin",
           "bytes": 262144,
-          "sha256": "6f33dd2f7cdabc8b0eb1a7c0ed4da18925a3a3aef595a2da1b2f7de9c263822b"
+          "sha256": "748b59d7408b777064391ca5241fe9743a93301da575f4348ab4264ac10280ef"
         },
         {
-          "path": "SoatiGuyo-5.4.10-Anna.apk.parts/071.bin",
+          "path": "SoatiGuyo-5.4.11-Anna-Fix.apk.parts/071.bin",
           "bytes": 83464,
-          "sha256": "9914956d1ed26f24f7825b8a5a254aea16e3974fb1ea3645230ae1f7f9eb29f1"
+          "sha256": "cb48baf07e3074e3f48ec3604c51ea52b7d9360b7dbc4035cb1f1534fd2a22fd"
         }
       ]
     }
@@ -373,18 +373,18 @@
   "docs": [
     {
       "name": "Readme-RU.txt",
-      "bytes": 1233,
-      "sha256": "91bde942150ba29ac8253e733d8a88733a1e625b0805651f88019593011200ef"
+      "bytes": 1121,
+      "sha256": "023053f91bcf35af757a222d3fb63869469b2259ede6e0975913d3ba543725c9"
     },
     {
       "name": "Updates-RU.txt",
-      "bytes": 733,
-      "sha256": "a15eede556c8af6d4fa2c50b4dd8e9c962f494ba95baa42814f93da452ced2a7"
+      "bytes": 759,
+      "sha256": "a246b8104434e77f3e5121bf7e3cfe58462ba50e46bdb1a0d7be8eca8faef5e2"
     },
     {
-      "name": "Testing-5.4.10.txt",
-      "bytes": 228,
-      "sha256": "f50ee50da26ac53953d5ec1f1c6eb0bb201d1a52b47ba9fc97c87e8063c7298f"
+      "name": "Testing-5.4.11.txt",
+      "bytes": 387,
+      "sha256": "d063f2d986d71ff3760f2cb039d162eb6ad208492d1e16e19fd0ca6ef7b74fda"
     },
     {
       "name": "PublicationStatus-RU.txt",
@@ -394,17 +394,17 @@
     {
       "name": "verification.json",
       "bytes": 360,
-      "sha256": "eff4b4d7498d670545f3afb3c6679fc0f37a9fdd88e78fdde7cbaceb99642009"
+      "sha256": "d3ea680dcbdf44d69ed7550a8759c1c40016c06d9f1745b1d6e2edc155812191"
     },
     {
-      "name": "Strings-5.4.10.json",
+      "name": "Strings-5.4.11.json",
       "bytes": 159,
       "sha256": "134954be0ef1d313c9fe0211c785bd40f34f30290ceb73b8fb495735ef14ad7f"
     }
   ],
   "install": {
-    "name": "SoatiGuyo-5.4.10-Install.zip",
-    "bytes": 17056681,
-    "sha256": "2d970a45608dbf498af51522e8bf074a66567ac1aadb00e6f71648518ca7d4fc"
+    "name": "SoatiGuyo-5.4.11-Install.zip",
+    "bytes": 17056808,
+    "sha256": "9c92be6465cfa1aea7f2bc37adb98fe8c59a209f6df2489836b952ae6f8dc2c9"
   }
 }
