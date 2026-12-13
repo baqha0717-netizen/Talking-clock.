@@ -1,371 +1,371 @@
 {
   "schema": 1,
-  "version": "5.4.14",
+  "version": "5.4.16",
   "files": [
     {
-      "name": "SoatiGuyo-5.4.14-ZIP-Signals.apk",
-      "bytes": 18720344,
-      "sha256": "2070535d3ef7f55ef53c805974de767228bf096f5eb22adc9c5d72efa513f57a",
+      "name": "SoatiGuyo-5.4.16-Diagnostics.apk",
+      "bytes": 18749016,
+      "sha256": "0fa31a2e1f286cb127477a0a442b4126769fe0a3913fc50a6266facee326d707",
       "parts": [
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/000.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/000.bin",
           "bytes": 262144,
-          "sha256": "afe581fe811f5b308e23713fd96e82a6d2587dba7493c5f0fd1c8335559ac894"
+          "sha256": "bd539a5701394301e5ced16bf8efc6685151e579d7d69ff64569fe3179c33621"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/001.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/001.bin",
           "bytes": 262144,
           "sha256": "37abe2962615bad49e21cbe02e35a42c2f5502f07d9d4cc5bc1bbcc3460e3edd"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/002.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/002.bin",
           "bytes": 262144,
           "sha256": "82a819246e6c227f02b69f01b30c9487b2646a00aaaa6bdbc553d872731aad09"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/003.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/003.bin",
           "bytes": 262144,
           "sha256": "86d2f8dbea2ade15ef9555909c99c2a41686fd65d4cc4fe8b608be0233411893"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/004.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/004.bin",
           "bytes": 262144,
           "sha256": "31e51d08f2127c11e9aa363ee9eb50e66d5c55e2d17f36055099faf557556ee5"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/005.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/005.bin",
           "bytes": 262144,
           "sha256": "2566165b746acb7921e7a875d0c4fa3c26d85a76df64d630a55bddea3c56c55f"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/006.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/006.bin",
           "bytes": 262144,
-          "sha256": "ec09d67633d26dba764062a7868630c7de7330e9e2ec36ea71997beb033d2c36"
+          "sha256": "230394bb84ef6a710f0a32a38689f70cb8b6aaf0e6f588736d1e889df9381e5b"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/007.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/007.bin",
           "bytes": 262144,
-          "sha256": "4bd04664fb4f3a178c052cd9cbf8bf04217d677ef2d7736830d53c0d0efd5967"
+          "sha256": "f667fa03b69b8a824123c3ef488b1d7a1cca81f6f945b7fb292bbb3c1b220c90"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/008.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/008.bin",
           "bytes": 262144,
-          "sha256": "a4f87d72a027c050959f3918a7a61c620b59afe7169dd766a588df1e044cd5c1"
+          "sha256": "2c0fa8b891ab514106f1f59a8e30422e2304fd9b0fa121bd800f203665f1b853"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/009.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/009.bin",
           "bytes": 262144,
-          "sha256": "f45eded01df6ac7527617dce69ee4683539576af28ab3ecdc0ea4b5932d8ca33"
+          "sha256": "e6da4f3b0c52bb8645f1e7f1b3e06c48c6ba2b042615545c62d736c149419fa8"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/010.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/010.bin",
           "bytes": 262144,
-          "sha256": "33b6997ddbf242a7b873bb800a262feb65103562e546f4f4f575470f3a6fe24e"
+          "sha256": "825891f37dcb26aa3c3a08af467904c4faaca4959b7c45dda63916152a413718"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/011.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/011.bin",
           "bytes": 262144,
-          "sha256": "1d8ca0ac97219596a0e6714d578ccdae0d2da21a79044af42f6de11f0d767e39"
+          "sha256": "3c0afb8260a7c1c73f63e8bd6d20309f6a9c6e8d7050c111af62567a8440f4a7"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/012.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/012.bin",
           "bytes": 262144,
-          "sha256": "29badfab2f9ec8776f77761927af8c17e9230d2b863a28dfc409e3d363bb3e55"
+          "sha256": "270ee636c7b3eb0cc2720a4de8f047012b74756f3280a13cec4a456f3319bddd"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/013.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/013.bin",
           "bytes": 262144,
-          "sha256": "7faa8ebf5eb3fd264988c118097df6e2c0b05351a914056d4a67623f757e3b61"
+          "sha256": "81d4fdd63bcad398334667a78dee42e222f083f51b99ed7e7bf53e51c5c0920b"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/014.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/014.bin",
           "bytes": 262144,
-          "sha256": "05f606e1bf798d8ddbc8f6bf866b03f66e26e3183596012db5877ea89e5c1ea4"
+          "sha256": "fe951cd0e94f09ce27199720fac454ef00ec84fdd0273a2f9b3829af08c48f59"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/015.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/015.bin",
           "bytes": 262144,
-          "sha256": "41df614679110013bff442f553da130221c44530bd31375405ee1cead9688751"
+          "sha256": "d38bd29f37104a69dd333c2f65b12ed20ad725085e3778a6c3bb328da009f084"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/016.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/016.bin",
           "bytes": 262144,
-          "sha256": "68b205d8a0554c433bc4ecf3f3aa4b38d9fb49640ba8c3fad0706a96a9cfebcd"
+          "sha256": "c6823fe23f6cdd9c4ee32414aa67bd2604d0b586087eaab06a994db016f6d298"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/017.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/017.bin",
           "bytes": 262144,
-          "sha256": "675f7fc7fd572e5adfdaf524ae13bcdc1993ecc211c65dca778322d3d62d5b53"
+          "sha256": "b7a7d1b9515200e58cd71a37e06ce299a8b83b9a886a74574feb2bc4f60d292b"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/018.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/018.bin",
           "bytes": 262144,
-          "sha256": "d5dfc3b3f9eed70306879ddebca0a8751fb9f71a8573ef940c60a462d648263d"
+          "sha256": "f150abbc5f74f93b4d16ecbd948f49e154d836b1cd0251ca93bf902602329861"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/019.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/019.bin",
           "bytes": 262144,
-          "sha256": "b6d54e54cffddf847a1219d4acee93985a0313190f591d760dd6783073eb612a"
+          "sha256": "e919edaec145be6f9253ca9288e533edc23d2cf02b1f5f15e9a989c617e55be7"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/020.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/020.bin",
           "bytes": 262144,
-          "sha256": "d00957ac047e38e88704b67c3086cc60f9819357ff38e83c38054b4060e77c8b"
+          "sha256": "82de0c7fdf286a0124510ad7cf6686d2f12f39e06663e30616d045bfbd775e99"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/021.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/021.bin",
           "bytes": 262144,
-          "sha256": "0fe2599548212bac3d518395abfba2f81992ce20738d5ee9e72fe2b80976254e"
+          "sha256": "55f655649bbd79fb45bed24c45d5343cee7d4d96908de240f7925e95609e1830"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/022.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/022.bin",
           "bytes": 262144,
-          "sha256": "b77e9e5b74981610650df2aadd0460bb759b67f8b1de89c5f4c1cf9549609824"
+          "sha256": "fabd19bf55d4a68d2499ed5fb50bbaa9f46d46d1008c91ef67db123530b737b0"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/023.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/023.bin",
           "bytes": 262144,
-          "sha256": "bbe5df61be0e873952a7df6720ee1cd609510aaa0e6644ac4f1c75c92821f58e"
+          "sha256": "c8be2be74b54a447ee48a7f439cef1f581671004ffbca85b4b74aa811a791661"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/024.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/024.bin",
           "bytes": 262144,
-          "sha256": "9e263f8ece806db2647ea42786b5d2ac24d0aa3d8c2aae618c5238d0b5a93dea"
+          "sha256": "005c7e5f649f80da13e26f1afba6b8a50ae291074781f809eea73d555037c8cf"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/025.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/025.bin",
           "bytes": 262144,
-          "sha256": "8821bda6c77e3853080f4bb25af3ad19572953d84bc5bd3c97352058d8e575c0"
+          "sha256": "1d135284c54b1bbe43b24519fb0ee64d205537091f5b5d599e109fd2b63a3a07"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/026.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/026.bin",
           "bytes": 262144,
-          "sha256": "ad97580e57398a9482b42fab6d170b6e07b51c10724051368897bb90d18ca15d"
+          "sha256": "d828dea8b73a50afea73c893feb58fbe1d88bd1771a608a7aea89dc2f734e09b"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/027.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/027.bin",
           "bytes": 262144,
-          "sha256": "ec8285c1ef5978125a513f3c399f26178f8dfb0442f9e17f54c60e2c4e39caf0"
+          "sha256": "77b1a3034f5a0c4ef517ae70fb59e579a0509bd7bd5a1d1caf47a795e873d63b"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/028.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/028.bin",
           "bytes": 262144,
-          "sha256": "73a139273461a84b99678ca6fc4fb2496166bab71a83db05bc988c02efab1bc0"
+          "sha256": "809d8e9b477a477cdcf705c671e3828f81689ad54bf114f7a5d0248ab2155246"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/029.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/029.bin",
           "bytes": 262144,
-          "sha256": "df8f8092b5d3888598f10467d7e6abd81e3cbee85c73fd9924366327e3ed33a4"
+          "sha256": "cfa29ea1185696e5c3a83c9f816602b0f9e4564fa5d889110826e9c0301dfdf2"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/030.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/030.bin",
           "bytes": 262144,
-          "sha256": "f8a56cb5da1db00afccf5ba1f5e34a557093997df0fe17afa2fa9e07be1298a4"
+          "sha256": "25111d4d7a47405c9986d9d68b1d834c20f222c0e4e4ae38abcbed455cdeabf4"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/031.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/031.bin",
           "bytes": 262144,
-          "sha256": "7ad110f379da8076b695667d321d635b30b0e02f1c4cd8099cbc399e70488d01"
+          "sha256": "824da6bb5792498abea26884f11c73b3e2568fb29ec6e784a50ac5c8abc04fe7"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/032.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/032.bin",
           "bytes": 262144,
-          "sha256": "24d24b30ece9fb57140efa03087ff4bfac362ed6604c5ea3136c06bfcd656141"
+          "sha256": "4f14bfb4a48b255130d9085142e08902ffa29faaee903bd7adb9d4fed3ce11c9"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/033.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/033.bin",
           "bytes": 262144,
-          "sha256": "75798546a44df150891e2c4ff4b4cf8494f18ef5736522edb98913dc0c62bd46"
+          "sha256": "92654b65560304e3ab3a0472aadb6a4edecf588b151f4b7cdc3f671e39917966"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/034.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/034.bin",
           "bytes": 262144,
-          "sha256": "1572e6a346885ec5bf375a99101ec7fccf965b5847fdf28c09b21c7aab721468"
+          "sha256": "1cb7b3345741dc5ac359822b3c36bbc72e37c21d6fa771aeeb879f601ee42092"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/035.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/035.bin",
           "bytes": 262144,
-          "sha256": "add6ba2f2bedf84cd4406cf76b0bf103f990c5fa5150215a87e6859240634a04"
+          "sha256": "fb4a76f19cc94c3e2e80f8027b182583c438f488ef6c32440d8228aa2721666f"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/036.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/036.bin",
           "bytes": 262144,
-          "sha256": "7b21035429138aeea230d19484f6b73df4177beb7aeb6e58e3a692ebd94a049f"
+          "sha256": "29db141da97e3e8de7611866e4c387a310a264cdeaf87db9aca85b5bc97c4e67"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/037.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/037.bin",
           "bytes": 262144,
-          "sha256": "87875170c976e9397c9d3c60f01fb70f2b14fb1645b210bb109c4cd222e0fb64"
+          "sha256": "938cc977a2af46fc50c0b4094e9a5a18716bad297632c3289b87a3061074940e"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/038.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/038.bin",
           "bytes": 262144,
-          "sha256": "c13c9aa175161a2e005c9b6d10dcc1a54f164ed77e44a68f52964e34623040a5"
+          "sha256": "80e9f9ba9cb1e8e6776444061f350ad7866b1573a190c91b90f840895a9232c9"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/039.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/039.bin",
           "bytes": 262144,
-          "sha256": "6dedec00bc8d347693dfbe1f79e355f4e074b7640040067f14eca5064fb23acd"
+          "sha256": "b76771e674a365a0ad114b833f43057713898852da643e59f0c9472e592b223b"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/040.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/040.bin",
           "bytes": 262144,
-          "sha256": "1218d8225970aa2a7c060495f7cd7f4dbc3119a882517684205c2baf16801838"
+          "sha256": "b83ea6372fddee4ba432fe7108553f8726a5403028f73cdcd77b74df85395696"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/041.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/041.bin",
           "bytes": 262144,
-          "sha256": "6e6a0fb03ddbf41432968b864eb65443fa5a0598f2b472558f8d09f9d1846143"
+          "sha256": "44f8d27af85f70c924c834f736b1710e2f68d879af893f097da2472d17182253"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/042.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/042.bin",
           "bytes": 262144,
-          "sha256": "9fe4a83ea0e130e2c4b8edf14a44b86c054a8f0255d140aa7ac9888382732d43"
+          "sha256": "36d57f71f654a350287ef396c0d6ccdcc9efd9b241b0b76642a1a33fc5510849"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/043.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/043.bin",
           "bytes": 262144,
-          "sha256": "ed6780d29299addec4906147e63ee5ffb8e5c46330c08816969a193ccc6bff39"
+          "sha256": "84b960717d7ef69ba31e1ee727d8e957082b3f60cf565a8e21d41c2222459f27"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/044.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/044.bin",
           "bytes": 262144,
-          "sha256": "27e488e4ac3f3db5aabdd3d6db478b161b8d3b226c61335894292a215604b54e"
+          "sha256": "55440abb3f31a9b90d09c6bd63d1bd1d32d457118e9e38092635143f8b25a713"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/045.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/045.bin",
           "bytes": 262144,
-          "sha256": "4a63a25e6b049c49c830f6e5edf2d71a9106f536a2f8e3ea9c76f522351362dc"
+          "sha256": "912c0c307280b41a905a8f147c8c987e19cb0d1fd37ed4bbb53f5c75a8c14b80"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/046.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/046.bin",
           "bytes": 262144,
-          "sha256": "621052f51d90faa2486bf3b7137033a0ccb37e5b911fbd1aff5ff53751a03895"
+          "sha256": "b97dfab57af826f15ec4bf3bafb39cd033184b2356f7b60e0bf053c7984be9f9"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/047.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/047.bin",
           "bytes": 262144,
-          "sha256": "2bff5f1f49425a30dcd58ed72053c0c9a92dcd6617570b394153e47c378213d9"
+          "sha256": "2c0d4740e62acb9bbbba6a068a6b3cd981d8b4ef43e9112545e31826b64dad18"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/048.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/048.bin",
           "bytes": 262144,
-          "sha256": "c6f81b546b629e18bbdf5425cf0eae6a1e183be65a0968bb4c3da291d29f6514"
+          "sha256": "cc5982db526e3b9afb3dec7636610d48aa0c770c3eb018a4862071cde04de288"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/049.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/049.bin",
           "bytes": 262144,
-          "sha256": "6f38913045b85b67833c8e27db9f5b401eda91645f787df98ee62b3bdc3ed4de"
+          "sha256": "85a8a7585df7aa8fbbe00e6cf9dc459f7e27b1a8048682e2f79b0b94a3248173"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/050.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/050.bin",
           "bytes": 262144,
-          "sha256": "f10768e877abfa3600103272a78e9c98e24629d97e4ce7904c80b5534675cf8c"
+          "sha256": "1058c41f9e9ce71964bcb6b69fcba14c8967cc7019e4390b4c6faea8e505cef7"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/051.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/051.bin",
           "bytes": 262144,
-          "sha256": "aaa80319ba8e3bde4a2f497e738147d38d2a492aa275fa951bf5d941e9de44da"
+          "sha256": "f553eff1978a4188dba5dd2c7f64a482e2e0c913bde82411bc5613825ad14c13"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/052.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/052.bin",
           "bytes": 262144,
-          "sha256": "e37ef5c0fd262f03cd42cf469b6f7360c19b2ecd08ae7958cda8a7e55fdebbb9"
+          "sha256": "df6c34df75fefd1e64aa0c1ebe9a519ac0920e286752556b16fe5fc4a014b196"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/053.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/053.bin",
           "bytes": 262144,
-          "sha256": "1444c2c3a8ffdd337fb48af6c8b20329b67ca980ebcfb2bafabd2fe1c3e0e6bc"
+          "sha256": "818ad00efa94de315a04cf1fd146907eea8a006e24404f287f1013709d56b15c"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/054.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/054.bin",
           "bytes": 262144,
-          "sha256": "f575ec44295fd46b54537ec14f3085c17e9656333e3ca165c454889ed531d514"
+          "sha256": "686a4a06469fa92dda7913c939078aa33ce293fb6d6ead02c4dae71843ee2979"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/055.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/055.bin",
           "bytes": 262144,
-          "sha256": "6055509c95210599b5f48cd05c01d0d09e521e80d052fc1ffaccfd039561e9ac"
+          "sha256": "2d92d32b3c8dcacae898a101c0b24e39b4acc9459a97987db06965fcad16446f"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/056.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/056.bin",
           "bytes": 262144,
-          "sha256": "00aaf002d62d3044f0a2f8f2a91c69f96b82a01b7443633ab69b6c26f9ddc358"
+          "sha256": "cbf56e9007ea8617a25e643bc8c68b5ccdc0ecaf0022b4f536881620c9e7cb28"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/057.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/057.bin",
           "bytes": 262144,
-          "sha256": "60570eeb519e9842e8f7d7ac23b63b46923d2482385b831f8088a7714b31da0a"
+          "sha256": "eb50848fdc9289849cf65c88c9c246632d08e0436760285a3633261867705af7"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/058.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/058.bin",
           "bytes": 262144,
-          "sha256": "de9d3ad3100bfd21d5c968985dabed56fda6cd589f95b52e282f06da86a9e046"
+          "sha256": "07117339341bfa2e87cee82dc3a25c147b3dca4d0e4f818483c6aabbb52d3cf4"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/059.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/059.bin",
           "bytes": 262144,
-          "sha256": "22921d66a97baa47707b7087c26376e2d149aea33cee6ab423e6b5c1c9389c67"
+          "sha256": "655eca3bb07a54b4e8bd9b6041530b98f504832326066eddae69fd7246f093bf"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/060.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/060.bin",
           "bytes": 262144,
-          "sha256": "d1ede21ed0c577219abba98b576f745e42a21b3871b27748f12902177e9a5276"
+          "sha256": "0ae84800813a11e4371b7bb2f03da4a792aeb20e8449e12883e1ca8f88f87469"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/061.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/061.bin",
           "bytes": 262144,
-          "sha256": "ff2ebbe8f43a53fb73be644265238386bc920e20ffc58385c3b72ad4cc1c2ebe"
+          "sha256": "d92d3a32303cb541b3737c278e99b13de01310b377a865b410c4efff581b6336"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/062.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/062.bin",
           "bytes": 262144,
-          "sha256": "adef38572c3c359a9dbfdc159ecd97e417e0670e4be82d11178c4f47dc4e1aca"
+          "sha256": "e8abae9fd2bd5dc48096b1892874ef294a1255f4d45994ba74899d57ffce5bc0"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/063.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/063.bin",
           "bytes": 262144,
-          "sha256": "0f6d0bf5dd17ab9928f9d76eeaff8958f215dfaef8b4541f2f7a811820a7dc32"
+          "sha256": "1d7b4d8cac719d2ca94514858cbe1829b570f30c192492bb8450816f659cdb8d"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/064.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/064.bin",
           "bytes": 262144,
-          "sha256": "a430045a25ff033a8d074002a31ead01947686f451ecbb14b0ff31d121331ab7"
+          "sha256": "3921b81a2374e9565d645ac48d0905c05d4625faa62e10399ca2ce637d7c3c25"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/065.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/065.bin",
           "bytes": 262144,
-          "sha256": "5fa6e3036b2971cb11efd2c8d1c5edb6261fbfbba313f507e4ba80090b5f3b9b"
+          "sha256": "cafbf27348ef96b18decfe30a0b69baff493265a106ff91a2529c3f5af884ac9"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/066.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/066.bin",
           "bytes": 262144,
-          "sha256": "94f15e454f885dcacb587e411adbaafdb742525c985020b5be96425a5b48f0dc"
+          "sha256": "a8a27b07f7114d5c163586a415737cdc172e8d95be77df0a319606ff63773c85"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/067.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/067.bin",
           "bytes": 262144,
-          "sha256": "7eb92fc8523947e8ec1b562566ba7290d8fdbca3d016d761e171241654096273"
+          "sha256": "2c45f4b40d81ba85b26a8b2fbd39371bb046bc44ba862ca6cbd2b859ac25b69b"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/068.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/068.bin",
           "bytes": 262144,
-          "sha256": "df44be5c825a39acd4fe1b5713ae5b59a575f03bcff8acf4c3c0f7ab2faabb0c"
+          "sha256": "6c295859aedcf9e0de4ea48f0e520fea1e81af86a3df46ad6ff7905437bcfd54"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/069.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/069.bin",
           "bytes": 262144,
-          "sha256": "f518422d3a5d321fc1260a9ba6e2a8558a6f51e365624e01fad294275082f072"
+          "sha256": "47c37af86e20d44a6e7e1c9f13849d5b1971d0445fe8fadd856e85d3a1aa9133"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/070.bin",
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/070.bin",
           "bytes": 262144,
-          "sha256": "997811ecda5b8dd6503adef012b5a443c648a2c9cb3499e7f9a09aa75ea709b3"
+          "sha256": "727765c0557106f71ca881319283e045eb66d9c57591258b64d735e70ff032e9"
         },
         {
-          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/071.bin",
-          "bytes": 108120,
-          "sha256": "78e23ca887d5f7870005ada8ad24e5b56f7352080785132d06b6ab8b3747bf39"
+          "path": "SoatiGuyo-5.4.16-Diagnostics.apk.parts/071.bin",
+          "bytes": 136792,
+          "sha256": "fa07cf28721d3578b93300846da2ed93fbba270c9794f257654f47c725174f76"
         }
       ]
     }
@@ -373,38 +373,38 @@
   "docs": [
     {
       "name": "Readme-RU.txt",
-      "bytes": 3274,
-      "sha256": "ad8e5ef9c75c627ce23f56c7f57c90a970ae6cb6dd59aa4084c3d6e3d684a039"
+      "bytes": 8948,
+      "sha256": "de1c12844a0a0eadb12f632bbe3dd2bfc1e044c8309871337c36c53bd18a1092"
     },
     {
       "name": "Updates-RU.txt",
-      "bytes": 2410,
-      "sha256": "0a73a4617275759b865a0ac964cabb5432146fd1bf322f06511c46472e668af5"
+      "bytes": 3110,
+      "sha256": "c62feff7b3721eb86c8de1349ba85480195fdfee157d0d1dd5e7f06b36233a6e"
     },
     {
-      "name": "Testing-5.4.14.txt",
-      "bytes": 1009,
-      "sha256": "eb8ef3d1bf365cb5b1ec3162bb46efa8ac22eb3114be2fef16bbf6f08f85dab1"
+      "name": "Testing-5.4.16.txt",
+      "bytes": 996,
+      "sha256": "1bf7ab6b45fa93e3d379dbf224842a4727030dd8085b5c652cb3a478747bbd81"
     },
     {
       "name": "PublicationStatus-RU.txt",
       "bytes": 239,
-      "sha256": "8817edf3a328dd5b40cf8d4a059eec233a7eedde20b5b5f0670a610f30d1fd5d"
+      "sha256": "e87a92b6112991d4d74417c40bd91dba497c8bd9344787f39b7c6e081a750b78"
     },
     {
       "name": "verification.json",
-      "bytes": 891,
-      "sha256": "db06af652693ea17f7babd5975d88d88ebc6fce0f177827b4b84384d043596c8"
+      "bytes": 1041,
+      "sha256": "cb88a7d0e06cc33383d66797751a06f4e526e635e52be1ef90d5c9a7a2c68a6c"
     },
     {
-      "name": "Strings-5.4.14.json",
-      "bytes": 216,
-      "sha256": "eed8ac3ca6ffc6f400a95763b3780c5a4e154ce193cd287ea7a9c9745462d3b6"
+      "name": "Strings-5.4.16.json",
+      "bytes": 217,
+      "sha256": "c3ca40237c5e4f13609c1cea09fd0ced6548fafe885766cf4ae0a32a33690be9"
     }
   ],
   "install": {
-    "name": "SoatiGuyo-5.4.14-Install.zip",
-    "bytes": 17170931,
-    "sha256": "147bc15589945b0f7ce99a597f752adc531ff36a7de1aedc8097148b8ccaaf30"
+    "name": "SoatiGuyo-5.4.16-Install.zip",
+    "bytes": 17188457,
+    "sha256": "b9395cb8ebda5b5827c0cb00e979bfecbc43377f147dd80abdac47b3024c4834"
   }
 }

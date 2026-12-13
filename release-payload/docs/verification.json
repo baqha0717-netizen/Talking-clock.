@@ -1,34 +1,36 @@
 {
-  "version": "5.4.14",
-  "versionCode": 56,
+  "version": "5.4.16",
+  "versionCode": 58,
   "minSdk": 29,
   "targetSdk": 36,
-  "base_apk_sha256": "3476b9d14e23b2c97b95d70229041bda81a73689b3da658f001f128b88a4675a",
-  "sha256": "2070535d3ef7f55ef53c805974de767228bf096f5eb22adc9c5d72efa513f57a",
-  "bytes": 18720344,
+  "base_apk_sha256": "2070535d3ef7f55ef53c805974de767228bf096f5eb22adc9c5d72efa513f57a",
+  "sha256": "0fa31a2e1f286cb127477a0a442b4126769fe0a3913fc50a6266facee326d707",
+  "bytes": 18749016,
   "certificate_sha256": "bb7a2a71991e298561b66a23275dd3e1944483d8a9fb27816427f0eff40b162e",
   "unchanged_mp3": 1071,
   "unchanged_assets": true,
   "existing_resource_ids_preserved": true,
   "new_permissions": 0,
-  "new_localized_strings": 16,
+  "new_localized_strings": 26,
   "languages": [
     "en",
     "ru",
     "tg",
     "fa"
   ],
-  "host_catalog_checks": 52,
-  "simulated_android_store_checks": 36,
-  "existing_smali_unchanged": 299,
-  "existing_classes_with_narrow_hooks": [
-    "SettingsActivity",
-    "VoiceService"
-  ],
+  "outbox_checks": 50,
+  "http_transport_checks": 24,
+  "journal_default_checks": 11,
+  "unchanged_existing_smali": 318,
   "signature_verified_api_range": [
     29,
     37
   ],
   "zipalign_16k_checked": true,
+  "local_journal_default_for_new_installs": true,
+  "existing_journal_disable_preserved": true,
+  "automatic_reports_default_off": true,
+  "manual_send_does_not_enable_automatic": true,
+  "recipient_chat_id": "6080429426",
   "physical_device_test": false
 }

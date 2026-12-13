@@ -1,0 +1,12 @@
+{
+  "languages": [
+    "en",
+    "ru",
+    "tg",
+    "fa"
+  ],
+  "new_telegram_report_strings": 26,
+  "format_placeholders_verified": true,
+  "existing_resource_ids_preserved": true,
+  "physical_device_test": false
+}
