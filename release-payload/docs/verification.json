@@ -1,11 +1,34 @@
 {
-  "version": "5.4.13",
-  "signature_certificate_sha256": "bb7a2a71991e298561b66a23275dd3e1944483d8a9fb27816427f0eff40b162e",
-  "apk_sha256": "3476b9d14e23b2c97b95d70229041bda81a73689b3da658f001f128b88a4675a",
-  "junit": 313,
-  "host_clock_refresh": 13,
-  "offline_clips_unchanged": 1071,
-  "anna_clips_unchanged": 84,
-  "anna_recordings_credit": "© GraySoft",
-  "physical_device": false
+  "version": "5.4.14",
+  "versionCode": 56,
+  "minSdk": 29,
+  "targetSdk": 36,
+  "base_apk_sha256": "3476b9d14e23b2c97b95d70229041bda81a73689b3da658f001f128b88a4675a",
+  "sha256": "2070535d3ef7f55ef53c805974de767228bf096f5eb22adc9c5d72efa513f57a",
+  "bytes": 18720344,
+  "certificate_sha256": "bb7a2a71991e298561b66a23275dd3e1944483d8a9fb27816427f0eff40b162e",
+  "unchanged_mp3": 1071,
+  "unchanged_assets": true,
+  "existing_resource_ids_preserved": true,
+  "new_permissions": 0,
+  "new_localized_strings": 16,
+  "languages": [
+    "en",
+    "ru",
+    "tg",
+    "fa"
+  ],
+  "host_catalog_checks": 52,
+  "simulated_android_store_checks": 36,
+  "existing_smali_unchanged": 299,
+  "existing_classes_with_narrow_hooks": [
+    "SettingsActivity",
+    "VoiceService"
+  ],
+  "signature_verified_api_range": [
+    29,
+    37
+  ],
+  "zipalign_16k_checked": true,
+  "physical_device_test": false
 }

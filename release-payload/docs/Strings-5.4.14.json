@@ -1,0 +1,12 @@
+{
+  "languages": [
+    "en",
+    "ru",
+    "tg",
+    "fa"
+  ],
+  "new_signal_library_strings": 16,
+  "format_placeholders_verified": true,
+  "existing_resource_ids_preserved": true,
+  "physical_device_test": false
+}

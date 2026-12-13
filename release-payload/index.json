@@ -1,371 +1,371 @@
 {
   "schema": 1,
-  "version": "5.4.13",
+  "version": "5.4.14",
   "files": [
     {
-      "name": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk",
-      "bytes": 18703963,
-      "sha256": "3476b9d14e23b2c97b95d70229041bda81a73689b3da658f001f128b88a4675a",
+      "name": "SoatiGuyo-5.4.14-ZIP-Signals.apk",
+      "bytes": 18720344,
+      "sha256": "2070535d3ef7f55ef53c805974de767228bf096f5eb22adc9c5d72efa513f57a",
       "parts": [
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/000.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/000.bin",
           "bytes": 262144,
-          "sha256": "52c2700d28d99f0c3069e4979a761cc4f28a880bdb9a6a2f99c4520b70b023af"
+          "sha256": "afe581fe811f5b308e23713fd96e82a6d2587dba7493c5f0fd1c8335559ac894"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/001.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/001.bin",
           "bytes": 262144,
-          "sha256": "4c11281b32fff9973f98559861357ee0202af33aafeb6214697074fcfec69f76"
+          "sha256": "37abe2962615bad49e21cbe02e35a42c2f5502f07d9d4cc5bc1bbcc3460e3edd"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/002.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/002.bin",
           "bytes": 262144,
-          "sha256": "79b7e61187f041ddebfddfaebd060c0644c2eed18e612c3911833a316b9c71b2"
+          "sha256": "82a819246e6c227f02b69f01b30c9487b2646a00aaaa6bdbc553d872731aad09"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/003.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/003.bin",
           "bytes": 262144,
-          "sha256": "74c9db84714b5ee92a8e2c324d38232e74c16bc2b32a374099de050b52f0293a"
+          "sha256": "86d2f8dbea2ade15ef9555909c99c2a41686fd65d4cc4fe8b608be0233411893"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/004.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/004.bin",
           "bytes": 262144,
-          "sha256": "ece3ee5c25027b014c2fbcbc4c3f3afdb0cb7266e7c1bef24f7b3f735ddf3910"
+          "sha256": "31e51d08f2127c11e9aa363ee9eb50e66d5c55e2d17f36055099faf557556ee5"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/005.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/005.bin",
           "bytes": 262144,
-          "sha256": "01ee2862a74eb4a5f4041472f9cc16df0e82523a9dd33ae44499e3925e3a20c6"
+          "sha256": "2566165b746acb7921e7a875d0c4fa3c26d85a76df64d630a55bddea3c56c55f"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/006.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/006.bin",
           "bytes": 262144,
-          "sha256": "31284f444198360d5be9a5f14643a4f4d877842d0ed60f864a1443b50f337687"
+          "sha256": "ec09d67633d26dba764062a7868630c7de7330e9e2ec36ea71997beb033d2c36"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/007.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/007.bin",
           "bytes": 262144,
-          "sha256": "5b8c9d75f8408f92a82dd6dd948240129ba33d678859ab08c4d52819e7e431f0"
+          "sha256": "4bd04664fb4f3a178c052cd9cbf8bf04217d677ef2d7736830d53c0d0efd5967"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/008.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/008.bin",
           "bytes": 262144,
-          "sha256": "bdf7722c35206a4602c40b29b9466a968def0138ae812a6e4fa1ccf5a2fdc193"
+          "sha256": "a4f87d72a027c050959f3918a7a61c620b59afe7169dd766a588df1e044cd5c1"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/009.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/009.bin",
           "bytes": 262144,
-          "sha256": "b6de76c437fcc0c5e2b4bbcc9de9ef3d26121b94aa82e529706aa71f88269f6c"
+          "sha256": "f45eded01df6ac7527617dce69ee4683539576af28ab3ecdc0ea4b5932d8ca33"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/010.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/010.bin",
           "bytes": 262144,
-          "sha256": "0e261b8f3e6150b1e9117a9619a549edaf7c5fa24aa760a6d42b8394a1816d44"
+          "sha256": "33b6997ddbf242a7b873bb800a262feb65103562e546f4f4f575470f3a6fe24e"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/011.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/011.bin",
           "bytes": 262144,
-          "sha256": "a792725466ebf6b7f092b323dcf4016498e4937480df66d5ea07a38246221e86"
+          "sha256": "1d8ca0ac97219596a0e6714d578ccdae0d2da21a79044af42f6de11f0d767e39"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/012.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/012.bin",
           "bytes": 262144,
-          "sha256": "4ad2cf7a5985d439872d923aef24945f8ce95f8aaec83de98fdadf7e8eb198f1"
+          "sha256": "29badfab2f9ec8776f77761927af8c17e9230d2b863a28dfc409e3d363bb3e55"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/013.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/013.bin",
           "bytes": 262144,
-          "sha256": "4bc0e4d0440ef71dadc951400e4ddb6f4adddeb6f5dd84a787527f82ad51df1f"
+          "sha256": "7faa8ebf5eb3fd264988c118097df6e2c0b05351a914056d4a67623f757e3b61"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/014.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/014.bin",
           "bytes": 262144,
-          "sha256": "996a783b619823818f2354303084045b6991593a91a96e1f75e8cf927c559d5d"
+          "sha256": "05f606e1bf798d8ddbc8f6bf866b03f66e26e3183596012db5877ea89e5c1ea4"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/015.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/015.bin",
           "bytes": 262144,
-          "sha256": "311b3d66d37bdc07fda7e8ce82fa4790c90f478c7f48daa9939fdea4463f459c"
+          "sha256": "41df614679110013bff442f553da130221c44530bd31375405ee1cead9688751"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/016.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/016.bin",
           "bytes": 262144,
-          "sha256": "e6434c57851d622d57d471cc59e1b77659b371e639bdc4207129d016522f958a"
+          "sha256": "68b205d8a0554c433bc4ecf3f3aa4b38d9fb49640ba8c3fad0706a96a9cfebcd"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/017.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/017.bin",
           "bytes": 262144,
-          "sha256": "188e8c42c62ce98f21fa06bb2d443bb2c7ca50fa977b85811a3a4c3a15e5c589"
+          "sha256": "675f7fc7fd572e5adfdaf524ae13bcdc1993ecc211c65dca778322d3d62d5b53"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/018.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/018.bin",
           "bytes": 262144,
-          "sha256": "397bc5bca1dd656dd2cbbc5a5cac774c73fd47c2a464c9c3b2708610842cc706"
+          "sha256": "d5dfc3b3f9eed70306879ddebca0a8751fb9f71a8573ef940c60a462d648263d"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/019.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/019.bin",
           "bytes": 262144,
-          "sha256": "403f23cdbc01f23883e7d4bcfe2ac5498352a5267585d15a49bd0d4d1dc1881f"
+          "sha256": "b6d54e54cffddf847a1219d4acee93985a0313190f591d760dd6783073eb612a"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/020.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/020.bin",
           "bytes": 262144,
-          "sha256": "2495fa3134a10fdfd68f796606646fcd25bc88d3c0c0a1d5eb52a1b364c890e4"
+          "sha256": "d00957ac047e38e88704b67c3086cc60f9819357ff38e83c38054b4060e77c8b"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/021.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/021.bin",
           "bytes": 262144,
-          "sha256": "51ad918debc9406af0389e369d086b10def11c911cadec4b1f6173a63c42b711"
+          "sha256": "0fe2599548212bac3d518395abfba2f81992ce20738d5ee9e72fe2b80976254e"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/022.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/022.bin",
           "bytes": 262144,
-          "sha256": "86f60a64cbf90bf7725ea088828d12b49bbb1de97e7327abe82a55cad0b6ff4c"
+          "sha256": "b77e9e5b74981610650df2aadd0460bb759b67f8b1de89c5f4c1cf9549609824"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/023.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/023.bin",
           "bytes": 262144,
-          "sha256": "7f8150f7fb505a52b68f3c9ea904e4799564bc71d9c309bad431a2d6b08cf185"
+          "sha256": "bbe5df61be0e873952a7df6720ee1cd609510aaa0e6644ac4f1c75c92821f58e"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/024.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/024.bin",
           "bytes": 262144,
-          "sha256": "862eac6838e438617bf46e4d74c02af3798a6783b261414935f20f40a17a4808"
+          "sha256": "9e263f8ece806db2647ea42786b5d2ac24d0aa3d8c2aae618c5238d0b5a93dea"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/025.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/025.bin",
           "bytes": 262144,
-          "sha256": "fd0ebc9e0bc22e5d730de8a12d2e7e3f725350b0f9bbd6ce125922acbb061c04"
+          "sha256": "8821bda6c77e3853080f4bb25af3ad19572953d84bc5bd3c97352058d8e575c0"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/026.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/026.bin",
           "bytes": 262144,
-          "sha256": "cec73a748401bc1b691294665936c94ba2bf84dc09221e7bfc41b55f5e8a7887"
+          "sha256": "ad97580e57398a9482b42fab6d170b6e07b51c10724051368897bb90d18ca15d"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/027.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/027.bin",
           "bytes": 262144,
-          "sha256": "0504dc34639f653f417e319d8d00a5b0a09868e6f4c94dea33b68d5317cfee94"
+          "sha256": "ec8285c1ef5978125a513f3c399f26178f8dfb0442f9e17f54c60e2c4e39caf0"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/028.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/028.bin",
           "bytes": 262144,
-          "sha256": "1618fee9f305d697e773a1e3dad6146e9ac9b2c8c66d3653433fac8891d1f2de"
+          "sha256": "73a139273461a84b99678ca6fc4fb2496166bab71a83db05bc988c02efab1bc0"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/029.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/029.bin",
           "bytes": 262144,
-          "sha256": "6043674e0c176e8e47f027e97515ed5b5e7e05d43dd87a21e6697e1f5859c423"
+          "sha256": "df8f8092b5d3888598f10467d7e6abd81e3cbee85c73fd9924366327e3ed33a4"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/030.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/030.bin",
           "bytes": 262144,
-          "sha256": "50bb985bf723cc8ca2af7df8d67c2201931c5b96d0f73e8edce35f4fee0d9665"
+          "sha256": "f8a56cb5da1db00afccf5ba1f5e34a557093997df0fe17afa2fa9e07be1298a4"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/031.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/031.bin",
           "bytes": 262144,
-          "sha256": "1c31ed84c2f4aa3da318db632df5d41b872b8bb3be57bbacd41c4244b35a9944"
+          "sha256": "7ad110f379da8076b695667d321d635b30b0e02f1c4cd8099cbc399e70488d01"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/032.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/032.bin",
           "bytes": 262144,
-          "sha256": "0ef967e7a2e9d473fd17210ec7ef74ef27929ed6054d9105f6c1563b40e915d5"
+          "sha256": "24d24b30ece9fb57140efa03087ff4bfac362ed6604c5ea3136c06bfcd656141"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/033.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/033.bin",
           "bytes": 262144,
-          "sha256": "d74cdde0c27d11c3a58f9c89df90d91a5ea2e51156a6b4bb0a85f1e94fe2e6cb"
+          "sha256": "75798546a44df150891e2c4ff4b4cf8494f18ef5736522edb98913dc0c62bd46"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/034.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/034.bin",
           "bytes": 262144,
-          "sha256": "7128b697a71c5c5bfbd88911dbf37c73712f7e120a47e8319225ca3a0dbc2d66"
+          "sha256": "1572e6a346885ec5bf375a99101ec7fccf965b5847fdf28c09b21c7aab721468"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/035.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/035.bin",
           "bytes": 262144,
-          "sha256": "129083c933faae083289ec545734d0e69f23208d8a16a13f65740f5359e0dfb9"
+          "sha256": "add6ba2f2bedf84cd4406cf76b0bf103f990c5fa5150215a87e6859240634a04"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/036.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/036.bin",
           "bytes": 262144,
-          "sha256": "4f6579556cbe90bbc8237fd28f0c4eee1b67f997497318c2d335803673d4763d"
+          "sha256": "7b21035429138aeea230d19484f6b73df4177beb7aeb6e58e3a692ebd94a049f"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/037.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/037.bin",
           "bytes": 262144,
-          "sha256": "604d7b5d1f192eb3f505a2fd7e0fa7ad60591c13aee442a1fb1aa23fd5037708"
+          "sha256": "87875170c976e9397c9d3c60f01fb70f2b14fb1645b210bb109c4cd222e0fb64"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/038.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/038.bin",
           "bytes": 262144,
-          "sha256": "9a1561966f84a0cd9da134fd17eb6d0625e127cee16b37e32cdcab29a75aef86"
+          "sha256": "c13c9aa175161a2e005c9b6d10dcc1a54f164ed77e44a68f52964e34623040a5"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/039.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/039.bin",
           "bytes": 262144,
-          "sha256": "3e86a2cfc9bfa058d9a9285bbfa96dff5d4f9d58db4ca332bb62c48fef933a3e"
+          "sha256": "6dedec00bc8d347693dfbe1f79e355f4e074b7640040067f14eca5064fb23acd"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/040.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/040.bin",
           "bytes": 262144,
-          "sha256": "987e48ff101a62c1ea5f9c0ba1f43b586ff56581b11dc4f5506b537673b7e46d"
+          "sha256": "1218d8225970aa2a7c060495f7cd7f4dbc3119a882517684205c2baf16801838"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/041.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/041.bin",
           "bytes": 262144,
-          "sha256": "f0fb1f39e85d0d47c41980aa3e3b5b92f5f9dc151f79c9e76fd4e57fcf052639"
+          "sha256": "6e6a0fb03ddbf41432968b864eb65443fa5a0598f2b472558f8d09f9d1846143"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/042.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/042.bin",
           "bytes": 262144,
-          "sha256": "e5a25632ad5f35ecc36039e5d41f61d78e5caebefaea65f2e3e57e07715ef54a"
+          "sha256": "9fe4a83ea0e130e2c4b8edf14a44b86c054a8f0255d140aa7ac9888382732d43"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/043.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/043.bin",
           "bytes": 262144,
-          "sha256": "1d2e241e7880165e1cf1ce9b26f771626c4ef7720e1aee3ef6a8ae4bb2426b04"
+          "sha256": "ed6780d29299addec4906147e63ee5ffb8e5c46330c08816969a193ccc6bff39"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/044.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/044.bin",
           "bytes": 262144,
-          "sha256": "b3fa61767a85d4d3b53c43842001c20f89be189b93a9f524447a1340747d7b0d"
+          "sha256": "27e488e4ac3f3db5aabdd3d6db478b161b8d3b226c61335894292a215604b54e"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/045.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/045.bin",
           "bytes": 262144,
-          "sha256": "2b651e7e619ef7def51cf863b3ccf33c4da7fbf716e3136d2e261dea7fabbdec"
+          "sha256": "4a63a25e6b049c49c830f6e5edf2d71a9106f536a2f8e3ea9c76f522351362dc"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/046.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/046.bin",
           "bytes": 262144,
-          "sha256": "1bb9ee5d9025f2b09e1adf2892e2f10582cae9afd3652455a68d7acfebfbde87"
+          "sha256": "621052f51d90faa2486bf3b7137033a0ccb37e5b911fbd1aff5ff53751a03895"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/047.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/047.bin",
           "bytes": 262144,
-          "sha256": "6ec237028776ea23089662d731454dc065c9e64b70727b0bcd1e4197b5b05d2d"
+          "sha256": "2bff5f1f49425a30dcd58ed72053c0c9a92dcd6617570b394153e47c378213d9"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/048.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/048.bin",
           "bytes": 262144,
-          "sha256": "d79c995d32e5712b07acd4e509de0b43f667ee79562afb91ab740003124c5f9c"
+          "sha256": "c6f81b546b629e18bbdf5425cf0eae6a1e183be65a0968bb4c3da291d29f6514"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/049.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/049.bin",
           "bytes": 262144,
-          "sha256": "838634c349922aba5a6e3dc896e5eb83eaad2357e86dadb4a6377b3f2b4a9cd3"
+          "sha256": "6f38913045b85b67833c8e27db9f5b401eda91645f787df98ee62b3bdc3ed4de"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/050.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/050.bin",
           "bytes": 262144,
-          "sha256": "5058c327caaa2a55ca56052941d3ad5f39b3e57fc8e865f4145ac0c13a50918f"
+          "sha256": "f10768e877abfa3600103272a78e9c98e24629d97e4ce7904c80b5534675cf8c"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/051.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/051.bin",
           "bytes": 262144,
-          "sha256": "f20680f59e5604e103ba3445915bc34ea6f812e1ab32fc388ee981dd9f94f846"
+          "sha256": "aaa80319ba8e3bde4a2f497e738147d38d2a492aa275fa951bf5d941e9de44da"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/052.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/052.bin",
           "bytes": 262144,
-          "sha256": "1bd8ca1e64d7a0f3cc60724fc9514178e1da50fc8afcdb629cc00e7c562cc406"
+          "sha256": "e37ef5c0fd262f03cd42cf469b6f7360c19b2ecd08ae7958cda8a7e55fdebbb9"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/053.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/053.bin",
           "bytes": 262144,
-          "sha256": "4cceb4c80577116141486f4565f82bf0d13fd1b55846d81cb975d841d837c15f"
+          "sha256": "1444c2c3a8ffdd337fb48af6c8b20329b67ca980ebcfb2bafabd2fe1c3e0e6bc"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/054.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/054.bin",
           "bytes": 262144,
-          "sha256": "e43670a3f5d616b5884864593964db63ddd4f804f4126635fe29ca91aef6e694"
+          "sha256": "f575ec44295fd46b54537ec14f3085c17e9656333e3ca165c454889ed531d514"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/055.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/055.bin",
           "bytes": 262144,
-          "sha256": "b69917ae67aa3f6e92c5a2b7ba44221cb830ce38008bdd20a449a8e2e0b6084e"
+          "sha256": "6055509c95210599b5f48cd05c01d0d09e521e80d052fc1ffaccfd039561e9ac"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/056.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/056.bin",
           "bytes": 262144,
-          "sha256": "e816b93fbf8053b4c3876328b5d29efb4fe4faaffac6007154102a5f51f9e6a0"
+          "sha256": "00aaf002d62d3044f0a2f8f2a91c69f96b82a01b7443633ab69b6c26f9ddc358"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/057.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/057.bin",
           "bytes": 262144,
-          "sha256": "59468034411139da5ffacde37b1cfb876bf75e6272ede6a38a743c9077613c6e"
+          "sha256": "60570eeb519e9842e8f7d7ac23b63b46923d2482385b831f8088a7714b31da0a"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/058.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/058.bin",
           "bytes": 262144,
-          "sha256": "40aec405196a80d52c4f71992f845d364057b0e99827dc33590bcf61e17582b7"
+          "sha256": "de9d3ad3100bfd21d5c968985dabed56fda6cd589f95b52e282f06da86a9e046"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/059.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/059.bin",
           "bytes": 262144,
-          "sha256": "baf8827cebf1f5786f89902edf2b6c27b7691eda3e1e042437c154b2e1fe4caf"
+          "sha256": "22921d66a97baa47707b7087c26376e2d149aea33cee6ab423e6b5c1c9389c67"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/060.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/060.bin",
           "bytes": 262144,
-          "sha256": "de37dc1ff3247405ba4df9bcc4afd513ed3eeb5f3a6e79678543bc4ed5085f84"
+          "sha256": "d1ede21ed0c577219abba98b576f745e42a21b3871b27748f12902177e9a5276"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/061.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/061.bin",
           "bytes": 262144,
-          "sha256": "472ae667e0c63bd5b09ccf1a5bb4cf39a03804ec62194f0044bcd8d8c326781c"
+          "sha256": "ff2ebbe8f43a53fb73be644265238386bc920e20ffc58385c3b72ad4cc1c2ebe"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/062.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/062.bin",
           "bytes": 262144,
-          "sha256": "1cb8dce23d1916100f3455b427ff791872327fc4060bdf83b3c6389dda34b3d3"
+          "sha256": "adef38572c3c359a9dbfdc159ecd97e417e0670e4be82d11178c4f47dc4e1aca"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/063.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/063.bin",
           "bytes": 262144,
-          "sha256": "f1c2a9450114881f434bd8e524f6f50fe3fb3308d078c791d574f550fd847adf"
+          "sha256": "0f6d0bf5dd17ab9928f9d76eeaff8958f215dfaef8b4541f2f7a811820a7dc32"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/064.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/064.bin",
           "bytes": 262144,
-          "sha256": "334ef4b483ee5bbc58881bb7788c36546f8a43bbaad37b6feca4dfc153f2a801"
+          "sha256": "a430045a25ff033a8d074002a31ead01947686f451ecbb14b0ff31d121331ab7"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/065.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/065.bin",
           "bytes": 262144,
-          "sha256": "5c99e2feaa8bd4c3eba99c62f6c7b1fee18e5c93004a71714fc1a19b957e4ffd"
+          "sha256": "5fa6e3036b2971cb11efd2c8d1c5edb6261fbfbba313f507e4ba80090b5f3b9b"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/066.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/066.bin",
           "bytes": 262144,
-          "sha256": "24ce0cdf09f308edc7dfe6ccd7d4b50c2ed67397c4d81d24378f05360a204e9b"
+          "sha256": "94f15e454f885dcacb587e411adbaafdb742525c985020b5be96425a5b48f0dc"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/067.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/067.bin",
           "bytes": 262144,
-          "sha256": "dc453965dd93637feeeb57a025c5b4ac56aa88bb971c2de40b3980b375a609ea"
+          "sha256": "7eb92fc8523947e8ec1b562566ba7290d8fdbca3d016d761e171241654096273"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/068.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/068.bin",
           "bytes": 262144,
-          "sha256": "313eeb6e1d2464c6835b02bb309ccab86288e02fdacaa4f20d7e8ba8851227b4"
+          "sha256": "df44be5c825a39acd4fe1b5713ae5b59a575f03bcff8acf4c3c0f7ab2faabb0c"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/069.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/069.bin",
           "bytes": 262144,
-          "sha256": "0306ebee067c79e2131baf5381948452bc4f4102c0e2595a1831450e2b247774"
+          "sha256": "f518422d3a5d321fc1260a9ba6e2a8558a6f51e365624e01fad294275082f072"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/070.bin",
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/070.bin",
           "bytes": 262144,
-          "sha256": "ae531a8eda2a91b0944cd82336f60772798945fd2ef8d2e6432ce4ddefeb304b"
+          "sha256": "997811ecda5b8dd6503adef012b5a443c648a2c9cb3499e7f9a09aa75ea709b3"
         },
         {
-          "path": "SoatiGuyo-5.4.13-Design-Custom-Signal.apk.parts/071.bin",
-          "bytes": 91739,
-          "sha256": "649f560a588fd34f1f363978e6d457eeb334e8c1702b406437d51150be5a201b"
+          "path": "SoatiGuyo-5.4.14-ZIP-Signals.apk.parts/071.bin",
+          "bytes": 108120,
+          "sha256": "78e23ca887d5f7870005ada8ad24e5b56f7352080785132d06b6ab8b3747bf39"
         }
       ]
     }
@@ -373,38 +373,38 @@
   "docs": [
     {
       "name": "Readme-RU.txt",
-      "bytes": 2464,
-      "sha256": "25ab26646fff46d018cdb8e3186e36f55decdb1acbea42d1dfb82219f26e95e5"
+      "bytes": 3274,
+      "sha256": "ad8e5ef9c75c627ce23f56c7f57c90a970ae6cb6dd59aa4084c3d6e3d684a039"
     },
     {
       "name": "Updates-RU.txt",
-      "bytes": 942,
-      "sha256": "e4d9f7d8d52bd16e8dfbafce9671d27be3aef5ec4171b50856b7590f0b367132"
+      "bytes": 2410,
+      "sha256": "0a73a4617275759b865a0ac964cabb5432146fd1bf322f06511c46472e668af5"
     },
     {
-      "name": "Testing-5.4.13.txt",
-      "bytes": 313,
-      "sha256": "524df7633d482d8d6f4873307bbd7be52633e064a18fbfa488dc3e1731d13fa5"
+      "name": "Testing-5.4.14.txt",
+      "bytes": 1009,
+      "sha256": "eb8ef3d1bf365cb5b1ec3162bb46efa8ac22eb3114be2fef16bbf6f08f85dab1"
     },
     {
       "name": "PublicationStatus-RU.txt",
-      "bytes": 177,
-      "sha256": "5407e3914e9118ff032c48a2a3432faa8d4a142309cf8de013328b91c24a98b5"
+      "bytes": 239,
+      "sha256": "8817edf3a328dd5b40cf8d4a059eec233a7eedde20b5b5f0670a610f30d1fd5d"
     },
     {
       "name": "verification.json",
-      "bytes": 392,
-      "sha256": "b16a3ba9c4b4e8d56fa8231b68d793e7626321a67f0c0a901a497eb351de408c"
+      "bytes": 891,
+      "sha256": "db06af652693ea17f7babd5975d88d88ebc6fce0f177827b4b84384d043596c8"
     },
     {
-      "name": "Strings-5.4.13.json",
-      "bytes": 159,
-      "sha256": "9dce8ab4d7362e341d658d35b3b68342e3f41c822ca3b6278f857c4e25509d08"
+      "name": "Strings-5.4.14.json",
+      "bytes": 216,
+      "sha256": "eed8ac3ca6ffc6f400a95763b3780c5a4e154ce193cd287ea7a9c9745462d3b6"
     }
   ],
   "install": {
-    "name": "SoatiGuyo-5.4.13-Install.zip",
-    "bytes": 17061575,
-    "sha256": "682a506dcd405ad3eb007f209bd431440361a363a937de16e58baee2c662794c"
+    "name": "SoatiGuyo-5.4.14-Install.zip",
+    "bytes": 17170931,
+    "sha256": "147bc15589945b0f7ce99a597f752adc531ff36a7de1aedc8097148b8ccaaf30"
   }
 }
