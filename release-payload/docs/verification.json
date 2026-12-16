@@ -1,31 +1,30 @@
 {
-  "version": "5.4.17",
-  "versionCode": 59,
-  "minSdk": 29,
-  "targetSdk": 36,
-  "base_apk_sha256": "0fa31a2e1f286cb127477a0a442b4126769fe0a3913fc50a6266facee326d707",
-  "sha256": "5580e9ff07455456cdafafd7f5f064b06afe0e68ecb86c6e00dc9144e6bd671e",
-  "bytes": 18753112,
-  "certificate_sha256": "bb7a2a71991e298561b66a23275dd3e1944483d8a9fb27816427f0eff40b162e",
-  "unchanged_mp3": 1071,
-  "unchanged_assets": true,
-  "existing_resource_ids_preserved": true,
-  "new_permissions": 0,
-  "new_localized_strings": 3,
-  "languages": [
-    "en",
-    "ru",
-    "tg",
-    "fa"
+  "version": "5.4.18",
+  "versionCode": 60,
+  "base_version": "5.4.17",
+  "base_apk_sha256": "5580e9ff07455456cdafafd7f5f064b06afe0e68ecb86c6e00dc9144e6bd671e",
+  "apk_sha256": "b18da55ad03b52fc8ca88eeb741096fdd68d0dc513d4d93a22a03a6f80af5ff1",
+  "apk_bytes": 18781784,
+  "signing_cert_sha256": "bb7a2a71991e298561b66a23275dd3e1944483d8a9fb27816427f0eff40b162e",
+  "host_policy_state_checks": 3124,
+  "new_module_app_method_references_resolved": 155,
+  "raw_audio_preserved": 1071,
+  "assets_preserved": 5,
+  "original_classes_changed": [
+    "MainActivity.smali",
+    "ClockApplication.smali",
+    "VoiceService.smali",
+    "SpokenTime.smali",
+    "PersonalVoices$Pack.smali",
+    "SettingsActivity.smali",
+    "ClockWidget.smali"
   ],
-  "catalog_checks": 52,
-  "store_checks": 46,
-  "unchanged_non_signal_smali": 332,
-  "signature_verified_api_range": [
-    29,
-    37
-  ],
-  "zipalign_16k_checked": true,
-  "telegram_and_journal_code_unchanged": true,
-  "physical_device_test": false
+  "original_classes_preserved": 351,
+  "physical_device_tests": false,
+  "permissions_added": [],
+  "limitations": [
+    "No physical installation, TalkBack/Jieshuo, widget launcher or OEM background test has been performed.",
+    "Foreground crash path corrected in code; device crash resolution needs confirmation.",
+    "No automatic server/archive collection has been added."
+  ]
 }

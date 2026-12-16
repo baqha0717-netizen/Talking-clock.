@@ -1,371 +1,371 @@
 {
   "schema": 1,
-  "version": "5.4.17",
+  "version": "5.4.18",
   "files": [
     {
-      "name": "SoatiGuyo-5.4.17-Delete-Sounds.apk",
-      "bytes": 18753112,
-      "sha256": "5580e9ff07455456cdafafd7f5f064b06afe0e68ecb86c6e00dc9144e6bd671e",
+      "name": "SoatiGuyo-5.4.18-12h-Android17.apk",
+      "bytes": 18781784,
+      "sha256": "b18da55ad03b52fc8ca88eeb741096fdd68d0dc513d4d93a22a03a6f80af5ff1",
       "parts": [
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/000.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/000.bin",
           "bytes": 262144,
-          "sha256": "a6dc30b5ab5713ce1118fa15f025277903a42bce47140faef0395b3ec7c1eb16"
+          "sha256": "56352a5acb05c7625b44e091c5e5577ff212cef95f6a0811adcf93c4300da83d"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/001.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/001.bin",
           "bytes": 262144,
           "sha256": "37abe2962615bad49e21cbe02e35a42c2f5502f07d9d4cc5bc1bbcc3460e3edd"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/002.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/002.bin",
           "bytes": 262144,
           "sha256": "82a819246e6c227f02b69f01b30c9487b2646a00aaaa6bdbc553d872731aad09"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/003.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/003.bin",
           "bytes": 262144,
           "sha256": "86d2f8dbea2ade15ef9555909c99c2a41686fd65d4cc4fe8b608be0233411893"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/004.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/004.bin",
           "bytes": 262144,
           "sha256": "31e51d08f2127c11e9aa363ee9eb50e66d5c55e2d17f36055099faf557556ee5"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/005.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/005.bin",
           "bytes": 262144,
           "sha256": "2566165b746acb7921e7a875d0c4fa3c26d85a76df64d630a55bddea3c56c55f"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/006.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/006.bin",
           "bytes": 262144,
-          "sha256": "5cb9fb50e2de8cbdf274629c5a2af7a6dd40612d18f9af1512d30a0f4dbba157"
+          "sha256": "486a66da7dabe436553d3bf3d23c6a082fbcb233d773fd74f790881d86c712ae"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/007.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/007.bin",
           "bytes": 262144,
-          "sha256": "83080de075f236a908f84aea59ae0fd49f3028fc637406a8ee569ee84d886db8"
+          "sha256": "cdd4bc29adbb9d0fd5ae0ee97e9d9bcdb320d75ccd8775a7add722ffd0378af4"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/008.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/008.bin",
           "bytes": 262144,
-          "sha256": "ddd12c81e2c913557b9bb7e5a0e7a9c3f82e1fb12fa9293aa50c1d9028428658"
+          "sha256": "b4a5f6ca92bbf463dae546087205019d1c4ffa82fca770616bdf6da0af42c2da"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/009.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/009.bin",
           "bytes": 262144,
-          "sha256": "4bb3a61fd1bdaccbcb57d59470e2eb944d67eb6670bed7db5d577342375cc422"
+          "sha256": "bc87ee0755de966b7498bd64f748fe20638142f7ac40f8bb32f404a791f8eba3"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/010.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/010.bin",
           "bytes": 262144,
-          "sha256": "c4a5ab64197309d8cbcabab2795ad248f228cd6ada3ff2d081edd58c42c31a6b"
+          "sha256": "29369e12df2173b7b786778d7b94c25b6d63a1ddb3dbfa245223e21d3982d760"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/011.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/011.bin",
           "bytes": 262144,
-          "sha256": "2d489b857860d80f8b683f61306cd8de32ded62732295899882dc0c8a8c03b0e"
+          "sha256": "ae0b41ff44c35ac5383b5d048e730b547815f1a40a71994044dd5cb658119abe"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/012.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/012.bin",
           "bytes": 262144,
-          "sha256": "986e0b99b2eb6cc0f34dc7935b5b2819e59cafc76c378ecbaa66115b43424441"
+          "sha256": "4f9db58af6d578d6cb613d4c373a4d206da80e97788827fda5730488f63353da"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/013.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/013.bin",
           "bytes": 262144,
-          "sha256": "0f18cd9b842c1a8db143985a7789a612cbc082cac5ffc96e51cc0015c6a28e03"
+          "sha256": "00909c195d750c38c5167b83c1da45c020e93ab7ae9ab86b376cb94f565e01a7"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/014.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/014.bin",
           "bytes": 262144,
-          "sha256": "fe61900c73c5d37c2beeeeb562ac12f56fe875959315d86195d7c143cff5469e"
+          "sha256": "284fa2152fcde2dc6b8597b77448d788662a48220999ac400fc01c518d2965aa"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/015.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/015.bin",
           "bytes": 262144,
-          "sha256": "07f1982ef96c03c7cb924a05c77703fd6b8df71c1f7e75334fa44a64244f1d1c"
+          "sha256": "64de35f9c8ac9bdca718b846fde19981c7930860397ddc55913813928120e57e"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/016.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/016.bin",
           "bytes": 262144,
-          "sha256": "1251056b0bbc7990f150946dc429d9a9f59cd2ef298c3de1e1102320902c91d6"
+          "sha256": "668b47acc461afd8f11e6779f155957be0a259aeadd1491ff3f06819e77eda32"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/017.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/017.bin",
           "bytes": 262144,
-          "sha256": "794dc8a17f0c7c8b98fd9d4a80ba12fe907816e7486a539974997e3f3c11f1a9"
+          "sha256": "45703ef3f8d077822d1bede9aaaf3a73f36da2dede58403fdb202aea93783e83"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/018.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/018.bin",
           "bytes": 262144,
-          "sha256": "a489ec01c5767d1cb30f7bf0a7083b44fb1ea536ebb2749cceb09704b0c5bd63"
+          "sha256": "c4378e69a58ee6d20119bd4d65f1b50e28ce251a88735dc97f546a7ac9974ea3"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/019.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/019.bin",
           "bytes": 262144,
-          "sha256": "85ff1c517631cfe0ccf4d7230331306f4931a1d4c652f587d9bec496907e07fb"
+          "sha256": "b6cac58e0e18d12a439ee570f3aebb3d227e8baa931d88ee2b5653febb1b6c58"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/020.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/020.bin",
           "bytes": 262144,
-          "sha256": "828db51f21a4c02a5216427cb0803d712e345a2adb1ee1e1e991a70a318c2f83"
+          "sha256": "d752d1a811f00e8d70321c06040693394f8e17cc0e8e0d11d03a8690a83af1ec"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/021.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/021.bin",
           "bytes": 262144,
-          "sha256": "50505fafc5081bae5f271b2f73eab2d02778ab95095e1218561bf045ab8464d2"
+          "sha256": "d9cdb5b4fa97951f5020b80ff654e008a1b3e83aa62f1aea574f7b54dfdf5a41"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/022.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/022.bin",
           "bytes": 262144,
-          "sha256": "2ae245b4f30a1f2dded6f35c249d4e157a613df7b8ebd2bd42afa483905ff350"
+          "sha256": "06e31b8bf28f92b691276dfc62312d4a2ea80da7f1fc7e25a2d2a5aff87a3400"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/023.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/023.bin",
           "bytes": 262144,
-          "sha256": "a2b492bcf6937179c4d169304017b5cbfac60cc9858731b2415168b352fb1631"
+          "sha256": "ee2fac0813075a20397192ba56b007e5cdb7e82256e57bca8e78b4b99328baa7"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/024.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/024.bin",
           "bytes": 262144,
-          "sha256": "4ad9d05cb66be6922acf8637b7f6916f782fd7de598ec63b7064a942aebe7460"
+          "sha256": "8e30ecf644eeb13029f95dae0620c8bb4173733414dfb6d0b45d733968311919"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/025.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/025.bin",
           "bytes": 262144,
-          "sha256": "413dd238e0db61bb478deebb3678ba5b0d6403424d3128b0af25d2d064f7f60f"
+          "sha256": "32d64c89a3a3ac88174a3e582505463c22030a1a6f3bc48757852e73712c0a90"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/026.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/026.bin",
           "bytes": 262144,
-          "sha256": "1ce999583f52134c251ea02985fd97a16e9da54294bbd4dc0dafb000d977f75a"
+          "sha256": "58d3197d7f103905dee15be071d159b563667c716263330a91e5417c8b6ef226"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/027.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/027.bin",
           "bytes": 262144,
-          "sha256": "29711e38311c228e4b94fc05189936f2c60dd81edaa63573d2b16a58567beba1"
+          "sha256": "29e59da563b733c026a841f3f60072c628b27dd674181e516f4307f9d079ad2f"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/028.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/028.bin",
           "bytes": 262144,
-          "sha256": "5e7bea9bd7cf7f5d09693c3995376a98a81a66550bb6fc5fffc5a4465321aa8b"
+          "sha256": "69719a625eddc7f9981f06b7251894419cb7c24b28e4d33daef34a6bd602c5e1"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/029.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/029.bin",
           "bytes": 262144,
-          "sha256": "9fabc16563f4728ffc15d97bd662781f198eba52b896b3ca55440f7cbf1eaa60"
+          "sha256": "c55ceee0d4b1f457f0c47aa86956ac4f07fe129629d86fdb44cca26c48835989"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/030.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/030.bin",
           "bytes": 262144,
-          "sha256": "528b996c0f57e9f7a1af022e51480112cbdaec1860148657679e296cf35ddcdc"
+          "sha256": "4291da0fbe3511c2740f393d27b53d9d1c82c05526524ce838b1d5e812e82893"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/031.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/031.bin",
           "bytes": 262144,
-          "sha256": "c6a9b9fceee9064cdb0db9c62e05c5abd87812903b037faf1de697c4ebb47f0f"
+          "sha256": "281e4fb470940eb2b97e25ee06a2b7baf7d62784b41d055150b081dd1e334491"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/032.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/032.bin",
           "bytes": 262144,
-          "sha256": "1e88fd55274eb7aa0388ff32b9730316740f1819fd477e9f3ab949886c951681"
+          "sha256": "607bcc17c57825e12a1d444f8c2fa3c728b81193af7485b3326ea50f24997842"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/033.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/033.bin",
           "bytes": 262144,
-          "sha256": "f96d4488b66c53ce792287cebd44e75353fb3785282e1127af9f610b8f2c1d3e"
+          "sha256": "725c13e174cb601260519c496a2abf7fe3fc7c2c25b5a0826ca44e821718430e"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/034.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/034.bin",
           "bytes": 262144,
-          "sha256": "d0db8da3f95a8a51d98501f81791620e3821e0abab639a1d28183d80ea5470a1"
+          "sha256": "614d1855282fd899eb059c3ff4b4d2fa377031efb15ab0bdb56f9ffbbdd05186"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/035.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/035.bin",
           "bytes": 262144,
-          "sha256": "1c063d47fe18a593dd36b4fa2c91eda5a295ff094c657243306c2fdfbcbf8de5"
+          "sha256": "a321f28245283814bcb19a934ae9f4b78aa9d44f24a3dcc5ef48e6cc8c1307ab"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/036.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/036.bin",
           "bytes": 262144,
-          "sha256": "9cc98134af48556fd04eb676bb0a0b8cff0ba07ae8892b6e493f5ad606c168d4"
+          "sha256": "8bdbb2fc78543864d3af50bee52a438573517f28b16a2fcb1666c3f6cfb5a646"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/037.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/037.bin",
           "bytes": 262144,
-          "sha256": "2f5595cfb50406a7e6b5600296c0deb8c1cec8070031aaa7ac3a9c3c243d847f"
+          "sha256": "f080a8e0f4a013c556d2a9ceb83ba8b413e1add25dfed1aeb71751ad99518a0c"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/038.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/038.bin",
           "bytes": 262144,
-          "sha256": "e5b3be98fa1b103f765dd6ac923749dc9ffb8d161b35a0ee1a87351c03abe6e7"
+          "sha256": "1b9d9cb8c3cc3592f93a6dc0893d96f8b2e5dcd798cf8b9bc76dd2017a8fa73b"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/039.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/039.bin",
           "bytes": 262144,
-          "sha256": "46205fbc87f6052e8f2aabba679c4e19a80f9b020f20c4454dd7ce00a1e27274"
+          "sha256": "870291a6862becda0d3df0f77c2dffb3d6607350f064410d20176d8194baa687"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/040.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/040.bin",
           "bytes": 262144,
-          "sha256": "c88b2f445f425154ffeb2b6fe73b9d3ea35f4a1896b90df2b9a9a24433b32288"
+          "sha256": "871ac28e72b83647eda777a20b394ed5a48f9332a31b487962108fa80ef63736"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/041.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/041.bin",
           "bytes": 262144,
-          "sha256": "09a8fa2c5a567ff3316e161bfb515543160fe2aebc5f57ce5a3c30f2ce30f7ee"
+          "sha256": "511a830fa0311e8dec322e1dbc66bf1eac791769ff786711c7d9f42f527df75e"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/042.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/042.bin",
           "bytes": 262144,
-          "sha256": "575cd762447a85bbb2f7efcd565b499f90e1cb60537e137b21e2c32348e2e542"
+          "sha256": "ee14096b1d55a95a07c08872ba6bd8a857703ac9659e1e80f6903add54b402f0"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/043.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/043.bin",
           "bytes": 262144,
-          "sha256": "a65136b3063c6a2b9b05f3b93dbca3198e78bbe85f5165b080f9f3d338a00abf"
+          "sha256": "b926655ce9b61a7b0c1c8bb184002e602add1c8b1d9f5b069c58bf7d1f9ebb81"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/044.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/044.bin",
           "bytes": 262144,
-          "sha256": "637ecb2aa255b4b72334a8fa88f0345c193912dbf10ae86095eedf25f27f12c8"
+          "sha256": "d9ec6a9f1b9ea1fa2224f1582db249eafa562c548fee260ef605072f4bfb49df"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/045.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/045.bin",
           "bytes": 262144,
-          "sha256": "9f867b1fb8be065d30e0db4c233bedf8119107ce8c9174b6b02463a586ebe407"
+          "sha256": "17711b22dd4dd7e59c02fa185ad3d406db824fab3d20da27ce9a82d001524567"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/046.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/046.bin",
           "bytes": 262144,
-          "sha256": "b2d0e24fe16c2e9d0ae3dcb72422fa31b26699cc639a9e2e28a6c167ff8c8c09"
+          "sha256": "722446263679f29878e9a0b294fb1a68aba153b88899258f3a6a38900f485fa1"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/047.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/047.bin",
           "bytes": 262144,
-          "sha256": "026cbbb80a7dc663146b9b23d6a90bd58051e2e0e8a35feb1e1f26590073663c"
+          "sha256": "febd1709b29db4145b738c3e6d05b68b646872171d4b1f19f6c08ef506a6462e"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/048.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/048.bin",
           "bytes": 262144,
-          "sha256": "1f372378cbc0d5de69e6d950f4de4effcf83ab15cd9257c7343eed55f54cb9f0"
+          "sha256": "98bb9644d5e721e2227230beeb107d2a04567763b5054278bef4ace6303d61cf"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/049.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/049.bin",
           "bytes": 262144,
-          "sha256": "7f3b11071ecacfc53cf37da105221307fd2fbf11eda68fd6306377bc2b6aa652"
+          "sha256": "d6c3b25d1e0e4479c5037091ede38a44849c2c802dcb9418a33a4fd1a42b2cf1"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/050.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/050.bin",
           "bytes": 262144,
-          "sha256": "9527193b66969386800361604181abca5b07d29bb171028f72cd4247af72fad0"
+          "sha256": "95fbdae15f641c01f10e66cdb48befa2df15c0f5e6cc077a649909b5b7d826a0"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/051.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/051.bin",
           "bytes": 262144,
-          "sha256": "ef03d91a55f14c7a2a67bc27c74d4df3c0993a5d6b03781538c2c2c106b1e58b"
+          "sha256": "b1a8e47c627fd057a72d4c79b8241ad66711416bd1bdc3bd88c69db2c6fb8e94"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/052.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/052.bin",
           "bytes": 262144,
-          "sha256": "8922d5cae7c603621fb643bd94c6c415c575633836a7964a781926fbd9169c09"
+          "sha256": "f23e76362ea76ea2cd9b637e0fc6750b9e88e3f0f91de3c018f913c2791e129b"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/053.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/053.bin",
           "bytes": 262144,
-          "sha256": "cefe8319c2acb1c972193c15a0a53cde7f0e177769a2da0aa5c802c52ea4db65"
+          "sha256": "84315d67da86ccc7c35c77c3f49aaee302ed8c4d7e813033d45fb4d476928b72"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/054.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/054.bin",
           "bytes": 262144,
-          "sha256": "f372816f70906ef4d70352c3e4fc561474b49ea89818a57abe2f09b2cc6b337c"
+          "sha256": "c7fc1a20d1655152ce5eec8f3d7640c7fc1cfd79505f63858bd97babf1ea265f"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/055.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/055.bin",
           "bytes": 262144,
-          "sha256": "82214df776174ef4d0619c6194d1d9fe3df2c0f7936dbe188be8c33d3544556e"
+          "sha256": "97fcb10037583e91c6aec3f469810315d250213acbb75a297e37bbe550d112a0"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/056.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/056.bin",
           "bytes": 262144,
-          "sha256": "5c1911cebaf2a964d31b0147ce2466cf1146394157d92aea70e20bc967d720c2"
+          "sha256": "f518ea8c9b7a91cb8df85863b997c0040ec0138f398af88c99d2ec09b42d6bba"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/057.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/057.bin",
           "bytes": 262144,
-          "sha256": "7a4a6cc813d7ff9a38ad51d49c6f6b7c75186c3de9bb049273cea2dcc0e3b552"
+          "sha256": "40c0ff2495b29513c21bb5dd09e5afbcb975e1aeb04e6ca09925dd4b8916cfee"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/058.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/058.bin",
           "bytes": 262144,
-          "sha256": "c8dbc22bdc109fb3b19b66803cfe854c5e39e727d621ad09ab3b2541f236c686"
+          "sha256": "643413ffb8ddd790f6a9e3b539a83310839f6d11aa751731969dbf768944e7d2"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/059.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/059.bin",
           "bytes": 262144,
-          "sha256": "b9306a4f525d78063ef74676cc32cbfe5f336021be0e27654fae309bc2cf1104"
+          "sha256": "adc4bf1ade170025e3e49eb98606a91d4b74b446e1521fe83f9d2e0abe6956a9"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/060.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/060.bin",
           "bytes": 262144,
-          "sha256": "68e5fd49d691631de83a2b62609b9583189173d7326f945ec07eb216c16cf3c3"
+          "sha256": "ff2aab6c2ff73bcc595da520756dec176ea310a1f0b0a55abd55d1bf83ef0d6a"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/061.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/061.bin",
           "bytes": 262144,
-          "sha256": "3f6d18cac4bf73c5afaeeb1b8e9a78760750a18c56400a02ae3b153aa609697c"
+          "sha256": "85bb8ea7d3341e6a2e0938e490d7333570f7cd03a620669bced6ad0d63961ee5"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/062.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/062.bin",
           "bytes": 262144,
-          "sha256": "cffab3025a4e158f1e920515c9472eff6024c5f9894528bdff40b5011f14de61"
+          "sha256": "16399565d842f34f9126ac4ba53a65068f6bbbc7f978de4c4feaf0a673d183ef"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/063.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/063.bin",
           "bytes": 262144,
-          "sha256": "ebd07a74245cbf8ff2150dbdc5e13a622adb3ae41bbaa6b69a1d981a0b6f4855"
+          "sha256": "2546b8e66a63342406287fbc480cdb2820fe60611062a936e1ff552b4a5453cb"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/064.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/064.bin",
           "bytes": 262144,
-          "sha256": "d987cd2f1bc64e89e084e6cf5d9171b4d63c14456d8437045664bb2dc1b693b9"
+          "sha256": "57eb66cb25935edd45c026dabea24d38e7be7f0b3468c187536221a1b022f010"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/065.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/065.bin",
           "bytes": 262144,
-          "sha256": "905751ab8e369fb357731cc6412f33653f458ef94429df996d0550e5f36eee1e"
+          "sha256": "b18d1c9b30e6eaf7df682cb405328f4f66a47c1eba18d268df74497aabd83514"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/066.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/066.bin",
           "bytes": 262144,
-          "sha256": "ff8b5b3cb2789adf26c3e51166044641fcac7b1e71557519e0fe2466988b1aa9"
+          "sha256": "8eb6dcefaa52edbfd15b378f8978b12d8ba15a6747b3b94c9fd118875a4231fb"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/067.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/067.bin",
           "bytes": 262144,
-          "sha256": "cd01cf1ec96a0bb63c49a112f6750859ae2af3f72b668ce3e1d458ead6f345ec"
+          "sha256": "ffcb9b03620dc419020bff744eb79dff7bcfe200a7032e324b4ab8cda0f08b08"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/068.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/068.bin",
           "bytes": 262144,
-          "sha256": "f27f1f3cfc50f819f81e56804bd951181a4ca8aaec5ff0d49c04a642aa6a0853"
+          "sha256": "a50cc4e01d189d30d47fca9c203c739329612b5a026ab8c0c35e2e00f8a9a699"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/069.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/069.bin",
           "bytes": 262144,
-          "sha256": "378e6ba2865c3a1283819a7accfdfabb9b366265ea84f77f991d4e0adfb1493e"
+          "sha256": "1c39c5f18db76f82b981dfeaac913a5872fd221aae7f19628ef1339b0dda85ef"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/070.bin",
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/070.bin",
           "bytes": 262144,
-          "sha256": "b4975f283cf31460cd7768639a29f8feed43f3526ce6a8cf3b0d3963fb95b1f2"
+          "sha256": "a7d21de3202d72c0f9b9bb2444400848462f991b7bfe98817ba4f6a79ef666a6"
         },
         {
-          "path": "SoatiGuyo-5.4.17-Delete-Sounds.apk.parts/071.bin",
-          "bytes": 140888,
-          "sha256": "678ecfdd69a75da16bf6fa41dad31100a842f1eec000362590fabf1fb3eced4e"
+          "path": "SoatiGuyo-5.4.18-12h-Android17.apk.parts/071.bin",
+          "bytes": 169560,
+          "sha256": "3e13d9e5ec4d9316adad52ebd121b7865dbedb98554da126c4772eaad8eded28"
         }
       ]
     }
@@ -373,38 +373,38 @@
   "docs": [
     {
       "name": "Readme-RU.txt",
-      "bytes": 3986,
-      "sha256": "2e57aed3d535390d4156b446e39cf8cc7dba8084969d1296c4040cba7c6677ae"
+      "bytes": 3020,
+      "sha256": "e5c73723a57bbf08a615522c26d26cccab905259c05fa465cdc6b62b0a37b4b2"
     },
     {
       "name": "Updates-RU.txt",
-      "bytes": 2500,
-      "sha256": "6e62d5f1d0c7b4dbb99330e487bad6cd00076cc15e59990195602ed6bb2a05a9"
+      "bytes": 4045,
+      "sha256": "4475bff65ff49ce51991ef4419ac146e0a73bc716eb584e83893d6cc38483206"
     },
     {
-      "name": "Testing-5.4.17.txt",
-      "bytes": 953,
-      "sha256": "62c7e8d8d54e1e44b1d59bc8291efbd087d0a90c01e395ee667368e403874890"
+      "name": "Testing-5.4.18.txt",
+      "bytes": 642,
+      "sha256": "18dbc1e6f56e4934461805aeb22719ea52bec5acae7975432b518bf5efb08ef7"
     },
     {
       "name": "PublicationStatus-RU.txt",
-      "bytes": 239,
-      "sha256": "f83ef4a78234ed267b5cf76988dc6edfaec1f6086b282df149044c1aa1ac59fc"
+      "bytes": 319,
+      "sha256": "32834f2bbee9333a2c97116cc4884a9db65f1595f225607175ed5f7c3810a5a7"
     },
     {
       "name": "verification.json",
-      "bytes": 826,
-      "sha256": "cf34ec65633f81fc039c92bdc87c85b64f343ef360636415a1ebb7c3fe6fa994"
+      "bytes": 1125,
+      "sha256": "22390ecfb1cb0fcdf3c0f978b9747e8eddb9e013f2aebd7dc3794c1d09428e79"
     },
     {
-      "name": "Strings-5.4.17.json",
-      "bytes": 214,
-      "sha256": "3908008d714fcdfcdb49e9935761fd1926b129ec036530c7027d0ad10f1dda50"
+      "name": "Strings-5.4.18.json",
+      "bytes": 20141,
+      "sha256": "1a157998e6c7dc300c5934bca09cf0a6372c64229948a88530a368d836ca8746"
     }
   ],
   "install": {
-    "name": "SoatiGuyo-5.4.17-Install.zip",
-    "bytes": 17188815,
-    "sha256": "1125834c71d65915e604e5e3768aef3512c3b76bd62ac0bf9db736fd89bbeab7"
+    "name": "SoatiGuyo-5.4.18-Install.zip",
+    "bytes": 17205114,
+    "sha256": "4054e7299d21b606247a63c9fa52ddd9bf9d71e6cc322055a3193f59187ec88c"
   }
 }
